@@ -1,0 +1,1668 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第八章：危机与事件系统</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">荒岛工业：从零到远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第一章：初始求生与资源勘探</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第二章：基础采矿与冶金</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第三章：农业与食品工业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第四章：能源工业发展</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第五章：高级制造业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第六章：造船与远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第七章：核心游戏系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第八章：危机与事件系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第九章：简单模式流程 - 资源丰富岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十章：困难模式流程 - 资源匮乏岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十一章：标准模式流程 - 温带海岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="_1">第八章：危机与事件系统</h1>
+<h2 id="_2">章节概览</h2>
+<p>在荒岛建设工业体系的过程中，危机与挑战是不可避免的。本章详细阐述游戏中的危机事件系统，包括工业事故、社会动荡、能源危机、自然灾害和疾病爆发等各类突发事件的触发机制、影响范围和应对策略。</p>
+<p>危机系统不仅增加游戏的挑战性，更重要的是模拟真实工业发展中的风险管理，让玩家学会：</p>
+<ul>
+<li>建立冗余系统</li>
+<li>制定应急预案</li>
+<li>平衡效率与安全</li>
+<li>培养危机处理能力</li>
+</ul>
+<h2 id="_3">危机系统核心机制</h2>
+<h3 id="_4">危机触发机制</h3>
+<p>危机的触发基于多种因素：</p>
+<div class="codehilite"><pre><span></span><code>触发概率 = 基础概率 × 风险系数 × 时间累积系数
+
+风险系数 = (设备老化度 + 超负荷运转 + 安全投入不足) / 3
+时间累积系数 = 1 + (连续无事故天数 / 100) × 0.1
+</code></pre></div>
+
+<h3 id="_5">危机级别分类</h3>
+<p>| 级别 | 名称 | 影响范围 | 持续时间 | 恢复难度 |</p>
+<table>
+<thead>
+<tr>
+<th>级别</th>
+<th>名称</th>
+<th>影响范围</th>
+<th>持续时间</th>
+<th>恢复难度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I级</td>
+<td>轻微事件</td>
+<td>单一设施</td>
+<td>1-3天</td>
+<td>低</td>
+</tr>
+<tr>
+<td>II级</td>
+<td>局部危机</td>
+<td>生产线</td>
+<td>3-7天</td>
+<td>中</td>
+</tr>
+<tr>
+<td>III级</td>
+<td>区域危机</td>
+<td>产业链</td>
+<td>7-15天</td>
+<td>高</td>
+</tr>
+<tr>
+<td>IV级</td>
+<td>系统危机</td>
+<td>全岛</td>
+<td>15-30天</td>
+<td>极高</td>
+</tr>
+<tr>
+<td>V级</td>
+<td>灾难性事件</td>
+<td>生存威胁</td>
+<td>30天+</td>
+<td>需重建</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_6">连锁反应机制</h3>
+<p>危机往往不是孤立的，一个危机可能引发连锁反应：</p>
+<div class="codehilite"><pre><span></span><code>初始危机
+    ├── 直接损失
+    │   └── 设施损坏/人员伤亡
+    ├── 生产中断
+    │   └── 上下游产业链断裂
+    ├── 资源消耗
+    │   └── 应急物资大量消耗
+    └── 士气影响
+        └── 可能引发社会动荡
+</code></pre></div>
+
+<hr />
+<h2 id="_7">工业事故</h2>
+<h3 id="_8">事故类型与触发条件</h3>
+<h4 id="1">1. 矿井坍塌</h4>
+<p><strong>触发条件：</strong></p>
+<ul>
+<li>地质勘探不足（概率+30%）</li>
+<li>支护系统老化（概率+20%）</li>
+<li>超深度开采（概率+40%）</li>
+<li>雨季作业（概率+25%）</li>
+</ul>
+<p><strong>影响：</strong></p>
+<ul>
+<li>直接影响：矿工伤亡，采矿中断</li>
+<li>间接影响：原材料供应链断裂</li>
+<li>恢复需求：救援队、医疗资源、重建材料</li>
+</ul>
+<p><strong>预防措施：</strong></p>
+<div class="codehilite"><pre><span></span><code>预防投入：
+
+- 地质勘探：-15% 事故概率
+- 加固支护：-20% 事故概率
+- 安全培训：-10% 事故概率
+- 监测系统：提前预警
+</code></pre></div>
+
+<h4 id="2">2. 熔炉爆炸</h4>
+<p><strong>触发条件：</strong></p>
+<ul>
+<li>温度控制失误（概率基础值15%）</li>
+<li>原料配比错误（概率+20%）</li>
+<li>冷却系统故障（概率+35%）</li>
+<li>操作员疲劳（概率+15%）</li>
+</ul>
+<p><strong>影响矩阵：</strong></p>
+<div class="codehilite"><pre><span></span><code>爆炸中心 [100%损毁]
+    │
+    ├── 10米内 [80%损毁] ── 人员重伤
+    ├── 20米内 [40%损毁] ── 设备损坏
+    └── 50米内 [10%损毁] ── 轻微影响
+</code></pre></div>
+
+<h4 id="3">3. 化工泄露</h4>
+<p><strong>分级响应：</strong>
+| 泄露等级 | 泄露量 | 影响区域 | 应急措施 |</p>
+<table>
+<thead>
+<tr>
+<th>泄露等级</th>
+<th>泄露量</th>
+<th>影响区域</th>
+<th>应急措施</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>轻微</td>
+<td>&lt;100L</td>
+<td>车间内</td>
+<td>现场处理</td>
+</tr>
+<tr>
+<td>中等</td>
+<td>100-1000L</td>
+<td>厂区</td>
+<td>疏散+隔离</td>
+</tr>
+<tr>
+<td>严重</td>
+<td>&gt;1000L</td>
+<td>全岛</td>
+<td>全员撤离</td>
+</tr>
+</tbody>
+</table>
+<p><strong>环境影响持续时间：</strong></p>
+<ul>
+<li>土壤污染：180-365天</li>
+<li>水源污染：90-180天</li>
+<li>空气污染：7-30天</li>
+</ul>
+<h4 id="4">4. 电网过载</h4>
+<p><strong>级联故障模型：</strong></p>
+<div class="codehilite"><pre><span></span><code>节点过载 → 自动切断 → 负荷转移
+    ↓           ↓           ↓
+相邻过载 ← 连锁反应 ← 更多切断
+    ↓
+大面积停电
+</code></pre></div>
+
+<p><strong>恢复优先级：</strong></p>
+<ol>
+<li>医疗设施</li>
+<li>水处理厂</li>
+<li>冷库/食品储存</li>
+<li>通信系统</li>
+<li>生产设施</li>
+</ol>
+<h3 id="_9">事故应急响应系统</h3>
+<div class="codehilite"><pre><span></span><code>事故发生
+    │
+    ├── T+0: 自动警报
+    ├── T+1分钟: 现场隔离
+    ├── T+5分钟: 应急小组集结
+    ├── T+15分钟: 全面评估
+    ├── T+30分钟: 执行预案
+    └── T+1小时: 信息发布
+</code></pre></div>
+
+<hr />
+<h2 id="_10">社会动荡</h2>
+<h3 id="_11">动荡触发因素</h3>
+<h4 id="_12">士气系统</h4>
+<div class="codehilite"><pre><span></span><code>基础士气 = 100
+
+影响因素：
+
++ 食物多样性: +5 ~ +15
++ 居住条件: +5 ~ +20
++ 娱乐设施: +5 ~ +10
++ 工作成就: +10 ~ +25
+- 工作强度: -5 ~ -20
+- 事故伤亡: -10 ~ -30
+- 物资短缺: -15 ~ -40
+- 分配不公: -20 ~ -50
+</code></pre></div>
+
+<p>当士气 &lt; 30时，触发动荡事件</p>
+<h3 id="_13">动荡类型</h3>
+<h4 id="1_1">1. 怠工抗议</h4>
+<p><strong>表现形式：</strong></p>
+<ul>
+<li>生产效率降低50-80%</li>
+<li>关键岗位缺勤</li>
+<li>设备维护停滞</li>
+</ul>
+<p><strong>升级路径：</strong></p>
+<div class="codehilite"><pre><span></span><code>怠工（3天）→ 静坐（5天）→ 罢工（7天）→ 暴动
+</code></pre></div>
+
+<h4 id="2_1">2. 派系分裂</h4>
+<p><strong>派系形成条件：</strong></p>
+<ul>
+<li>资源分配争议</li>
+<li>发展路线分歧</li>
+<li>领导权争夺</li>
+</ul>
+<p><strong>派系互动矩阵：</strong>
+| | 合作派 | 激进派 | 保守派 |</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>合作派</th>
+<th>激进派</th>
+<th>保守派</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>合作派</td>
+<td>协同</td>
+<td>冲突</td>
+<td>中立</td>
+</tr>
+<tr>
+<td>激进派</td>
+<td>冲突</td>
+<td>竞争</td>
+<td>对抗</td>
+</tr>
+<tr>
+<td>保守派</td>
+<td>中立</td>
+<td>对抗</td>
+<td>稳定</td>
+</tr>
+</tbody>
+</table>
+<h4 id="3_1">3. 资源抢夺</h4>
+<p><strong>触发阈值：</strong></p>
+<ul>
+<li>食物库存 &lt; 3天消耗</li>
+<li>医疗物资 &lt; 紧急需求的50%</li>
+<li>能源供应 &lt; 基础需求的70%</li>
+</ul>
+<p><strong>冲突烈度：</strong></p>
+<div class="codehilite"><pre><span></span><code>和平抗议 → 占领仓库 → 暴力冲突 → 全面混乱
+  (1天)      (2天)       (3天)       (持续)
+</code></pre></div>
+
+<h3 id="_14">社会稳定机制</h3>
+<h4 id="_15">预防措施</h4>
+<p><strong>制度建设：</strong></p>
+<ul>
+<li>民主决策机制：士气+10</li>
+<li>公平分配制度：士气+15</li>
+<li>申诉渠道：冲突概率-20%</li>
+<li>透明管理：信任度+25</li>
+</ul>
+<p><strong>福利保障：</strong></p>
+<div class="codehilite"><pre><span></span><code>基础保障线：
+
+- 每人每日2500卡路里
+- 清洁饮水3升
+- 基础医疗覆盖
+- 每周1天休息
+
+提升措施：
+
+- 改善伙食 → 士气+5/级
+- 建设宿舍 → 士气+8/级
+- 文娱设施 → 士气+6/级
+</code></pre></div>
+
+<h4 id="_16">危机谈判</h4>
+<p><strong>谈判策略选项：</strong></p>
+<ol>
+<li>强硬镇压：快速恢复秩序，长期士气-30</li>
+<li>部分妥协：延长恢复时间，士气-10</li>
+<li>全面妥协：立即恢复，资源消耗+50%</li>
+<li>拖延战术：风险累积，可能升级</li>
+</ol>
+<hr />
+<h2 id="_17">能源危机</h2>
+<h3 id="_18">能源供需平衡</h3>
+<h4 id="_19">能源消耗结构</h4>
+<div class="codehilite"><pre><span></span><code>总能源需求分配：
+┌─────────────────────────────┐
+│ 生产设施 (45%)              │
+│   ├── 冶炼 20%              │
+│   ├── 制造 15%              │
+│   └── 化工 10%              │
+├─────────────────────────────┤
+│ 生活设施 (30%)              │
+│   ├── 照明 10%              │
+│   ├── 空调 15%              │
+│   └── 炊事 5%               │
+├─────────────────────────────┤
+│ 基础设施 (25%)              │
+│   ├── 水处理 10%            │
+│   ├── 通信 5%               │
+│   └── 医疗 10%              │
+└─────────────────────────────┘
+</code></pre></div>
+
+<h4 id="_20">危机触发条件</h4>
+<p><strong>供需失衡公式：</strong></p>
+<div class="codehilite"><pre><span></span><code>危机指数 = (能源需求 - 能源供应) / 能源需求 × 100
+
+危机等级：
+
+- 指数 &gt; 10%：黄色预警
+- 指数 &gt; 25%：橙色警报
+- 指数 &gt; 40%：红色危机
+- 指数 &gt; 60%：系统崩溃
+</code></pre></div>
+
+<h3 id="_21">危机类型</h3>
+<h4 id="1_2">1. 发电设施故障</h4>
+<p><strong>故障类型与概率：</strong>
+| 设施类型 | 故障率/年 | 修复时间 | 备件需求 |</p>
+<table>
+<thead>
+<tr>
+<th>设施类型</th>
+<th>故障率/年</th>
+<th>修复时间</th>
+<th>备件需求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>太阳能板</td>
+<td>5%</td>
+<td>1-2天</td>
+<td>硅片、导线</td>
+</tr>
+<tr>
+<td>火电机组</td>
+<td>15%</td>
+<td>3-7天</td>
+<td>涡轮、轴承</td>
+</tr>
+<tr>
+<td>储能系统</td>
+<td>10%</td>
+<td>2-5天</td>
+<td>电池、控制器</td>
+</tr>
+</tbody>
+</table>
+<p><strong>连锁影响：</strong></p>
+<div class="codehilite"><pre><span></span><code>主发电机故障
+    ├── 备用机组启动（延迟30分钟）
+    ├── 负荷削减方案执行
+    │   ├── 一级负荷：保持100%
+    │   ├── 二级负荷：削减50%
+    │   └── 三级负荷：完全切断
+    └── 紧急维修响应
+</code></pre></div>
+
+<h4 id="2_2">2. 燃料短缺</h4>
+<p><strong>短缺原因：</strong></p>
+<ul>
+<li>煤矿产量下降</li>
+<li>运输系统瘫痪</li>
+<li>库存管理失误</li>
+<li>消耗激增</li>
+</ul>
+<p><strong>应对时间表：</strong></p>
+<div class="codehilite"><pre><span></span><code>Day 1-3: 动用战略储备
+Day 4-7: 实施限电措施
+Day 8-14: 产业调整，优先保障
+Day 15+: 寻找替代方案
+</code></pre></div>
+
+<h4 id="3_2">3. 电网崩溃</h4>
+<p><strong>崩溃过程：</strong></p>
+<div class="codehilite"><pre><span></span><code>触发事件（设备故障/需求激增）
+    ↓ 10秒
+频率失稳（49.5Hz → 48Hz）
+    ↓ 30秒
+保护装置动作（逐级切负荷）
+    ↓ 1分钟
+系统解列（电网分裂）
+    ↓ 5分钟
+全网停电（黑启动准备）
+</code></pre></div>
+
+<p><strong>黑启动程序：</strong></p>
+<ol>
+<li>隔离故障区域</li>
+<li>启动应急电源</li>
+<li>恢复骨干网架</li>
+<li>逐步并网</li>
+<li>全面恢复（12-24小时）</li>
+</ol>
+<h3 id="_22">能源管理策略</h3>
+<h4 id="_23">需求侧管理</h4>
+<p><strong>分时电价机制：</strong></p>
+<div class="codehilite"><pre><span></span><code>峰时（8:00-11:00, 18:00-21:00）：150%标准电价
+平时（6:00-8:00, 11:00-18:00）：100%标准电价
+谷时（21:00-6:00）：60%标准电价
+</code></pre></div>
+
+<p><strong>可中断负荷协议：</strong></p>
+<ul>
+<li>A类：提前15分钟通知，补偿100单位/MWh</li>
+<li>B类：提前1小时通知，补偿50单位/MWh</li>
+<li>C类：提前4小时通知，补偿20单位/MWh</li>
+</ul>
+<h4 id="_24">储能调度</h4>
+<p><strong>储能策略矩阵：</strong>
+| 时段 | 电池储能 | 抽水蓄能 | 压缩空气 |</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>电池储能</th>
+<th>抽水蓄能</th>
+<th>压缩空气</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>深夜谷</td>
+<td>充电</td>
+<td>抽水</td>
+<td>压缩</td>
+</tr>
+<tr>
+<td>早高峰</td>
+<td>放电</td>
+<td>发电</td>
+<td>释放</td>
+</tr>
+<tr>
+<td>午平峰</td>
+<td>待机</td>
+<td>待机</td>
+<td>待机</td>
+</tr>
+<tr>
+<td>晚高峰</td>
+<td>放电</td>
+<td>发电</td>
+<td>释放</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_25">自然灾害</h2>
+<h3 id="_26">灾害类型与特征</h3>
+<h4 id="1_3">1. 热带风暴</h4>
+<p><strong>风暴等级分类：</strong>
+| 等级 | 风速(m/s) | 降雨量(mm) | 预警时间 | 破坏力 |</p>
+<table>
+<thead>
+<tr>
+<th>等级</th>
+<th>风速(m/s)</th>
+<th>降雨量(mm)</th>
+<th>预警时间</th>
+<th>破坏力</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>热带低压</td>
+<td>10-17</td>
+<td>50-100</td>
+<td>72小时</td>
+<td>轻微</td>
+</tr>
+<tr>
+<td>热带风暴</td>
+<td>18-24</td>
+<td>100-200</td>
+<td>48小时</td>
+<td>中等</td>
+</tr>
+<tr>
+<td>强热带风暴</td>
+<td>25-32</td>
+<td>200-300</td>
+<td>36小时</td>
+<td>严重</td>
+</tr>
+<tr>
+<td>台风</td>
+<td>33-41</td>
+<td>300-500</td>
+<td>24小时</td>
+<td>重大</td>
+</tr>
+<tr>
+<td>强台风</td>
+<td>&gt;42</td>
+<td>&gt;500</td>
+<td>12小时</td>
+<td>毁灭性</td>
+</tr>
+</tbody>
+</table>
+<p><strong>风暴路径预测：</strong></p>
+<div class="codehilite"><pre><span></span><code>预测准确度 = 100% - (预报时效 × 误差系数)
+
+24小时预报：准确度85%
+48小时预报：准确度70%
+72小时预报：准确度50%
+</code></pre></div>
+
+<p><strong>破坏评估模型：</strong></p>
+<div class="codehilite"><pre><span></span><code>建筑损毁率：
+
+- 临时建筑：风速&gt;15m/s时开始损坏
+- 木质结构：风速&gt;25m/s时严重损坏
+- 砖混结构：风速&gt;35m/s时部分倒塌
+- 钢筋混凝土：风速&gt;45m/s时结构损伤
+
+设施影响：
+┌────────────────────────────┐
+│ 风速 20m/s：户外作业停止   │
+│ 风速 25m/s：电网局部中断   │
+│ 风速 30m/s：交通完全瘫痪   │
+│ 风速 35m/s：通信系统失效   │
+│ 风速 40m/s：建筑普遍损毁   │
+└────────────────────────────┘
+</code></pre></div>
+
+<h4 id="2_3">2. 地震</h4>
+<p><strong>震级与烈度对应：</strong></p>
+<div class="codehilite"><pre><span></span><code>里氏震级 → 震中烈度 → 影响范围
+  3.0-3.9     IV-V      5km
+  4.0-4.9     V-VI      10km
+  5.0-5.9     VI-VIII   25km
+  6.0-6.9     VIII-X    50km
+  7.0+        X-XII     100km+
+</code></pre></div>
+
+<p><strong>设施抗震能力：</strong>
+| 设施类型 | 设防烈度 | 破坏临界值 | 修复难度 |</p>
+<table>
+<thead>
+<tr>
+<th>设施类型</th>
+<th>设防烈度</th>
+<th>破坏临界值</th>
+<th>修复难度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>矿井巷道</td>
+<td>VI</td>
+<td>VII</td>
+<td>高</td>
+</tr>
+<tr>
+<td>储罐系统</td>
+<td>VII</td>
+<td>VIII</td>
+<td>中</td>
+</tr>
+<tr>
+<td>高炉结构</td>
+<td>VII</td>
+<td>IX</td>
+<td>极高</td>
+</tr>
+<tr>
+<td>厂房建筑</td>
+<td>VI</td>
+<td>VIII</td>
+<td>中</td>
+</tr>
+<tr>
+<td>码头设施</td>
+<td>VIII</td>
+<td>IX</td>
+<td>高</td>
+</tr>
+</tbody>
+</table>
+<p><strong>次生灾害链：</strong></p>
+<div class="codehilite"><pre><span></span><code>主震
+ ├── 建筑倒塌 → 人员伤亡
+ ├── 地面裂缝 → 管线破裂 → 水/气泄露
+ ├── 山体滑坡 → 道路阻断 → 物资中断
+ └── 海底地震 → 海啸预警 → 紧急撤离
+</code></pre></div>
+
+<h4 id="3_3">3. 洪涝</h4>
+<p><strong>降雨等级与积水深度：</strong></p>
+<div class="codehilite"><pre><span></span><code><span class="mf">24</span><span class="n">小时降雨量</span><span class="err">：</span>
+<span class="n">小雨</span><span class="err">：</span><span class="o">&lt;</span><span class="mf">10</span><span class="n">mm</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="n">无积水</span>
+<span class="n">中雨</span><span class="err">：</span><span class="mf">10</span><span class="o">-</span><span class="mf">25</span><span class="n">mm</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="n">局部积水5</span><span class="o">-</span><span class="mf">10</span><span class="n">cm</span>
+<span class="n">大雨</span><span class="err">：</span><span class="mf">25</span><span class="o">-</span><span class="mf">50</span><span class="n">mm</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="n">积水10</span><span class="o">-</span><span class="mf">30</span><span class="n">cm</span>
+<span class="n">暴雨</span><span class="err">：</span><span class="mf">50</span><span class="o">-</span><span class="mf">100</span><span class="n">mm</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="n">积水30</span><span class="o">-</span><span class="mf">50</span><span class="n">cm</span>
+<span class="n">特大暴雨</span><span class="err">：</span><span class="o">&gt;</span><span class="mf">100</span><span class="n">mm</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="n">积水</span><span class="o">&gt;</span><span class="mf">50</span><span class="n">cm</span>
+</code></pre></div>
+
+<p><strong>洪水演进过程：</strong></p>
+<div class="codehilite"><pre><span></span><code>Hour 0-6: 降雨开始，排水系统运转
+Hour 6-12: 低洼地区开始积水
+Hour 12-24: 部分设施进水
+Hour 24-48: 洪峰到达
+Hour 48-72: 水位缓慢下降
+Hour 72+: 清理恢复阶段
+</code></pre></div>
+
+<p><strong>防洪工程体系：</strong></p>
+<ul>
+<li>一级防护：排水沟渠（防10年一遇）</li>
+<li>二级防护：防洪堤坝（防25年一遇）</li>
+<li>三级防护：分洪区域（防50年一遇）</li>
+<li>应急措施：沙袋防线、抽水泵站</li>
+</ul>
+<h4 id="4_1">4. 干旱</h4>
+<p><strong>干旱分级：</strong>
+| 等级 | 降水距平 | 持续时间 | 影响 |</p>
+<table>
+<thead>
+<tr>
+<th>等级</th>
+<th>降水距平</th>
+<th>持续时间</th>
+<th>影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>轻旱</td>
+<td>-20%</td>
+<td>1-2月</td>
+<td>作物减产10%</td>
+</tr>
+<tr>
+<td>中旱</td>
+<td>-40%</td>
+<td>2-3月</td>
+<td>作物减产30%</td>
+</tr>
+<tr>
+<td>重旱</td>
+<td>-60%</td>
+<td>3-6月</td>
+<td>作物减产50%</td>
+</tr>
+<tr>
+<td>特旱</td>
+<td>-80%</td>
+<td>&gt;6月</td>
+<td>作物绝收</td>
+</tr>
+</tbody>
+</table>
+<p><strong>水资源应急调配：</strong></p>
+<div class="codehilite"><pre><span></span><code>优先级排序：
+
+1. 饮用水（人均3L/天）
+2. 医疗用水（100L/床/天）
+3. 食品加工（保障基本供应）
+4. 工业冷却（关键设备）
+5. 农业灌溉（限量供应）
+6. 其他用途（暂停）
+</code></pre></div>
+
+<h3 id="_27">灾害预警系统</h3>
+<h4 id="_28">监测网络</h4>
+<div class="codehilite"><pre><span></span><code>监测站布局：
+       N
+       │
+   ★───┼───★
+   │   │   │
+W──★───●───★──E
+   │ 中心  │
+   ★───┼───★
+       │
+       S
+
+★ 气象站（每10km²）
+● 地震台（中心站）
+▲ 水文站（沿河/海岸）
+</code></pre></div>
+
+<h4 id="_29">预警分级响应</h4>
+<p><strong>四级响应体系：</strong></p>
+<div class="codehilite"><pre><span></span><code>蓝色预警（IV级）：
+
+- 发布提醒
+- 检查预案
+- 物资准备
+
+黄色预警（III级）：
+
+- 人员待命
+- 设施加固
+- 疏散准备
+
+橙色预警（II级）：
+
+- 停止作业
+- 人员疏散
+- 启动应急
+
+红色预警（I级）：
+
+- 全员避险
+- 紧急救援
+- 灾后评估
+</code></pre></div>
+
+<h3 id="_30">灾后恢复</h3>
+<h4 id="_31">恢复优先序列</h4>
+<div class="codehilite"><pre><span></span><code>阶段一（0-24小时）：生命救援
+├── 搜救被困人员
+├── 医疗急救
+└── 临时安置
+
+阶段二（1-3天）：基础保障
+├── 恢复供水
+├── 应急供电
+└── 食物分发
+
+阶段三（3-7天）：设施抢修
+├── 道路清障
+├── 电网修复
+└── 通信恢复
+
+阶段四（7-30天）：生产恢复
+├── 设备检修
+├── 原料补充
+└── 逐步复产
+
+阶段五（30天+）：重建提升
+├── 设施重建
+├── 标准提升
+└── 预案完善
+</code></pre></div>
+
+<hr />
+<h2 id="_32">疾病爆发</h2>
+<h3 id="_33">疾病传播模型</h3>
+<h4 id="seir">SEIR模型参数</h4>
+<div class="codehilite"><pre><span></span><code>S（易感者）→ E（潜伏期）→ I（感染者）→ R（康复者）
+
+基本传染数 R₀ = β × D × S
+β = 接触率 × 传染概率
+D = 传染期持续时间
+S = 易感人群比例
+
+R₀ &lt; 1：疫情逐渐消退
+R₀ = 1：疫情维持稳定
+R₀ &gt; 1：疫情指数扩散
+</code></pre></div>
+
+<h4 id="_34">疾病类型与特征</h4>
+<p><strong>常见疾病分类：</strong>
+| 疾病类型 | 潜伏期 | 传染性 | 致死率 | 传播途径 |</p>
+<table>
+<thead>
+<tr>
+<th>疾病类型</th>
+<th>潜伏期</th>
+<th>传染性</th>
+<th>致死率</th>
+<th>传播途径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>呼吸道感染</td>
+<td>2-5天</td>
+<td>高</td>
+<td>1-5%</td>
+<td>飞沫/气溶胶</td>
+</tr>
+<tr>
+<td>肠道疾病</td>
+<td>1-3天</td>
+<td>中</td>
+<td>&lt;1%</td>
+<td>粪口传播</td>
+</tr>
+<tr>
+<td>血液传染病</td>
+<td>7-21天</td>
+<td>低</td>
+<td>10-30%</td>
+<td>血液接触</td>
+</tr>
+<tr>
+<td>热带疾病</td>
+<td>3-14天</td>
+<td>中</td>
+<td>5-15%</td>
+<td>蚊虫叮咬</td>
+</tr>
+<tr>
+<td>皮肤感染</td>
+<td>2-7天</td>
+<td>中</td>
+<td>&lt;1%</td>
+<td>接触传播</td>
+</tr>
+</tbody>
+</table>
+<p><strong>疫情发展阶段：</strong></p>
+<div class="codehilite"><pre><span></span><code>散发期（1-3例）
+    ↓ 2-5天
+局部流行（3-10例）
+    ↓ 5-7天
+暴发期（10-30例）
+    ↓ 7-14天
+大流行（&gt;30例）
+    ↓ 14-30天
+控制期（新发病例减少）
+    ↓ 30天+
+消除期（连续14天无新增）
+</code></pre></div>
+
+<h3 id="_35">医疗资源系统</h3>
+<h4 id="_36">医疗设施配置</h4>
+<p><strong>基础医疗站：</strong></p>
+<div class="codehilite"><pre><span></span><code>配置标准（10人规模）：
+
+- 病床：2张
+- 隔离床：1张
+- 医护人员：1名
+- 基础药品：7天用量
+- 诊疗设备：基础配置
+
+能力范围：
+
+- 日常诊疗：5人次/天
+- 急救处理：2人次/天
+- 预防接种：10人次/天
+</code></pre></div>
+
+<p><strong>紧急医疗中心：</strong></p>
+<div class="codehilite"><pre><span></span><code>扩展配置（应对疫情）：
+
+- 普通病床：10张
+- 重症病床：2张
+- 负压隔离：1间
+- 医护团队：5人
+- 应急药品：30天储备
+
+收治能力：
+
+- 轻症：10-15人
+- 重症：2-3人
+- 危重：1人
+</code></pre></div>
+
+<h4 id="_37">药品与物资储备</h4>
+<p><strong>基础药品清单：</strong>
+| 类别 | 药品 | 储备量 | 消耗率 |</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>药品</th>
+<th>储备量</th>
+<th>消耗率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>抗生素</td>
+<td>青霉素类</td>
+<td>1000支</td>
+<td>10支/天</td>
+</tr>
+<tr>
+<td>解热镇痛</td>
+<td>对乙酰氨基酚</td>
+<td>500盒</td>
+<td>5盒/天</td>
+</tr>
+<tr>
+<td>消化系统</td>
+<td>口服补液盐</td>
+<td>300袋</td>
+<td>3袋/天</td>
+</tr>
+<tr>
+<td>外用药</td>
+<td>碘伏消毒液</td>
+<td>50瓶</td>
+<td>1瓶/天</td>
+</tr>
+<tr>
+<td>急救药</td>
+<td>肾上腺素</td>
+<td>20支</td>
+<td>应急用</td>
+</tr>
+</tbody>
+</table>
+<p><strong>防护物资配置：</strong></p>
+<div class="codehilite"><pre><span></span><code>日常储备（30天用量）：
+
+- N95口罩：300个
+- 医用口罩：900个
+- 防护服：30套
+- 医用手套：1000双
+- 消毒液：100升
+
+疫情储备（额外90天）：
+
+- N95口罩：900个
+- 医用口罩：2700个
+- 防护服：90套
+- 医用手套：3000双
+- 消毒液：300升
+</code></pre></div>
+
+<h3 id="_38">防控措施体系</h3>
+<h4 id="_39">预防措施</h4>
+<p><strong>日常防控：</strong></p>
+<div class="codehilite"><pre><span></span><code>环境卫生：
+├── 生活区消毒（每日2次）
+├── 工作区通风（每2小时）
+├── 餐具消毒（每餐后）
+└── 垃圾处理（日清日结）
+
+个人防护：
+├── 健康监测（每日2次体温）
+├── 手部消毒（进出必须）
+├── 口罩佩戴（人群聚集时）
+└── 个人卫生（定期体检）
+</code></pre></div>
+
+<p><strong>疫苗接种计划：</strong>
+| 疫苗类型 | 接种对象 | 接种率目标 | 免疫持续 |</p>
+<table>
+<thead>
+<tr>
+<th>疫苗类型</th>
+<th>接种对象</th>
+<th>接种率目标</th>
+<th>免疫持续</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>流感疫苗</td>
+<td>全员</td>
+<td>90%</td>
+<td>1年</td>
+</tr>
+<tr>
+<td>肝炎疫苗</td>
+<td>高危人群</td>
+<td>100%</td>
+<td>5年</td>
+</tr>
+<tr>
+<td>破伤风</td>
+<td>工人</td>
+<td>100%</td>
+<td>10年</td>
+</tr>
+<tr>
+<td>霍乱疫苗</td>
+<td>全员</td>
+<td>80%</td>
+<td>2年</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_40">隔离管控</h4>
+<p><strong>分级隔离措施：</strong></p>
+<div class="codehilite"><pre><span></span><code>密接隔离（7天）：
+
+- 单间隔离
+- 每日检测
+- 专人送餐
+- 医学观察
+
+居家观察（14天）：
+
+- 限制活动
+- 每日报告
+- 症状监测
+- 减少接触
+
+区域封控（21天）：
+
+- 封闭管理
+- 禁止聚集
+- 物资配送
+- 全员检测
+</code></pre></div>
+
+<p><strong>隔离设施布局：</strong></p>
+<div class="codehilite"><pre><span></span><code>         [医疗中心]
+              │
+    ┌─────────┼─────────┐
+    │         │         │
+[隔离区A] [缓冲区] [隔离区B]
+    │         │         │
+[独立出入] [消毒站] [独立出入]
+</code></pre></div>
+
+<h3 id="_41">疫情应急响应</h3>
+<h4 id="_42">响应级别</h4>
+<p><strong>四级响应标准：</strong></p>
+<div class="codehilite"><pre><span></span><code>IV级（蓝色）：
+触发：散发病例1-2例
+措施：加强监测，储备物资
+
+III级（黄色）：
+触发：聚集性病例3-5例
+措施：启动隔离，限制聚集
+
+II级（橙色）：
+触发：社区传播6-10例
+措施：区域封控，全员检测
+
+I级（红色）：
+触发：暴发流行&gt;10例
+措施：全岛封控，紧急救援
+</code></pre></div>
+
+<h4 id="_43">信息管理</h4>
+<p><strong>疫情信息发布：</strong></p>
+<div class="codehilite"><pre><span></span><code>每日通报内容：
+
+1. 新增病例数
+2. 累计病例数
+3. 治愈出院数
+4. 隔离观察数
+5. 防控措施更新
+6. 物资供应情况
+</code></pre></div>
+
+<p><strong>流调追踪系统：</strong></p>
+<div class="codehilite"><pre><span></span><code>病例发现
+    ├── 24小时内完成流调
+    ├── 绘制活动轨迹图
+    ├── 确定密接/次密接
+    ├── 实施分类管控
+    └── 动态风险评估
+</code></pre></div>
+
+<hr />
+<h2 id="_44">综合危机管理策略</h2>
+<h3 id="_45">风险评估体系</h3>
+<h4 id="_46">风险矩阵</h4>
+<div class="codehilite"><pre><span></span><code>影响程度
+    ↑
+    │ 极高│ 中风险 │ 高风险 │极高风险│极高风险│
+    │ 高  │ 低风险 │ 中风险 │ 高风险 │极高风险│
+    │ 中  │ 低风险 │ 低风险 │ 中风险 │ 高风险 │
+    │ 低  │极低风险│ 低风险 │ 低风险 │ 中风险 │
+    │ 极低│极低风险│极低风险│ 低风险 │ 低风险 │
+    └─────┴────────┴────────┴────────┴────────→
+          极低     低      中      高     极高
+                      发生概率
+</code></pre></div>
+
+<h4 id="_47">综合风险指数</h4>
+<p><strong>计算公式：</strong></p>
+<div class="codehilite"><pre><span></span><code>综合风险指数 = Σ(单项风险值 × 权重系数)
+
+单项风险值 = 发生概率 × 影响程度 × 持续时间
+
+权重分配：
+
+- 工业事故：25%
+- 自然灾害：20%
+- 能源危机：20%
+- 疾病爆发：20%
+- 社会动荡：15%
+</code></pre></div>
+
+<p><strong>风险等级划分：</strong>
+| 风险指数 | 等级 | 颜色 | 应对策略 |</p>
+<table>
+<thead>
+<tr>
+<th>风险指数</th>
+<th>等级</th>
+<th>颜色</th>
+<th>应对策略</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-20</td>
+<td>极低</td>
+<td>绿色</td>
+<td>常规管理</td>
+</tr>
+<tr>
+<td>21-40</td>
+<td>低</td>
+<td>蓝色</td>
+<td>加强监测</td>
+</tr>
+<tr>
+<td>41-60</td>
+<td>中</td>
+<td>黄色</td>
+<td>预防措施</td>
+</tr>
+<tr>
+<td>61-80</td>
+<td>高</td>
+<td>橙色</td>
+<td>应急准备</td>
+</tr>
+<tr>
+<td>81-100</td>
+<td>极高</td>
+<td>红色</td>
+<td>全面应对</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_48">应急指挥体系</h3>
+<h4 id="_49">组织架构</h4>
+<div class="codehilite"><pre><span></span><code>            ┌─────────────┐
+            │ 应急指挥部  │
+            │  (总指挥)   │
+            └──────┬──────┘
+                   │
+    ┌──────────────┼──────────────┐
+    │              │              │
+┌───▼───┐    ┌───▼───┐    ┌───▼───┐
+│信息组 │    │决策组 │    │协调组 │
+└───┬───┘    └───┬───┘    └───┬───┘
+    │            │              │
+┌───▼───────────▼──────────────▼───┐
+│          执行单位                 │
+├──────────┬──────────┬─────────────┤
+│ 生产安全 │ 医疗救护 │ 后勤保障   │
+│   小组   │   小组   │   小组     │
+└──────────┴──────────┴─────────────┘
+</code></pre></div>
+
+<h4 id="_50">指挥权限</h4>
+<p><strong>分级授权机制：</strong></p>
+<div class="codehilite"><pre><span></span><code>日常状态：
+
+- 各部门自主管理
+- 定期风险评估
+- 例行应急演练
+
+III级响应：
+
+- 部门负责人指挥
+- 跨部门协调
+- 资源优先调配
+
+II级响应：
+
+- 副总指挥统筹
+- 全岛资源调度
+- 外部支援准备
+
+I级响应：
+
+- 总指挥全权指挥
+- 紧急状态宣布
+- 生存优先原则
+</code></pre></div>
+
+<h3 id="_51">资源储备管理</h3>
+<h4 id="_52">应急物资分类</h4>
+<p><strong>储备标准：</strong>
+| 类别 | 物资项目 | 最低储备 | 目标储备 | 轮换周期 |</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>物资项目</th>
+<th>最低储备</th>
+<th>目标储备</th>
+<th>轮换周期</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生活物资</td>
+<td>食品</td>
+<td>7天</td>
+<td>30天</td>
+<td>3个月</td>
+</tr>
+<tr>
+<td></td>
+<td>饮用水</td>
+<td>3天</td>
+<td>14天</td>
+<td>1个月</td>
+</tr>
+<tr>
+<td>医疗物资</td>
+<td>基础药品</td>
+<td>14天</td>
+<td>60天</td>
+<td>6个月</td>
+</tr>
+<tr>
+<td></td>
+<td>急救设备</td>
+<td>2套</td>
+<td>5套</td>
+<td>检修</td>
+</tr>
+<tr>
+<td>生产物资</td>
+<td>关键备件</td>
+<td>1套</td>
+<td>3套</td>
+<td>按需</td>
+</tr>
+<tr>
+<td></td>
+<td>原材料</td>
+<td>7天</td>
+<td>21天</td>
+<td>循环</td>
+</tr>
+<tr>
+<td>应急装备</td>
+<td>发电机</td>
+<td>2台</td>
+<td>4台</td>
+<td>年检</td>
+</tr>
+<tr>
+<td></td>
+<td>通信设备</td>
+<td>3套</td>
+<td>6套</td>
+<td>季检</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_53">储备库布局</h4>
+<div class="codehilite"><pre><span></span><code>中心储备库（地下）
+    ├── A区：生活物资
+    │   ├── 食品库（恒温）
+    │   ├── 饮水库（密封）
+    │   └── 日用品库
+    ├── B区：医疗物资
+    │   ├── 药品库（恒温恒湿）
+    │   ├── 器械库
+    │   └── 防护用品库
+    └── C区：应急装备
+        ├── 机械设备
+        ├── 电子设备
+        └── 救援工具
+
+分散储备点（4个）
+    ├── 东区：生产一线
+    ├── 西区：生活区
+    ├── 南区：港口
+    └── 北区：能源站
+</code></pre></div>
+
+<h3 id="_54">预案体系建设</h3>
+<h4 id="_55">预案框架</h4>
+<p><strong>综合预案结构：</strong></p>
+<div class="codehilite"><pre><span></span><code>总体应急预案
+    │
+    ├── 专项应急预案
+    │   ├── 工业事故预案
+    │   ├── 自然灾害预案
+    │   ├── 公共卫生预案
+    │   └── 社会安全预案
+    │
+    └── 现场处置方案
+        ├── 火灾爆炸
+        ├── 泄露中毒
+        ├── 坍塌事故
+        └── 人员伤亡
+</code></pre></div>
+
+<h4 id="_56">演练机制</h4>
+<p><strong>演练类型与频次：</strong>
+| 演练类型 | 演练内容 | 频次 | 参与人员 | 评估重点 |</p>
+<table>
+<thead>
+<tr>
+<th>演练类型</th>
+<th>演练内容</th>
+<th>频次</th>
+<th>参与人员</th>
+<th>评估重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>桌面推演</td>
+<td>决策流程</td>
+<td>季度</td>
+<td>管理层</td>
+<td>决策效率</td>
+</tr>
+<tr>
+<td>功能演练</td>
+<td>单项技能</td>
+<td>月度</td>
+<td>专业组</td>
+<td>技能熟练度</td>
+</tr>
+<tr>
+<td>综合演练</td>
+<td>全流程</td>
+<td>半年</td>
+<td>全员</td>
+<td>系统协同</td>
+</tr>
+<tr>
+<td>实战演练</td>
+<td>真实场景</td>
+<td>年度</td>
+<td>全员</td>
+<td>实际能力</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_57">恢复重建机制</h3>
+<h4 id="_58">损失评估</h4>
+<p><strong>评估维度：</strong></p>
+<div class="codehilite"><pre><span></span><code>直接损失：
+├── 人员伤亡
+│   ├── 死亡：赔偿+抚恤
+│   ├── 重伤：医疗+补偿
+│   └── 轻伤：医疗费用
+├── 设施损毁
+│   ├── 完全损毁：重置成本
+│   ├── 严重损坏：大修成本
+│   └── 轻微损坏：维修成本
+└── 物资损失
+    ├── 原材料
+    ├── 半成品
+    └── 成品
+
+间接损失：
+├── 生产中断
+│   └── 日损失 × 中断天数
+├── 市场损失
+│   └── 订单违约 + 信誉损失
+└── 环境损失
+    └── 修复成本 + 罚款
+</code></pre></div>
+
+<h4 id="_59">恢复优先级</h4>
+<p><strong>重建序列：</strong></p>
+<div class="codehilite"><pre><span></span><code>优先级1（立即）：
+
+- 生命支持系统
+- 基础医疗设施
+- 应急通信系统
+
+优先级2（24小时内）：
+
+- 供水供电系统
+- 食品供应链
+- 临时住所
+
+优先级3（72小时内）：
+
+- 交通运输
+- 基础生产
+- 废物处理
+
+优先级4（一周内）：
+
+- 全面生产
+- 教育培训
+- 正常生活
+</code></pre></div>
+
+<h3 id="_60">持续改进机制</h3>
+<h4 id="pdca">PDCA循环</h4>
+<div class="codehilite"><pre><span></span><code><span class="nv">Plan</span>（计划）
+├──<span class="w"> </span>风险识别
+├──<span class="w"> </span>制定预案
+└──<span class="w"> </span>资源配置
+<span class="w">    </span>↓
+<span class="k">Do</span>（执行）
+├──<span class="w"> </span>培训演练
+├──<span class="w"> </span>日常管理
+└──<span class="w"> </span>应急响应
+<span class="w">    </span>↓
+<span class="nv">Check</span>（检查）
+├──<span class="w"> </span>效果评估
+├──<span class="w"> </span>问题分析
+└──<span class="w"> </span>经验总结
+<span class="w">    </span>↓
+<span class="nv">Act</span>（改进）
+├──<span class="w"> </span>预案修订
+├──<span class="w"> </span>流程优化
+└──<span class="w"> </span>能力提升
+<span class="w">    </span>↓
+[循环继续]
+</code></pre></div>
+
+<h4 id="_61">学习机制</h4>
+<p><strong>知识管理体系：</strong></p>
+<div class="codehilite"><pre><span></span><code>事故案例库
+├── 内部事故
+│   ├── 事故经过
+│   ├── 原因分析
+│   └── 改进措施
+└── 外部案例
+    ├── 行业事故
+    ├── 最佳实践
+    └── 技术进展
+
+培训体系
+├── 岗前培训
+│   └── 安全基础
+├── 定期培训
+│   └── 技能提升
+└── 专项培训
+    └── 新风险应对
+</code></pre></div>
+
+<hr />
+<h2 id="_62">危机事件触发机制（游戏机制）</h2>
+<h3 id="_63">事件触发算法</h3>
+<div class="codehilite"><pre><span></span><code><span class="c1"># 伪代码示例</span>
+<span class="k">def</span> <span class="nf">calculate_crisis_probability</span><span class="p">():</span>
+    <span class="n">base_prob</span> <span class="o">=</span> <span class="n">get_base_probability</span><span class="p">()</span>
+
+    <span class="c1"># 时间因素</span>
+    <span class="n">time_factor</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">+</span> <span class="p">(</span><span class="n">days_since_last_crisis</span> <span class="o">/</span> <span class="mi">30</span><span class="p">)</span> <span class="o">*</span> <span class="mf">0.2</span>
+
+    <span class="c1"># 发展阶段因素</span>
+    <span class="n">stage_factor</span> <span class="o">=</span> <span class="n">get_stage_risk_factor</span><span class="p">()</span>
+
+    <span class="c1"># 管理水平因素</span>
+    <span class="n">management_factor</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">-</span> <span class="p">(</span><span class="n">safety_investment</span> <span class="o">/</span> <span class="n">optimal_investment</span><span class="p">)</span>
+
+    <span class="c1"># 随机因素</span>
+    <span class="n">random_factor</span> <span class="o">=</span> <span class="n">random</span><span class="p">(</span><span class="mf">0.8</span><span class="p">,</span> <span class="mf">1.2</span><span class="p">)</span>
+
+    <span class="n">final_prob</span> <span class="o">=</span> <span class="n">base_prob</span> <span class="o">*</span> <span class="n">time_factor</span> <span class="o">*</span> <span class="n">stage_factor</span> <span class="o">*</span> <span class="n">management_factor</span> <span class="o">*</span> <span class="n">random_factor</span>
+
+    <span class="k">return</span> <span class="nb">min</span><span class="p">(</span><span class="n">final_prob</span><span class="p">,</span> <span class="mf">0.95</span><span class="p">)</span>  <span class="c1"># 最高95%概率</span>
+</code></pre></div>
+
+<h3 id="_64">连锁反应系统</h3>
+<p><strong>事件链示例：</strong></p>
+<div class="codehilite"><pre><span></span><code>初始事件：矿井坍塌
+    ├── 直接后果
+    │   ├── 3名矿工被困（触发：救援任务）
+    │   └── 铁矿石供应中断（触发：资源危机）
+    ├── 次生事件（24小时后）
+    │   ├── 钢铁生产停滞（触发：产业链危机）
+    │   └── 救援物资消耗（触发：物资短缺）
+    └── 潜在危机（72小时后）
+        ├── 工人士气下降（可能触发：社会动荡）
+        └── 造船进度延误（影响：游戏目标）
+</code></pre></div>
+
+<h3 id="_65">玩家决策影响</h3>
+<p><strong>决策树示例：</strong></p>
+<div class="codehilite"><pre><span></span><code>发现疫情爆发（2例确诊）
+    │
+    ├─A─&gt; 立即全员隔离
+    │     ├── 生产停滞（-80%产能）
+    │     ├── 疫情控制（7天清零）
+    │     └── 士气小幅下降（-10）
+    │
+    ├─B─&gt; 部分隔离+继续生产
+    │     ├── 产能保持（-30%）
+    │     ├── 疫情扩散风险（50%）
+    │     └── 可能大爆发（10+病例）
+    │
+    └─C─&gt; 忽视继续生产
+          ├── 产能正常
+          ├── 疫情必然爆发（20+病例）
+          └── 可能团队崩溃（游戏失败）
+</code></pre></div>
+
+<hr />
+<h2 id="_66">本章总结</h2>
+<p>危机与事件系统是荒岛工业建设中不可分割的重要组成部分。通过本章详细阐述的五大类危机（工业事故、社会动荡、能源危机、自然灾害、疾病爆发）及其应对机制，游戏构建了一个真实而富有挑战性的生存环境。</p>
+<p>关键要点：</p>
+<ol>
+<li><strong>预防优于应急</strong>：投入资源建立预防体系比事后救援更有效</li>
+<li><strong>系统性思维</strong>：危机往往相互关联，需要综合考虑连锁反应</li>
+<li><strong>资源平衡</strong>：在发展与安全之间找到最优平衡点</li>
+<li><strong>持续改进</strong>：每次危机都是学习机会，不断完善应对能力</li>
+<li><strong>团队协作</strong>：危机管理需要全员参与，建立高效指挥体系</li>
+</ol>
+<p>这套危机系统不仅增加了游戏的真实性和挑战性，更重要的是让玩家理解现实工业体系中风险管理的重要性，培养系统思维和危机处理能力。</p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter7.html" class="nav-link prev">← 第七章：核心游戏系统</a><a href="chapter9.html" class="nav-link next">第九章：简单模式流程 - 资源丰富岛 →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

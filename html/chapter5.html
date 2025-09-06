@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第五章：高级制造业</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">荒岛工业：从零到远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第一章：初始求生与资源勘探</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第二章：基础采矿与冶金</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第三章：农业与食品工业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第四章：能源工业发展</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第五章：高级制造业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第六章：造船与远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第七章：核心游戏系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第八章：危机与事件系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第九章：简单模式流程 - 资源丰富岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十章：困难模式流程 - 资源匮乏岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十一章：标准模式流程 - 温带海岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="_1">第五章：高级制造业</h1>
+<h2 id="_2">章节概述</h2>
+<p>当基础工业体系稳定运行，能源供应充足后，是时候向高级制造业进军了。这一阶段将建立精密机械、电子元件、化工产品和智能机器人的生产线，为最终的造船工业提供必要的高端零部件和自动化支持。</p>
+<h2 id="_3">发展阶段</h2>
+<div class="codehilite"><pre><span></span><code>基础阶段（第60-90天）
+├── 机械加工车间
+├── 简单电路板生产
+└── 基础化工反应釜
+
+中级阶段（第90-120天）
+├── 精密机床制造
+├── 集成电路生产
+├── 精细化工产线
+└── 第一代工业机器人
+
+高级阶段（第120-150天）
+├── 数控加工中心
+├── 微电子制造
+├── 特种材料合成
+└── 智能机器人工厂
+</code></pre></div>
+
+<hr />
+<h2 id="_4">一、机械制造</h2>
+<h3 id="11">1.1 基础机械加工</h3>
+<h4 id="_5">车床制造</h4>
+<p>从最基础的车床开始，这是一切精密加工的起点。</p>
+<p><strong>手动车床建造</strong></p>
+<ul>
+<li>主轴系统：使用钢材锻造，配合轴承</li>
+<li>进给系统：丝杠螺母传动</li>
+<li>刀架系统：四方刀架，手动换刀</li>
+<li>动力系统：初期使用电机驱动</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>车床结构图：
+     ┌─────────────────────────────┐
+     │  主轴箱    床身    尾座      │
+     │  [===]━━━━━━━━━━━━━[==]     │
+     │    ↑        ↑        ↑       │
+     │  电机    刀架    顶尖       │
+     └─────────────────────────────┘
+</code></pre></div>
+
+<p><strong>生产能力提升</strong></p>
+<ul>
+<li>第一代：手动车床，精度0.1mm</li>
+<li>第二代：半自动车床，精度0.05mm</li>
+<li>第三代：数控车床，精度0.01mm</li>
+</ul>
+<h4 id="_6">铣床与钻床</h4>
+<p><strong>立式铣床</strong>
+用于平面加工和槽加工：</p>
+<ul>
+<li>主轴垂直布置</li>
+<li>工作台可三向移动</li>
+<li>适合加工箱体类零件</li>
+</ul>
+<p><strong>钻床系列</strong></p>
+<ul>
+<li>台式钻床：小型零件钻孔</li>
+<li>立式钻床：中型零件加工</li>
+<li>摇臂钻床：大型零件加工</li>
+</ul>
+<h3 id="12">1.2 精密机械制造</h3>
+<h4 id="_7">数控机床开发</h4>
+<p><strong>数控系统组成</strong></p>
+<div class="codehilite"><pre><span></span><code>输入装置 → 数控装置 → 伺服系统 → 机床本体
+    ↑          ↓           ↓          ↓
+    └──── 位置检测 ←──── 反馈 ←────┘
+</code></pre></div>
+
+<p><strong>关键技术突破</strong></p>
+<ol>
+<li>
+<p><strong>伺服电机制造</strong>
+   - 永磁同步电机
+   - 编码器集成
+   - 闭环控制系统</p>
+</li>
+<li>
+<p><strong>滚珠丝杠生产</strong>
+   - 高精度螺纹磨削
+   - 预紧力调整
+   - 润滑系统设计</p>
+</li>
+<li>
+<p><strong>数控系统编程</strong>
+   - G代码解释器
+   - 插补算法实现
+   - 实时控制系统</p>
+</li>
+</ol>
+<h4 id="_8">加工中心建设</h4>
+<p><strong>三轴加工中心</strong></p>
+<ul>
+<li>X/Y/Z三向联动</li>
+<li>自动换刀系统（ATC）</li>
+<li>刀库容量：24把刀具</li>
+<li>加工精度：±0.005mm</li>
+</ul>
+<p><strong>五轴加工中心</strong></p>
+<ul>
+<li>增加A/B旋转轴</li>
+<li>复杂曲面加工能力</li>
+<li>适合叶轮、叶片制造</li>
+<li>为船用螺旋桨加工准备</li>
+</ul>
+<h3 id="13">1.3 精密测量系统</h3>
+<h4 id="_9">测量工具制造</h4>
+<p><strong>游标卡尺生产线</strong></p>
+<ul>
+<li>不锈钢材料</li>
+<li>激光刻度</li>
+<li>精度0.02mm</li>
+</ul>
+<p><strong>千分尺系列</strong></p>
+<ul>
+<li>外径千分尺</li>
+<li>内径千分尺</li>
+<li>深度千分尺</li>
+<li>精度0.001mm</li>
+</ul>
+<p><strong>三坐标测量机</strong></p>
+<ul>
+<li>花岗岩基座</li>
+<li>气浮导轨</li>
+<li>测头系统</li>
+<li>软件开发</li>
+</ul>
+<hr />
+<h2 id="_10">二、电子工业</h2>
+<h3 id="21">2.1 基础电子元件</h3>
+<h4 id="_11">被动元件生产</h4>
+<p><strong>电阻制造</strong></p>
+<ul>
+<li>碳膜电阻：涂覆工艺</li>
+<li>金属膜电阻：溅射工艺</li>
+<li>线绕电阻：精密绕线</li>
+</ul>
+<p><strong>电容生产</strong></p>
+<ul>
+<li>电解电容：铝箔腐蚀、化成</li>
+<li>陶瓷电容：多层陶瓷烧结</li>
+<li>薄膜电容：塑料薄膜卷绕</li>
+</ul>
+<p><strong>电感与变压器</strong></p>
+<ul>
+<li>磁芯制造：铁氧体烧结</li>
+<li>线圈绕制：自动绕线机</li>
+<li>绝缘处理：浸漆烘干</li>
+</ul>
+<h4 id="_12">半导体器件</h4>
+<p><strong>二极管生产线</strong></p>
+<ul>
+<li>硅片切割</li>
+<li>扩散工艺</li>
+<li>金属化</li>
+<li>封装测试</li>
+</ul>
+<p><strong>晶体管制造</strong></p>
+<ul>
+<li>NPN/PNP型</li>
+<li>场效应管</li>
+<li>功率器件</li>
+<li>散热设计</li>
+</ul>
+<h3 id="22-pcb">2.2 印刷电路板（PCB）</h3>
+<h4 id="pcb">PCB生产工艺</h4>
+<p><strong>基板制作流程</strong></p>
+<div class="codehilite"><pre><span></span><code>覆铜板 → 钻孔 → 电镀 → 图形转移 → 蚀刻 → 阻焊 → 字符印刷 → 表面处理
+</code></pre></div>
+
+<p><strong>关键设备建设</strong></p>
+<ol>
+<li>
+<p><strong>数控钻床</strong>
+   - 高速主轴（60000rpm）
+   - 自动换刀
+   - 真空吸附台</p>
+</li>
+<li>
+<p><strong>电镀生产线</strong>
+   - 化学镀铜
+   - 电镀铜/锡
+   - 废水处理系统</p>
+</li>
+<li>
+<p><strong>曝光机</strong>
+   - UV光源
+   - 真空密着
+   - 自动对位</p>
+</li>
+</ol>
+<p><strong>多层板技术</strong></p>
+<ul>
+<li>层压工艺</li>
+<li>盲埋孔技术</li>
+<li>阻抗控制</li>
+<li>高密度互连（HDI）</li>
+</ul>
+<h3 id="23">2.3 集成电路制造</h3>
+<h4 id="ic">简单IC生产</h4>
+<p><strong>基础芯片制造</strong>
+虽然无法达到纳米级工艺，但可以生产微米级芯片：</p>
+<p><strong>工艺流程</strong></p>
+<ol>
+<li>
+<p><strong>晶圆准备</strong>
+   - 硅锭生长（直拉法）
+   - 切片研磨
+   - 清洗抛光</p>
+</li>
+<li>
+<p><strong>前道工序</strong>
+   - 氧化：形成SiO2绝缘层
+   - 光刻：图形转移
+   - 刻蚀：去除多余材料
+   - 掺杂：离子注入</p>
+</li>
+<li>
+<p><strong>后道工序</strong>
+   - 金属化：铝线连接
+   - 钝化：保护层
+   - 划片：晶圆切割
+   - 封装：塑封或陶瓷封装</p>
+</li>
+</ol>
+<p><strong>可生产芯片类型</strong></p>
+<ul>
+<li>运算放大器</li>
+<li>555定时器</li>
+<li>简单微控制器（8位）</li>
+<li>存储芯片（EEPROM）</li>
+</ul>
+<h4 id="_13">封装测试</h4>
+<p><strong>封装形式</strong></p>
+<ul>
+<li>DIP（双列直插）</li>
+<li>SOP（小外形封装）</li>
+<li>QFP（四方扁平封装）</li>
+<li>BGA（球栅阵列）预研</li>
+</ul>
+<p><strong>测试设备</strong></p>
+<ul>
+<li>探针台</li>
+<li>测试仪</li>
+<li>老化箱</li>
+<li>可靠性测试</li>
+</ul>
+<hr />
+<h2 id="_14">三、化工产业</h2>
+<h3 id="31">3.1 基础化工</h3>
+<h4 id="_15">无机化工</h4>
+<p><strong>硫酸生产</strong>
+接触法工艺：</p>
+<div class="codehilite"><pre><span></span><code>硫磺 → 焚烧 → SO2 → 催化氧化 → SO3 → 吸收 → H2SO4
+      (空气)     (V2O5催化剂)      (浓硫酸)
+</code></pre></div>
+
+<p><strong>烧碱生产</strong>
+电解法：</p>
+<div class="codehilite"><pre><span></span><code>饱和食盐水 → 电解槽 → NaOH + Cl2 + H2
+            (隔膜法)
+</code></pre></div>
+
+<p><strong>合成氨工业</strong></p>
+<div class="codehilite"><pre><span></span><code>N2 + 3H2 ⇌ 2NH3 (高温高压，铁催化剂)
+</code></pre></div>
+
+<h4 id="_16">有机化工基础</h4>
+<p><strong>甲醇合成</strong>
+从合成气制甲醇：</p>
+<div class="codehilite"><pre><span></span><code>CO + 2H2 → CH3OH (铜基催化剂)
+</code></pre></div>
+
+<p><strong>乙烯生产</strong>
+乙醇脱水法（小规模）：</p>
+<div class="codehilite"><pre><span></span><code>C2H5OH → C2H4 + H2O (氧化铝催化剂，170°C)
+</code></pre></div>
+
+<h3 id="32">3.2 精细化工</h3>
+<h4 id="_17">塑料生产</h4>
+<p><strong>聚乙烯（PE）</strong></p>
+<ul>
+<li>低密度PE：高压法</li>
+<li>高密度PE：低压法</li>
+<li>应用：管材、薄膜、容器</li>
+</ul>
+<p><strong>聚丙烯（PP）</strong></p>
+<ul>
+<li>Ziegler-Natta催化剂</li>
+<li>注塑级、拉丝级</li>
+<li>应用：零件、纤维、包装</li>
+</ul>
+<p><strong>聚氯乙烯（PVC）</strong></p>
+<ul>
+<li>悬浮聚合法</li>
+<li>增塑剂配方</li>
+<li>应用：管道、电缆、型材</li>
+</ul>
+<p><strong>工程塑料</strong></p>
+<ul>
+<li>尼龙（PA）：己内酰胺开环</li>
+<li>聚碳酸酯（PC）：光学级材料</li>
+<li>ABS：三元共聚物</li>
+</ul>
+<h4 id="_18">橡胶工业</h4>
+<p><strong>天然橡胶处理</strong></p>
+<ul>
+<li>胶乳采集（如果岛上有橡胶树）</li>
+<li>凝固、干燥</li>
+<li>硫化配方</li>
+</ul>
+<p><strong>合成橡胶</strong></p>
+<ul>
+<li>丁苯橡胶（SBR）</li>
+<li>丁腈橡胶（NBR）</li>
+<li>硅橡胶：耐高温密封</li>
+</ul>
+<h3 id="33">3.3 特种材料</h3>
+<h4 id="_19">复合材料</h4>
+<p><strong>碳纤维生产</strong></p>
+<div class="codehilite"><pre><span></span><code>聚丙烯腈纤维 → 预氧化 → 碳化 → 石墨化 → 表面处理 → 碳纤维
+             (200-300°C) (1000°C) (2000°C)
+</code></pre></div>
+
+<p><strong>玻璃纤维</strong></p>
+<ul>
+<li>玻璃熔融</li>
+<li>拉丝成型</li>
+<li>浸润剂处理</li>
+<li>编织成布</li>
+</ul>
+<p><strong>树脂基体</strong></p>
+<ul>
+<li>环氧树脂：高强度结构件</li>
+<li>酚醛树脂：耐高温部件</li>
+<li>不饱和聚酯：一般用途</li>
+</ul>
+<h4 id="_20">高性能涂料</h4>
+<p><strong>防腐涂料</strong></p>
+<ul>
+<li>环氧底漆</li>
+<li>聚氨酯面漆</li>
+<li>富锌底漆</li>
+</ul>
+<p><strong>特种涂料</strong></p>
+<ul>
+<li>防污涂料：船底专用</li>
+<li>耐高温涂料：发动机部件</li>
+<li>绝缘涂料：电气设备</li>
+</ul>
+<hr />
+<h2 id="_21">四、机器人生产线</h2>
+<h3 id="41">4.1 第一代工业机器人</h3>
+<h4 id="_22">机械臂设计</h4>
+<p><strong>基础构型</strong></p>
+<div class="codehilite"><pre><span></span><code>     旋转关节
+         ↓
+    ┌────●────┐
+    │         │ 大臂
+    │         │
+    └────●────┘
+         ↓
+    ┌────●────┐
+    │         │ 小臂
+    │         │
+    └────●────┘
+         ↓
+      [夹具]
+</code></pre></div>
+
+<p><strong>关节设计</strong></p>
+<ul>
+<li>谐波减速器：高精度传动</li>
+<li>伺服电机：精确控制</li>
+<li>编码器：位置反馈</li>
+<li>制动器：安全保护</li>
+</ul>
+<p><strong>负载能力</strong></p>
+<ul>
+<li>轻载型：5-20kg</li>
+<li>中载型：20-100kg</li>
+<li>重载型：100-500kg</li>
+</ul>
+<h4 id="_23">控制系统</h4>
+<p><strong>硬件架构</strong></p>
+<div class="codehilite"><pre><span></span><code>上位机 ← → 运动控制器 ← → 伺服驱动器 ← → 电机
+   ↑           ↓              ↓
+示教器    I/O模块      编码器反馈
+</code></pre></div>
+
+<p><strong>软件开发</strong></p>
+<ul>
+<li>运动学算法：正逆运动学</li>
+<li>轨迹规划：点到点、连续路径</li>
+<li>示教编程：简化操作</li>
+<li>安全监控：碰撞检测</li>
+</ul>
+<h3 id="42">4.2 专用机器人</h3>
+<h4 id="_24">焊接机器人</h4>
+<p><strong>系统组成</strong></p>
+<ul>
+<li>六轴机械臂</li>
+<li>焊枪及送丝机构</li>
+<li>保护气体系统</li>
+<li>焊缝跟踪传感器</li>
+</ul>
+<p><strong>工艺参数</strong></p>
+<ul>
+<li>焊接电流/电压</li>
+<li>焊接速度</li>
+<li>摆动参数</li>
+<li>多层多道焊接</li>
+</ul>
+<h4 id="_25">搬运机器人</h4>
+<p><strong>AGV（自动导引车）</strong></p>
+<div class="codehilite"><pre><span></span><code>   ┌─────────────┐
+   │ 载货平台     │
+   ├─────────────┤
+   │ 控制系统     │
+   │ 电池组       │
+   ├─────────────┤
+   │◎    驱动轮  ◎│
+   └─────────────┘
+</code></pre></div>
+
+<p><strong>导航方式</strong></p>
+<ul>
+<li>磁条导航：简单可靠</li>
+<li>激光导航：灵活精确</li>
+<li>视觉导航：智能避障</li>
+</ul>
+<h4 id="_26">装配机器人</h4>
+<p><strong>精密装配</strong></p>
+<ul>
+<li>视觉定位系统</li>
+<li>力控传感器</li>
+<li>柔顺控制</li>
+<li>误差补偿</li>
+</ul>
+<p><strong>应用场景</strong></p>
+<ul>
+<li>电子产品组装</li>
+<li>精密零件装配</li>
+<li>质量检测</li>
+<li>包装码垛</li>
+</ul>
+<h3 id="43">4.3 智能机器人系统</h3>
+<h4 id="_27">机器视觉</h4>
+<p><strong>硬件系统</strong></p>
+<ul>
+<li>工业相机：CCD/CMOS</li>
+<li>镜头：定焦/变焦</li>
+<li>光源：LED环形光</li>
+<li>图像采集卡</li>
+</ul>
+<p><strong>算法开发</strong></p>
+<ul>
+<li>图像预处理：滤波、增强</li>
+<li>特征提取：边缘、角点</li>
+<li>模式识别：模板匹配</li>
+<li>深度学习：缺陷检测</li>
+</ul>
+<h4 id="_28">协作机器人</h4>
+<p><strong>安全特性</strong></p>
+<ul>
+<li>力矩限制</li>
+<li>速度监控</li>
+<li>安全空间</li>
+<li>碰撞检测</li>
+</ul>
+<p><strong>人机协作</strong></p>
+<ul>
+<li>共享工作空间</li>
+<li>直接示教</li>
+<li>语音交互</li>
+<li>手势识别</li>
+</ul>
+<h3 id="44">4.4 机器人工厂布局</h3>
+<h4 id="_29">生产线设计</h4>
+<p><strong>柔性制造单元</strong></p>
+<div class="codehilite"><pre><span></span><code>┌──────────────────────────────────┐
+│  上料站 → 加工站 → 检测站 → 下料站 │
+│     ↑        ↓        ↓        ↓  │
+│   AGV ← 机器人 ← 机器人 ← 机器人  │
+└──────────────────────────────────┘
+</code></pre></div>
+
+<p><strong>集成控制</strong></p>
+<ul>
+<li>MES系统：制造执行</li>
+<li>SCADA：监控采集</li>
+<li>PLC网络：底层控制</li>
+<li>数据分析：优化改进</li>
+</ul>
+<hr />
+<h2 id="_30">生产链整合</h2>
+<h3 id="_31">核心生产链</h3>
+<div class="codehilite"><pre><span></span><code>机械制造
+├── 钢材 → 机床 → 精密零件 → 机器人本体
+└── 铸件 → 加工 → 标准件 → 装配
+
+电子工业
+├── 硅片 → 芯片 → 电路板 → 控制器
+└── 元件 → 组装 → 测试 → 成品
+
+化工产业
+├── 原料 → 反应 → 分离 → 产品
+└── 石油 → 裂解 → 聚合 → 塑料
+
+机器人集成
+├── 机械 + 电子 + 软件 → 机器人
+└── 测试 → 调试 → 应用 → 优化
+</code></pre></div>
+
+<h3 id="_32">关键技术指标</h3>
+<p><strong>机械加工</strong></p>
+<ul>
+<li>加工精度：0.001mm</li>
+<li>表面粗糙度：Ra0.8</li>
+<li>生产效率：提升500%</li>
+</ul>
+<p><strong>电子制造</strong></p>
+<ul>
+<li>PCB层数：8层</li>
+<li>芯片制程：10μm</li>
+<li>良品率：95%</li>
+</ul>
+<p><strong>化工生产</strong></p>
+<ul>
+<li>转化率：85%以上</li>
+<li>纯度：99%以上</li>
+<li>能耗：降低30%</li>
+</ul>
+<p><strong>机器人性能</strong></p>
+<ul>
+<li>重复精度：±0.05mm</li>
+<li>工作速度：2m/s</li>
+<li>MTBF：10000小时</li>
+</ul>
+<hr />
+<h2 id="_33">发展里程碑</h2>
+<h3 id="60-90">第一阶段（60-90天）</h3>
+<p>✓ 建立机械加工车间
+✓ 生产基础电子元件
+✓ 启动基础化工生产
+✓ 第一台工业机器人下线</p>
+<h3 id="90-120">第二阶段（90-120天）</h3>
+<p>✓ 数控机床批量生产
+✓ PCB生产线投产
+✓ 工程塑料量产
+✓ 机器人应用于生产线</p>
+<h3 id="120-150">第三阶段（120-150天）</h3>
+<p>✓ 五轴加工中心运行
+✓ 简单芯片自主生产
+✓ 复合材料批量制造
+✓ 全自动化工厂建成</p>
+<hr />
+<h2 id="_34">技术难点与解决方案</h2>
+<h3 id="_35">精度控制</h3>
+<p><strong>问题</strong>：加工精度不足
+<strong>方案</strong>：</p>
+<ul>
+<li>恒温车间</li>
+<li>误差补偿</li>
+<li>在线测量</li>
+<li>闭环控制</li>
+</ul>
+<h3 id="_36">材料短缺</h3>
+<p><strong>问题</strong>：特种材料依赖进口
+<strong>方案</strong>：</p>
+<ul>
+<li>材料替代研究</li>
+<li>回收再利用</li>
+<li>工艺优化减少用量</li>
+<li>本地化生产</li>
+</ul>
+<h3 id="_37">人才培养</h3>
+<p><strong>问题</strong>：专业技术人员不足
+<strong>方案</strong>：</p>
+<ul>
+<li>AI辅助培训</li>
+<li>轮岗学习</li>
+<li>操作标准化</li>
+<li>知识库建设</li>
+</ul>
+<hr />
+<h2 id="ai">与AI助手的协作</h2>
+<h3 id="_38">技术咨询</h3>
+<p><strong>机械设计</strong></p>
+<ul>
+<li>"如何设计高精度主轴？"</li>
+<li>"滚珠丝杠的预紧力如何调整？"</li>
+<li>"数控系统的插补算法原理"</li>
+</ul>
+<p><strong>电子技术</strong></p>
+<ul>
+<li>"PCB设计的EMC考虑"</li>
+<li>"开关电源的环路补偿"</li>
+<li>"FPGA在运动控制中的应用"</li>
+</ul>
+<p><strong>化工工艺</strong></p>
+<ul>
+<li>"如何提高催化剂活性？"</li>
+<li>"精馏塔的设计计算"</li>
+<li>"聚合反应的温度控制"</li>
+</ul>
+<p><strong>机器人编程</strong></p>
+<ul>
+<li>"六轴机器人的逆运动学求解"</li>
+<li>"视觉伺服控制算法"</li>
+<li>"多机器人协调控制"</li>
+</ul>
+<h3 id="_39">故障诊断</h3>
+<p>AI助手可协助：</p>
+<ul>
+<li>设备异常声音分析</li>
+<li>产品缺陷原因推理</li>
+<li>工艺参数优化建议</li>
+<li>预测性维护方案</li>
+</ul>
+<hr />
+<h2 id="_40">本章小结</h2>
+<p>高级制造业的建立标志着荒岛工业体系进入成熟阶段。通过机械、电子、化工和机器人四大支柱产业的协同发展，不仅为造船工业提供了必要的技术和设备支撑，更重要的是建立了一个可持续发展的现代化工业体系。</p>
+<p>这一阶段的成功关键在于：</p>
+<ol>
+<li><strong>技术积累</strong>：从基础到高级的渐进式发展</li>
+<li><strong>系统集成</strong>：各产业链的有机结合</li>
+<li><strong>自动化提升</strong>：机器人广泛应用</li>
+<li><strong>质量控制</strong>：建立完善的标准体系</li>
+</ol>
+<p>下一步，我们将利用这些高级制造能力，开始最终目标——造船工业的建设。</p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter4.html" class="nav-link prev">← 第四章：能源工业发展</a><a href="chapter6.html" class="nav-link next">第六章：造船与远航 →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

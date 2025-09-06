@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第十一章：标准模式流程 - 温带海岛</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">荒岛工业：从零到远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第一章：初始求生与资源勘探</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第二章：基础采矿与冶金</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第三章：农业与食品工业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第四章：能源工业发展</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第五章：高级制造业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第六章：造船与远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第七章：核心游戏系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第八章：危机与事件系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第九章：简单模式流程 - 资源丰富岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十章：困难模式流程 - 资源匮乏岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十一章：标准模式流程 - 温带海岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="-">第十一章：标准模式流程 - 温带海岛</h1>
+<h2 id="_1">荒岛设定：温带海岛</h2>
+<h3 id="_2">地理特征</h3>
+<div class="codehilite"><pre><span></span><code>        北：岩石海岸（花岗岩）
+           ╱╲
+          ╱丘陵╲
+    ┌────┴────┴───┐
+    │   草原区    │ 面积：约20平方公里
+西：│    ┌───┐   │东：
+河口│    │淡水│   │混合林
+    │    │ 湖 │   │山坡
+    │    └───┘   │（铁矿）
+    │   沼泽地    │
+    └─────────────┘
+        南：沙质海湾
+</code></pre></div>
+
+<h3 id="_3">地理环境详情</h3>
+<p><strong>地形特征</strong></p>
+<ul>
+<li>总面积：20平方公里（约5km×4km椭圆形）</li>
+<li>最高点：北部丘陵280米（花岗岩构造）</li>
+<li>地势：北高南低，中部平原，呈阶梯状分布</li>
+<li>海岸线：12公里，多样化（岩岸4km，沙滩3km，河口湿地2km，混合型3km）</li>
+<li>坡度分布：</li>
+<li>平原区（&lt;5°）：40%面积</li>
+<li>缓坡区（5-15°）：35%面积</li>
+<li>陡坡区（&gt;15°）：25%面积</li>
+</ul>
+<p><strong>气候条件</strong></p>
+<ul>
+<li>类型：温带海洋性气候（类似英国南部）</li>
+<li>年均温：15°C（冬季5°C，夏季25°C）</li>
+<li>极端温度：最低-5°C（1月），最高32°C（7月）</li>
+<li>降水量：年均800mm，分布较均匀</li>
+<li>春季（3-5月）：180mm</li>
+<li>夏季（6-8月）：150mm</li>
+<li>秋季（9-11月）：220mm</li>
+<li>冬季（12-2月）：250mm</li>
+<li>季节：四季分明，冬季偶有霜冻（年均30天）</li>
+<li>风况：</li>
+<li>盛行风：西风带，年均风速12km/h</li>
+<li>季风：夏季东南风，冬季西北风</li>
+<li>极端：秋季风暴可达60km/h</li>
+<li>日照：年均1800小时，夏季日长16小时</li>
+</ul>
+<p><strong>水文系统</strong></p>
+<ul>
+<li>淡水湖：</li>
+<li>面积：0.8平方公里</li>
+<li>深度：平均8米，最深12米</li>
+<li>容量：640万立方米</li>
+<li>补给：雨水60%，地下水30%，河流10%</li>
+<li>鱼类：鲤鱼、鲈鱼、鳟鱼等十余种</li>
+<li>河流系统：</li>
+<li>主河：季节性河流，全长8公里</li>
+<li>流量：雨季0.8m³/秒，旱季0.2m³/秒</li>
+<li>支流：3条常年小溪，总流量0.1m³/秒</li>
+<li>水力潜能：理论蕴藏量50kW</li>
+<li>地下水：</li>
+<li>水位：4-6米（平原），8-12米（丘陵）</li>
+<li>水质：TDS&lt;500mg/L，可直接饮用</li>
+<li>补给速率：5mm/天（雨后）</li>
+<li>含水层：砂砾层，厚度10-20米</li>
+<li>湿地系统：</li>
+<li>沼泽面积：2平方公里</li>
+<li>水深：0.3-1.5米</li>
+<li>泥炭层：厚0.5-2米</li>
+</ul>
+<h3 id="_4">资源配置（中等水平）</h3>
+<h4 id="_5">矿产资源</h4>
+<p><strong>金属矿产</strong></p>
+<ul>
+<li><strong>铁矿</strong>（东部山坡）：</li>
+<li>磁铁矿：<ul>
+<li>储量：10万吨</li>
+<li>品位：Fe 45%（Fe₃O₄ 62%）</li>
+<li>分布：3个矿体，最大单体3万吨</li>
+<li>埋深：0-30米</li>
+</ul>
+</li>
+<li>褐铁矿：<ul>
+<li>储量：5万吨</li>
+<li>品位：Fe 35%（Fe₂O₃·nH₂O）</li>
+<li>分布：表层风化带</li>
+<li>易采性：露天可采</li>
+</ul>
+</li>
+<li>
+<p>开采条件：</p>
+<ul>
+<li>剥采比：2:1</li>
+<li>需要简单爆破和破碎</li>
+<li>运距：距营地3公里</li>
+</ul>
+</li>
+<li>
+<p><strong>铜矿</strong>（零散分布）：</p>
+</li>
+<li>黄铜矿（CuFeS₂）：<ul>
+<li>储量：8000吨矿石</li>
+<li>品位：Cu 1.5%，可选到25%</li>
+<li>伴生：Zn 0.3%，Pb 0.1%，Ag 10g/t</li>
+</ul>
+</li>
+<li>孔雀石（表层氧化）：<ul>
+<li>储量：500吨</li>
+<li>品位：Cu 5%</li>
+<li>可直接冶炼</li>
+</ul>
+</li>
+<li>
+<p>开采条件：</p>
+<ul>
+<li>矿脉宽度：0.5-2米</li>
+<li>需要浮选设备</li>
+</ul>
+</li>
+<li>
+<p><strong>煤炭</strong>（北部丘陵）：</p>
+</li>
+<li>褐煤储量：<ul>
+<li>可采储量：20万吨</li>
+<li>远景储量：50万吨</li>
+</ul>
+</li>
+<li>煤质分析：<ul>
+<li>热值：4000大卡/公斤</li>
+<li>水分：15%</li>
+<li>灰分：20%</li>
+<li>硫分：1.2%</li>
+</ul>
+</li>
+<li>开采条件：<ul>
+<li>煤层厚度：2-4米</li>
+<li>埋深：5-15米</li>
+<li>倾角：15°</li>
+</ul>
+</li>
+</ul>
+<p><strong>非金属矿产</strong></p>
+<ul>
+<li>石灰岩：</li>
+<li>储量：&gt;100万吨</li>
+<li>CaCO₃含量：92%</li>
+<li>用途：水泥、石灰、建筑石材</li>
+<li>黏土：</li>
+<li>储量：&gt;50万吨</li>
+<li>类型：高岭土、膨润土、普通黏土</li>
+<li>用途：陶瓷、砖瓦、水泥原料</li>
+<li>石英砂：</li>
+<li>储量：&gt;30万吨</li>
+<li>SiO₂含量：95%</li>
+<li>粒度：0.1-2mm</li>
+<li>用途：玻璃、铸造、建筑</li>
+<li>海盐潜力：</li>
+<li>海水盐度：3.5%</li>
+<li>可建盐田面积：10公顷</li>
+<li>年产潜力：500吨</li>
+<li>其他：</li>
+<li>花岗岩：建筑石材，储量巨大</li>
+<li>片麻岩：可作研磨材料</li>
+<li>河沙砾：建筑骨料</li>
+</ul>
+<p><strong>稀缺矿产</strong></p>
+<ul>
+<li>无铝土矿（需从黏土提取氧化铝）</li>
+<li>无稀土（影响高级磁材）</li>
+<li>无贵金属（少量伴生银除外）</li>
+<li>无油气（只有少量泥炭）</li>
+<li>无天然硫磺（需从黄铁矿提取）</li>
+</ul>
+<h4 id="_6">生物资源</h4>
+<p><strong>植被分布</strong></p>
+<ul>
+<li><strong>混合林</strong>（东部，5平方公里）：</li>
+<li>树种组成：<ul>
+<li>橡树（40%）：优质硬木，单株蓄积2-5m³</li>
+<li>松树（35%）：建筑用材，树脂丰富</li>
+<li>桦树（15%）：燃料材，生长快</li>
+<li>其他（10%）：榆树、枫树、山毛榉</li>
+</ul>
+</li>
+<li>林业资源：<ul>
+<li>木材储量：10万立方米</li>
+<li>年生长量：2000立方米</li>
+<li>可持续采伐：1500立方米/年</li>
+</ul>
+</li>
+<li>
+<p>林下资源：</p>
+<ul>
+<li>蘑菇：年产500公斤</li>
+<li>坚果：橡实2吨/年，可制淀粉</li>
+<li>药材：20余种草药</li>
+<li>树脂：年产200公斤</li>
+</ul>
+</li>
+<li>
+<p><strong>草原</strong>（中部，8平方公里）：</p>
+</li>
+<li>草种构成：<ul>
+<li>禾本科（60%）：适合放牧</li>
+<li>豆科（20%）：固氮改土</li>
+<li>杂类草（20%）：部分可食用</li>
+</ul>
+</li>
+<li>土壤条件：<ul>
+<li>土层厚度：30-80cm</li>
+<li>有机质：2.5%</li>
+<li>pH值：6.5-7.0</li>
+<li>肥力等级：中等，需要改良</li>
+</ul>
+</li>
+<li>
+<p>载畜量：</p>
+<ul>
+<li>理论承载：500羊单位</li>
+<li>建议载畜：300羊单位</li>
+<li>轮牧周期：3-4块轮换</li>
+</ul>
+</li>
+<li>
+<p><strong>沼泽湿地</strong>（南部，2平方公里）：</p>
+</li>
+<li>植被类型：<ul>
+<li>芦苇（50%）：造纸、编织、建材</li>
+<li>香蒲（20%）：纤维、食用根茎</li>
+<li>水生植物（30%）：净化水质</li>
+</ul>
+</li>
+<li>泥炭资源：<ul>
+<li>储量：20万立方米</li>
+<li>厚度：0.5-2米</li>
+<li>热值：2500大卡/公斤</li>
+<li>年可采：5000吨（可持续）</li>
+</ul>
+</li>
+<li>渔业潜力：<ul>
+<li>鱼类密度：200公斤/公顷</li>
+<li>虾蟹：50公斤/公顷</li>
+<li>贝类：丰富</li>
+</ul>
+</li>
+</ul>
+<p><strong>动物资源</strong></p>
+<ul>
+<li>陆生动物：</li>
+<li>野兔：200只（繁殖快，年增4倍）</li>
+<li>鹿：30头（可驯化）</li>
+<li>野猪：10头（杂食，破坏力强）</li>
+<li>狐狸：20只（皮毛价值）</li>
+<li>小型哺乳类：松鼠、鼬等</li>
+<li>水生动物：</li>
+<li>淡水鱼：<ul>
+<li>鲤鱼：最大个体10公斤</li>
+<li>鲈鱼：肉质鲜美</li>
+<li>鳟鱼：需清洁水质</li>
+<li>鳗鱼：营养丰富</li>
+</ul>
+</li>
+<li>海洋资源：<ul>
+<li>近海鱼类：鳕鱼、鲱鱼、比目鱼</li>
+<li>贝类：牡蛎、扇贝、贻贝</li>
+<li>海藻：可食用，富含碘</li>
+<li>虾蟹：季节性洄游</li>
+</ul>
+</li>
+<li>鸟类资源：</li>
+<li>留鸟：50余种，包括野鸡、鸽子</li>
+<li>候鸟：春秋过境，雁鸭类为主</li>
+<li>海鸟：鸥类，蛋白质来源</li>
+</ul>
+<p><strong>可种植作物</strong></p>
+<ul>
+<li>粮食作物：</li>
+<li>小麦：亩产200-300公斤</li>
+<li>大麦：耐寒，可酿酒</li>
+<li>燕麦：饲料兼用</li>
+<li>马铃薯：亩产1500公斤</li>
+<li>玉米：夏季限定，需灌溉</li>
+<li>蔬菜作物：</li>
+<li>根茎类：萝卜、胡萝卜、甜菜</li>
+<li>叶菜类：白菜、甘蓝、菠菜</li>
+<li>葱蒜类：洋葱、大蒜、韭菜</li>
+<li>豆类：豌豆、蚕豆、菜豆</li>
+<li>经济作物：</li>
+<li>亚麻：纤维和油料</li>
+<li>大麻：纤维（绳索）</li>
+<li>烟草：少量试种</li>
+<li>药用植物：薄荷、洋甘菊等</li>
+<li>果树潜力：</li>
+<li>苹果、梨：3-4年挂果</li>
+<li>浆果：草莓、蓝莓、黑莓</li>
+<li>坚果：榛子、栗子（野生改良）</li>
+</ul>
+<h4 id="_7">资源挑战</h4>
+<p><strong>季节性挑战</strong></p>
+<ul>
+<li>冬季：取暖需求大，农业停滞</li>
+<li>春季：播种期短，需抓紧时机</li>
+<li>夏季：可能干旱，需储水</li>
+<li>秋季：收获期集中，人手紧张</li>
+</ul>
+<p><strong>技术瓶颈</strong></p>
+<ul>
+<li>铁矿品位偏低，需要选矿</li>
+<li>铜矿贫化，提取困难</li>
+<li>煤炭质量差，需要洗选</li>
+<li>缺少高级材料原料</li>
+</ul>
+<p><strong>地理限制</strong></p>
+<ul>
+<li>无天然深水港，需要建设</li>
+<li>冬季海况恶劣，影响航行</li>
+<li>耕地分散，需要开垦</li>
+<li>淡水分布不均</li>
+</ul>
+<hr />
+<h2 id="0-270">发展时间线（0-270天）</h2>
+<h3 id="day-0-45">第一阶段：初期建设（Day 0-45）</h3>
+<h4 id="day-1-7">Day 1-7：紧急安置</h4>
+<p><strong>Day 1：坠机幸存</strong></p>
+<ul>
+<li>08:00 - 飞机迫降在南部海湾沙滩</li>
+<li>滑行距离：200米</li>
+<li>机体损毁：60%，机翼折断</li>
+<li>可回收材料：铝合金2吨、电线500米、座椅布料</li>
+<li>人员状况：</li>
+<li>总人数：10人（工程师4人、科学家3人、医生1人、飞行员2人）</li>
+<li>伤情：3人轻伤（擦伤、扭伤）</li>
+<li>士气：紧张但可控</li>
+<li>初始物资清点：</li>
+<li>太阳能板系统（100kW）：完好，含逆变器、储能电池（500kWh）</li>
+<li>AI终端：防震箱完好，已启动自检</li>
+<li>应急物资：<ul>
+<li>压缩饼干：100公斤</li>
+<li>罐头食品：50公斤  </li>
+<li>净水药片：1000片</li>
+<li>急救包：5套</li>
+<li>帐篷：5顶</li>
+<li>睡袋：10个</li>
+</ul>
+</li>
+<li>工具装备：<ul>
+<li>多功能工具：10把</li>
+<li>折叠锹：5把</li>
+<li>手锯：3把</li>
+<li>绳索：200米</li>
+<li>防水布：100平方米</li>
+</ul>
+</li>
+</ul>
+<p><strong>紧急决策会议（10:00-11:00）</strong></p>
+<ul>
+<li>优先级确定：
+  1. 伤员处理
+  2. 水源确保
+  3. 临时住所
+  4. 物资转移
+  5. 通讯建立</li>
+<li>人员分组：</li>
+<li>医疗组（2人）：处理伤员</li>
+<li>勘察组（3人）：寻找水源和营地</li>
+<li>物资组（3人）：抢救和转移物资</li>
+<li>警戒组（2人）：安全和信号</li>
+</ul>
+<p><strong>选址决策（14:00）</strong></p>
+<ul>
+<li>候选地点评估：</li>
+<li>A点：海滩高地（便于取回物资，但缺水）</li>
+<li>B点：湖泊东岸（水源充足，地势好）</li>
+<li>C点：林边空地（建材多，但蚊虫多）</li>
+<li>最终选择：B点-湖泊东岸高地</li>
+<li>选址理由：</li>
+<li>淡水供应：距湖边50米</li>
+<li>地势优势：高出湖面5米，排水良好</li>
+<li>建材便利：距混合林200米</li>
+<li>避风向阳：背北朝南</li>
+<li>扩展空间：平坦区域约5000平方米</li>
+</ul>
+<p><strong>Day 2-4：基础营地建设</strong></p>
+<p><em>Day 2：场地准备</em></p>
+<ul>
+<li>清理工作：</li>
+<li>清除面积：2000平方米</li>
+<li>移除灌木：约100立方米</li>
+<li>平整地面：人工+简易工具</li>
+<li>挖排水沟：总长100米，深0.5米</li>
+<li>材料收集：</li>
+<li>原木：50根（直径15-30cm）</li>
+<li>树枝：500公斤（屋顶、编织用）</li>
+<li>石块：2吨（基础、防火墙）</li>
+<li>黏土：1吨（填缝、简易砖）</li>
+</ul>
+<p><em>Day 3-4：建筑施工</em></p>
+<div class="codehilite"><pre><span></span><code>营地详细布局（30m×20m）：
+┌──────────────────────────────┐
+│         防风林带             │ 北
+├──────────────────────────────┤
+│  宿舍A  │  宿舍B  │ 医疗室  │
+│  (4人)  │  (4人)  │         │
+├─────────┼─────────┼─────────┤
+│  厨房   │  餐厅   │ 储物棚  │
+│         │         │         │
+├─────────┴─────────┼─────────┤
+│    公共活动区      │ 工具间  │
+│    （会议/工作）   │         │
+├───────────────────┼─────────┤
+│       太阳能场     │ AI机房  │
+│     （300平米）    │（防潮） │
+└──────────────────────────────┘
+                南（朝向湖泊）
+</code></pre></div>
+
+<p>建筑规格：</p>
+<ul>
+<li>宿舍（2栋）：</li>
+<li>尺寸：6m×4m×3m</li>
+<li>结构：木框架+交叉支撑</li>
+<li>墙体：双层木板+防水布</li>
+<li>屋顶：人字形，茅草+防水布</li>
+<li>地板：架空50cm，防潮通风</li>
+<li>公共建筑：</li>
+<li>厨房：带排烟，石头灶台</li>
+<li>储物棚：防鼠设计，架空存储</li>
+<li>工具间：工作台+工具架</li>
+<li>AI机房：防水防潮，恒温设计</li>
+<li>基础设施：</li>
+<li>储水池：5立方米，内衬防水布</li>
+<li>茅厕：距主营50米，下风向</li>
+<li>围栏：高2米，防野生动物</li>
+<li>瞭望台：高5米，兼避雷针</li>
+</ul>
+<p><strong>Day 5-7：生存保障系统</strong></p>
+<p><em>Day 5：水源处理</em></p>
+<ul>
+<li>取水系统：</li>
+<li>取水点：湖边搭建小码头</li>
+<li>输水：竹管引水50米</li>
+<li>沉淀池：2级沉淀，容量1吨</li>
+<li>过滤：沙石炭三层过滤</li>
+<li>净化流程：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>湖水 → 粗滤 → 沉淀 → 细滤 → 煮沸 → 储存
+      (树叶) (12小时) (沙炭) (15分钟) (冷却)
+</code></pre></div>
+
+<ul>
+<li>日处理能力：200升</li>
+<li>储水容量：1000升（分散储存）</li>
+</ul>
+<p><em>Day 6：食物系统</em></p>
+<ul>
+<li>可食用资源识别：</li>
+<li>野菜类：蒲公英、车前草、荠菜（日采集5公斤）</li>
+<li>浆果类：黑莓、野草莓（日采集2公斤）</li>
+<li>坚果类：橡实、榛子（需处理去涩）</li>
+<li>菌类：确认3种安全品种</li>
+<li>捕猎设施：</li>
+<li>鱼笼：竹编，设3个</li>
+<li>捕兔陷阱：5个</li>
+<li>鸟网：1张（10平方米）</li>
+<li>简易鱼叉：3支</li>
+<li>食物处理：</li>
+<li>烟熏架：可同时处理10公斤</li>
+<li>晒干架：20平方米</li>
+<li>地窖：恒温12°C，容量500公斤</li>
+</ul>
+<p><em>Day 7：能源与通讯</em></p>
+<ul>
+<li>太阳能系统安装：</li>
+<li>安装位置：南向斜坡，倾角35°</li>
+<li>实际功率：80kW（效率80%）</li>
+<li>日发电量：400kWh（平均日照5小时）</li>
+<li>储能系统：500kWh磷酸铁锂电池</li>
+<li>配电系统：<ul>
+<li>AI系统：10kW</li>
+<li>照明：2kW</li>
+<li>工具充电：3kW</li>
+<li>备用：65kW</li>
+</ul>
+</li>
+<li>AI系统部署：</li>
+<li>硬件检查：CPU、GPU、存储完好</li>
+<li>系统启动：加载知识库和模型</li>
+<li>初始任务：<ol>
+<li>环境数据分析</li>
+<li>资源分布建模</li>
+<li>天气预测模型</li>
+<li>生存策略优化</li>
+</ol>
+</li>
+<li>交互终端：设置3个工作站</li>
+</ul>
+<h4 id="day-8-20">Day 8-20：资源勘探</h4>
+<p><strong>系统化勘探结果</strong></p>
+<p><em>矿产资源勘探（Day 8-12）</em></p>
+<ul>
+<li>铁矿详情：</li>
+<li>位置：东部山坡3处露头</li>
+<li>坐标：营地东北3.2公里</li>
+<li>露头规模：主矿体长200米，宽50米</li>
+<li>矿石类型：磁铁矿为主，褐铁矿次之</li>
+<li>采样品位：Fe 42-48%</li>
+<li>围岩：花岗岩，需爆破</li>
+<li>
+<p>运输路线：需修建3公里简易路</p>
+</li>
+<li>
+<p>煤矿详情：</p>
+</li>
+<li>位置：北部丘陵两层</li>
+<li>上层：埋深5-8米，厚2米</li>
+<li>下层：埋深12-15米，厚3米</li>
+<li>煤质：褐煤，热值3800-4200大卡</li>
+<li>开采方式：露天剥离可行</li>
+<li>
+<p>储量估算：可采20万吨</p>
+</li>
+<li>
+<p>建材资源：</p>
+</li>
+<li>石灰岩：北部海岸断崖，纯度90%+</li>
+<li>花岗岩：到处都有，可就近开采</li>
+<li>黏土：河口2处，适合制砖陶</li>
+<li>河沙：河床丰富，可直接使用</li>
+</ul>
+<p><em>生物资源调查（Day 13-15）</em></p>
+<ul>
+<li>林业资源：</li>
+<li>可用木材：约2000棵成材树</li>
+<li>树种分布：橡树40%、松树35%、其他25%</li>
+<li>月可采伐：50立方米（可持续）</li>
+<li>
+<p>特殊用材：</p>
+<ul>
+<li>造船材：老橡树20棵</li>
+<li>建筑材：松木充足</li>
+<li>工具材：硬木50棵</li>
+</ul>
+</li>
+<li>
+<p>农业潜力：</p>
+</li>
+<li>可耕地：立即可用2公顷，可开垦10公顷</li>
+<li>土壤肥力：中等，需要改良</li>
+<li>水源保障：可建灌溉系统</li>
+<li>首选地块：湖泊南岸平原</li>
+</ul>
+<p><em>水力资源评估（Day 16-18）</em></p>
+<ul>
+<li>水力点位：</li>
+<li>湖泊出水口：落差3米，流量0.5m³/秒</li>
+<li>季节河跌水：落差8米，雨季可用</li>
+<li>小溪汇流处：稳定但流量小</li>
+<li>发电潜力：</li>
+<li>枯水期：3kW</li>
+<li>平水期：5kW</li>
+<li>丰水期：10kW</li>
+<li>建设优先级：湖泊出水口最佳</li>
+</ul>
+<p><strong>狩猎采集生产数据（Day 8-20）</strong></p>
+<p><em>渔业收获</em></p>
+<ul>
+<li>淡水鱼：</li>
+<li>日均捕获：8公斤（鱼笼5公斤，钓鱼3公斤）</li>
+<li>主要品种：鲤鱼60%、鲈鱼25%、其他15%</li>
+<li>最大单尾：鲤鱼4.5公斤</li>
+<li>处理方式：鲜食40%、烟熏35%、晒干25%</li>
+<li>其他水产：</li>
+<li>淡水虾：每周2公斤</li>
+<li>田螺：每周5公斤</li>
+<li>河蚌：偶尔，富含蛋白质</li>
+</ul>
+<p><em>狩猎成果</em></p>
+<ul>
+<li>陷阱猎物：</li>
+<li>野兔：每周2只（平均2公斤/只）</li>
+<li>野鸡：每周1只</li>
+<li>小型鸟类：每周3-5只</li>
+<li>主动狩猎：</li>
+<li>成功率：30%</li>
+<li>时间投入：每日2人时</li>
+<li>收获：每周额外1只兔或1只野鸡</li>
+</ul>
+<p><em>采集成果</em></p>
+<ul>
+<li>日均采集量：</li>
+<li>野菜：6公斤（随季节变化）</li>
+<li>浆果：3公斤（夏秋季节）</li>
+<li>坚果：秋季集中，总计200公斤</li>
+<li>菌类：雨后2公斤/次</li>
+<li>草药：持续收集，已识别20种</li>
+</ul>
+<p><em>食物储备建设</em></p>
+<ul>
+<li>地窖系统：</li>
+<li>主窖：10立方米，温度12°C</li>
+<li>副窖：5立方米，通风型</li>
+<li>冰窖：3立方米（冬季储冰）</li>
+<li>储备目标：</li>
+<li>应急储备：10人×30天</li>
+<li>周转储备：10人×7天</li>
+<li>种子储备：下季播种用</li>
+<li>当前库存（Day 20）：</li>
+<li>熏鱼干：30公斤</li>
+<li>兔肉干：10公斤</li>
+<li>野菜干：20公斤</li>
+<li>坚果：50公斤</li>
+<li>应急罐头：30公斤（原始）</li>
+</ul>
+<p><strong>突发事件：秋季暴雨（Day 15-17）</strong></p>
+<p><em>气象警报</em></p>
+<ul>
+<li>AI预警：Day 14 晚上发出暴雨警告</li>
+<li>降雨量：72小时累计180mm</li>
+<li>风速：最大瞬时45km/h</li>
+<li>温度骤降：从20°C降至12°C</li>
+</ul>
+<p><em>影响与损失</em></p>
+<ul>
+<li>设施损坏：</li>
+<li>工具间屋顶部分損坏</li>
+<li>储物棚进水20cm</li>
+<li>一个帐篷被风吹坏</li>
+<li>太阳能板2块松动</li>
+<li>物资损失：</li>
+<li>食物损失：20公斤（受潮）</li>
+<li>工具生锈：5件</li>
+<li>木材受潮：30根</li>
+</ul>
+<p><em>紧急应对措施</em></p>
+<ul>
+<li>Day 15：</li>
+<li>紧急加固所有建筑</li>
+<li>挖掘排水沟：新增200米</li>
+<li>转移重要物资到高地</li>
+<li>设置雨水收集系统</li>
+<li>Day 16：</li>
+<li>修复损坏屋顶</li>
+<li>清理积水区域</li>
+<li>检查电气系统</li>
+<li>处理受潮物资</li>
+<li>Day 17：</li>
+<li>全面评估损失</li>
+<li>制定防水改进计划</li>
+<li>开始重建工作</li>
+</ul>
+<p><em>意外收获</em></p>
+<ul>
+<li>雨水收集：2500升（储存到1800升容器）</li>
+<li>发现黏土暴露：优质陶瓷土2吨</li>
+<li>冲刷出铁矿石：便于识别矿脉</li>
+<li>团队凝聚力提升：共同抗灾</li>
+</ul>
+<p><em>经验教训</em></p>
+<ul>
+<li>建筑需要更好的防水</li>
+<li>物资存储需要分散</li>
+<li>排水系统至关重要</li>
+<li>AI预警非常有效</li>
+</ul>
+<h4 id="day-21-45">Day 21-45：基础工业</h4>
+<p><strong>Day 21-30：窑炉建设与生产</strong></p>
+<p><em>窑炉设计与建造</em></p>
+<ul>
+<li>砖窑建设（Day 21-23）：</li>
+<li>类型：竞进式轮窑</li>
+<li>尺寸：内径3m，高2.5m</li>
+<li>材料：黏土砖砌体+耐火砖内衬</li>
+<li>温度：可达900°C</li>
+<li>产能：300块红砖/炉（每炉需6小时）</li>
+<li>
+<p>燃料消耗：50公斤木材/炉</p>
+</li>
+<li>
+<p>石灰窑建设（Day 24-25）：</p>
+</li>
+<li>类型：竖窑</li>
+<li>尺寸：内径1.5m，高4m</li>
+<li>煤烧温度：1000°C</li>
+<li>原料：石灰岩块</li>
+<li>产品：生石灰（CaO）</li>
+<li>产量：50公斤/日</li>
+<li>
+<p>副产品：CO₂可用于植物温室</p>
+</li>
+<li>
+<p>木炭窑建设（Day 26-27）：</p>
+</li>
+<li>类型：土窑法</li>
+<li>容量：5立方米</li>
+<li>烧制周期：5天</li>
+<li>原料：硬木优先</li>
+<li>产炭率：20%（重量比）</li>
+<li>周产量：500公斤木炭</li>
+<li>
+<p>副产品：木焦油、木醋</p>
+</li>
+<li>
+<p>陶窑建设（Day 28-29）：</p>
+</li>
+<li>类型：登窑（龙窑式）</li>
+<li>长度：8米</li>
+<li>温度分布：600-1100°C</li>
+<li>产品种类：<ul>
+<li>陶罐：储存容器</li>
+<li>陶管：输水管道</li>
+<li>陶砖：建筑材料</li>
+<li>器皿：生活用品</li>
+</ul>
+</li>
+<li>日产量：50件</li>
+</ul>
+<p><em>初期生产数据（Day 30汇总）</em></p>
+<ul>
+<li>砖块生产：</li>
+<li>累计：2100块</li>
+<li>合格率：85%</li>
+<li>用途：建筑800块，储备1300块</li>
+<li>石灰生产：</li>
+<li>累计：300公斤</li>
+<li>用途：建筑砂浆、消毒、改土</li>
+<li>木炭储备：</li>
+<li>累计：500公斤</li>
+<li>用途：冶金燃料、生活用炭</li>
+<li>陶器产品：</li>
+<li>各类容器：80件</li>
+<li>管道：20根</li>
+<li>砖瓦：200块</li>
+</ul>
+<p><strong>Day 31-40：冶金起步与发展</strong></p>
+<p><em>块炼炉建设（Day 31-33）</em></p>
+<div class="codehilite"><pre><span></span><code>块炼炉结构：
+      │排烟│
+    ┌─┴───┴─┐
+    │       │ ← 装料口
+    │  炉腹  │
+    │ 900°C │
+    ├───────┤
+    │风箱→  │ ← 鼓风口
+    ├───────┤
+    │ 炉缸  │
+    └───┬───┘
+        ↓
+      出铁口
+</code></pre></div>
+
+<ul>
+<li>炉体规格：</li>
+<li>高度：2米</li>
+<li>内径：0.8米</li>
+<li>炉墙：耐火砖+黏土</li>
+<li>鼓风：人力皮囊</li>
+</ul>
+<p><em>炼铁工艺流程</em></p>
+<ul>
+<li>原料准备：</li>
+<li>铁矿破碎：粒度1-5cm</li>
+<li>木炭准备：铁炭比1:1</li>
+<li>助熔剂：石灰石10%</li>
+<li>冶炼过程：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>铁矿石(Fe₂O₃) + 木炭(C) → 海绵铁(Fe) + CO₂
+温度：900-1000°C
+时间：6-8小时/炉
+</code></pre></div>
+
+<ul>
+<li>产品处理：</li>
+<li>海绵铁块：含铁95%，杂质5%</li>
+<li>锻打去渣：500°C反复锻打</li>
+<li>成品熟铁：含碳0.1%以下</li>
+</ul>
+<p><em>生产数据（Day 34-40）</em></p>
+<ul>
+<li>日均产量：</li>
+<li>海绵铁：8公斤/日</li>
+<li>熟铁：5公斤/日（损耗后）</li>
+<li>资源消耗：</li>
+<li>铁矿石：20公斤/日</li>
+<li>木炭：15公斤/日</li>
+<li>石灰：2公斤/日</li>
+<li>人力：2人全职</li>
+<li>产品应用：</li>
+<li>工具制作：60%</li>
+<li>农具制作：30%</li>
+<li>储备：10%</li>
+</ul>
+<p><em>锻造车间建立</em></p>
+<ul>
+<li>设备配置：</li>
+<li>锻造炉：木炭加热</li>
+<li>铁砎：50公斤</li>
+<li>锻锤：5公斤、2公斤、1公斤</li>
+<li>淨火槽：水淨、油淨</li>
+<li>初期产品：</li>
+<li>钉子：日产200枚</li>
+<li>刀具：日产2把</li>
+<li>简单工具：日产1件</li>
+</ul>
+<p><strong>Day 41-45：农业系统建立</strong></p>
+<p><em>土地开垦（Day 41-42）</em></p>
+<ul>
+<li>地块选择：</li>
+<li>位置：湖南岸平原</li>
+<li>面积：1公顷（100m×100m）</li>
+<li>坡度：&lt;2°，便于灌溉</li>
+<li>土质：壤土，肥力中等</li>
+<li>开垦工作：</li>
+<li>清理表层：移除草皮、灌木</li>
+<li>深翻：30cm，人工+简易犁</li>
+<li>碎土：打碎大土块</li>
+<li>平整：保证排水</li>
+<li>土壤改良：</li>
+<li>施加石灰：100公斤，调节pH</li>
+<li>添加有机质：腐叶、1吨</li>
+<li>混入草木灰：50公斤</li>
+</ul>
+<p><em>灌溉系统（Day 42-43）</em></p>
+<div class="codehilite"><pre><span></span><code>灌溉布局：
+湖泊 → 主渠(200m) → 分渠
+                      │
+    ┌─────────────────┐
+    │  田块A   │  田块B  │
+    │  小麦    │  蔬菜   │
+    ├─────────┼────────┤
+    │  田块C   │  田块D  │
+    │  豆类    │  储备   │
+    └─────────┴────────┘
+</code></pre></div>
+
+<ul>
+<li>渠道规格：</li>
+<li>主渠：宽1m，深0.5m</li>
+<li>分渠：宽0.5m，深0.3m</li>
+<li>田间沟：宽0.3m，深0.2m</li>
+<li>水闸系统：</li>
+<li>主闸：木板结构</li>
+<li>分闸：4个，控制各田块</li>
+</ul>
+<p><em>种植计划（Day 44-45）</em></p>
+<ul>
+<li>冬小麦种植：</li>
+<li>面积：0.5公顷</li>
+<li>品种：本地野生驯化种</li>
+<li>播种量：75公斤</li>
+<li>播种方式：条播，行距20cm</li>
+<li>预期产量：1500公斤（次年夏）</li>
+<li>秋冬蔬菜：</li>
+<li>面积：0.2公顷</li>
+<li>品种：白菜、萝卜、洋葱</li>
+<li>生长周期：60-90天</li>
+<li>预期产量：2000公斤</li>
+<li>豆类试种：</li>
+<li>面积：0.2公顷</li>
+<li>品种：豌豆、蚕豆</li>
+<li>目的：固氮改土</li>
+<li>防护措施：</li>
+<li>围栏：2米高，木桩+网格</li>
+<li>稻草人：3个，驱鸟</li>
+<li>陷阱：周边5个，防兔</li>
+</ul>
+<h3 id="day-46-90">第二阶段：工业发展（Day 46-90）</h3>
+<p><em>阶段目标</em></p>
+<ul>
+<li>建立采矿-冶金体系</li>
+<li>实现钢铁自给</li>
+<li>制造基础机床</li>
+<li>扩大农业生产</li>
+</ul>
+<h4 id="day-46-60">Day 46-60：采矿系统</h4>
+<p><strong>铁矿开采</strong></p>
+<ul>
+<li>方式：露天开采+简单爆破</li>
+<li>黑火药制作：木炭+硫磺+硝石</li>
+<li>运输：修建简易轨道（木轨+铁皮）</li>
+<li>产量：20吨矿石/天</li>
+</ul>
+<p><strong>选矿设施</strong></p>
+<ul>
+<li>破碎：人工锤击</li>
+<li>筛分：不同粒度分级</li>
+<li>磁选：利用磁铁矿特性</li>
+<li>品位提升：45%→55%</li>
+</ul>
+<h4 id="day-61-75">Day 61-75：冶金升级</h4>
+<p><strong>建设小高炉</strong></p>
+<ul>
+<li>高度：4米</li>
+<li>日产：生铁500公斤</li>
+<li>燃料：木炭+部分煤炭</li>
+<li>副产品：炉渣用于制水泥</li>
+</ul>
+<p><strong>简易炼钢</strong></p>
+<ul>
+<li>方法：坩埚炼钢法</li>
+<li>规模：50公斤/炉</li>
+<li>质量：中碳钢</li>
+<li>产量：100公斤/天</li>
+</ul>
+<h4 id="day-76-90">Day 76-90：机械制造</h4>
+<p><strong>基础机床制作</strong></p>
+<ul>
+<li>简易车床（脚踏动力）</li>
+<li>手摇钻床</li>
+<li>砂轮机</li>
+<li>锻造锤</li>
+</ul>
+<p><strong>工具生产</strong></p>
+<ul>
+<li>农具：犁、锄、镰刀</li>
+<li>工具：锤、凿、锯、锉</li>
+<li>建筑：钉、铰链、锁</li>
+<li>日产：各类工具20件</li>
+</ul>
+<p><strong>事件：初冬来临</strong></p>
+<ul>
+<li>Day 85：首次霜冻</li>
+<li>挑战：取暖、食物保存</li>
+<li>解决：建造火炕、储藏窖</li>
+<li>储备：木炭2吨、腌制食品</li>
+</ul>
+<h3 id="day-91-135">第三阶段：扩大生产（Day 91-135）</h3>
+<h4 id="day-91-105">Day 91-105：能源系统</h4>
+<p><strong>水力发电</strong></p>
+<ul>
+<li>位置：湖泊出水口</li>
+<li>水轮机：木制，直径3米</li>
+<li>发电机：简易直流发电机</li>
+<li>功率：5kW（枯水期2kW）</li>
+</ul>
+<p><strong>风力发电</strong></p>
+<ul>
+<li>位置：北部丘陵</li>
+<li>风车：帆布叶片，直径5米</li>
+<li>功率：3kW（平均）</li>
+<li>用途：水泵、磨坊</li>
+</ul>
+<h4 id="day-106-120">Day 106-120：化工起步</h4>
+<p><strong>基础化工品</strong></p>
+<ul>
+<li>肥皂：草木灰+动物油脂</li>
+<li>火药：改进配方，提高威力</li>
+<li>酸碱：简易电解法</li>
+<li>染料：植物提取</li>
+</ul>
+<p><strong>材料改进</strong></p>
+<ul>
+<li>水泥：石灰石+黏土</li>
+<li>玻璃：石英砂+纯碱</li>
+<li>纸张：芦苇纤维</li>
+<li>产量稳定增长</li>
+</ul>
+<h4 id="day-121-135">Day 121-135：农业机械化</h4>
+<p><strong>机械助力装置</strong></p>
+<ul>
+<li>水力碾米机</li>
+<li>风力水泵</li>
+<li>简易播种机</li>
+<li>收割辅助工具</li>
+</ul>
+<p><strong>冬季生产</strong></p>
+<ul>
+<li>温室：玻璃+木框架，0.1公顷</li>
+<li>作物：叶菜、萝卜</li>
+<li>产量：保证维生素供应</li>
+<li>畜牧：圈养野兔繁殖</li>
+</ul>
+<h3 id="day-136-180">第四阶段：技术突破（Day 136-180）</h3>
+<h4 id="day-136-150">Day 136-150：铜冶炼</h4>
+<p><strong>铜矿处理</strong></p>
+<div class="codehilite"><pre><span></span><code>黄铜矿（15%） → 破碎 → 浮选 → 精矿（25%）
+精矿 → 焙烧 → 熔炼 → 粗铜（85%）
+粗铜 → 精炼 → 纯铜（95%）
+</code></pre></div>
+
+<ul>
+<li>日产纯铜：10公斤</li>
+<li>用途：电线、轴承、器具</li>
+</ul>
+<h4 id="day-151-165">Day 151-165：电气设备</h4>
+<p><strong>发电扩容</strong></p>
+<ul>
+<li>增设水轮发电机：+5kW</li>
+<li>蒸汽发电：烧煤，10kW</li>
+<li>总装机：23kW</li>
+<li>电网：覆盖主要生产区</li>
+</ul>
+<p><strong>电气应用</strong></p>
+<ul>
+<li>照明：白炽灯泡</li>
+<li>电动机：简易感应电机</li>
+<li>电焊：碳弧焊</li>
+<li>通讯：有线电报</li>
+</ul>
+<h4 id="day-166-180">Day 166-180：精细加工</h4>
+<p><strong>加工能力提升</strong></p>
+<ul>
+<li>精度：达到0.5毫米级</li>
+<li>钢材热处理：淬火、回火</li>
+<li>简单合金：钢中加锰、铜中加锌</li>
+<li>标准化：统一螺纹、轴承规格</li>
+</ul>
+<p><strong>事件：春季播种</strong></p>
+<ul>
+<li>Day 170：解冻，开始春播</li>
+<li>种植：小麦2公顷、马铃薯1公顷</li>
+<li>预期：秋季可收获10吨粮食</li>
+<li>人力：机械助力下5人完成</li>
+</ul>
+<h3 id="day-181-225">第五阶段：造船准备（Day 181-225）</h3>
+<h4 id="day-181-195">Day 181-195：材料积累</h4>
+<p><strong>造船材料准备</strong></p>
+<ul>
+<li>钢材：累积5吨</li>
+<li>木材：选择耐水硬木</li>
+<li>铜材：500公斤（管道、配件）</li>
+<li>帆布：织造200平方米</li>
+<li>密封材料：树脂+纤维</li>
+</ul>
+<h4 id="day-196-210">Day 196-210：船坞建设</h4>
+<p><strong>简易船坞</strong></p>
+<div class="codehilite"><pre><span></span><code>位置：南部海湾
+    ├─────────┤ 50米
+    │  船台   │
+    │ ═══════ │ 滑道
+～～～│         │～～～ 高潮线
+～～～└─────────┘～～～ 海面
+</code></pre></div>
+
+<ul>
+<li>船台：木桩+横梁</li>
+<li>滑道：涂油脂木轨</li>
+<li>起重：手动绞盘+滑轮组</li>
+<li>工棚：遮风避雨</li>
+</ul>
+<h4 id="day-211-225">Day 211-225：设计定型</h4>
+<p><strong>船只设计</strong></p>
+<ul>
+<li>类型：帆船为主，辅助蒸汽动力</li>
+<li>吨位：200吨级</li>
+<li>长度：35米</li>
+<li>吃水：3米</li>
+<li>动力：帆+小型蒸汽机（应急）</li>
+</ul>
+<h3 id="day-226-260">第六阶段：造船冲刺（Day 226-260）</h3>
+<h4 id="day-226-235">Day 226-235：船体建造</h4>
+<p><strong>龙骨铺设</strong></p>
+<ul>
+<li>材料：优质橡木</li>
+<li>连接：铁钉+铆接</li>
+<li>防腐：桐油+石灰</li>
+</ul>
+<p><strong>船体框架</strong></p>
+<ul>
+<li>肋骨：蒸汽弯曲成型</li>
+<li>船壳：双层木板</li>
+<li>密封：麻絮+松脂</li>
+<li>进度：10天完成主体</li>
+</ul>
+<h4 id="day-236-245">Day 236-245：动力安装</h4>
+<p><strong>帆装系统</strong></p>
+<ul>
+<li>主桅：高15米</li>
+<li>帆面积：300平方米</li>
+<li>索具：麻绳+铁环</li>
+</ul>
+<p><strong>蒸汽机（备用）</strong></p>
+<ul>
+<li>功率：20马力</li>
+<li>燃料：煤炭</li>
+<li>用途：无风时应急</li>
+<li>航速：5节</li>
+</ul>
+<h4 id="day-246-255">Day 246-255：舾装工程</h4>
+<p><strong>生存设施</strong></p>
+<ul>
+<li>淡水箱：10吨容量</li>
+<li>食品库：防潮防鼠</li>
+<li>简易海水淡化：蒸馏法</li>
+<li>医疗舱：基础药品</li>
+</ul>
+<p><strong>导航设备</strong></p>
+<ul>
+<li>罗盘：磁针式</li>
+<li>六分仪：测天定位</li>
+<li>海图：手绘近海</li>
+<li>信号：旗语、灯光</li>
+</ul>
+<h4 id="day-256-260">Day 256-260：试航调试</h4>
+<p><strong>近海试航</strong></p>
+<ul>
+<li>检验：密封性、稳定性</li>
+<li>调整：配重、帆面</li>
+<li>训练：5人学会操船</li>
+<li>储备：应急修理材料</li>
+</ul>
+<h3 id="day-261-270">第七阶段：启航（Day 261-270）</h3>
+<h4 id="day-261-265">Day 261-265：物资装载</h4>
+<p><strong>航行物资</strong></p>
+<ul>
+<li>淡水：10吨+淡化能力</li>
+<li>食物：3个月（腌肉、干粮、罐头）</li>
+<li>燃料：煤炭2吨</li>
+<li>贸易品：铁器200件、铜器50件</li>
+</ul>
+<h4 id="day-266-269">Day 266-269：最后准备</h4>
+<p><strong>人员安排</strong></p>
+<ul>
+<li>航海组：6人出海</li>
+<li>留守组：4人继续发展</li>
+<li>技能：确保两组都能自立</li>
+</ul>
+<p><strong>应急预案</strong></p>
+<ul>
+<li>天气：避开风暴季</li>
+<li>故障：备用帆、修理工具</li>
+<li>医疗：基础手术能力</li>
+<li>通讯：约定信号</li>
+</ul>
+<h4 id="day-270">Day 270：成功启航</h4>
+<p><strong>告别仪式</strong></p>
+<ul>
+<li>06:00：最后检查</li>
+<li>08:00：告别演说</li>
+<li>09:00：起锚出海</li>
+<li>目标：寻找文明，建立联系</li>
+</ul>
+<hr />
+<h2 id="_8">关键平衡要素</h2>
+<h3 id="_9">资源平衡</h3>
+<p><strong>优势资源</strong></p>
+<ul>
+<li>水源充足但分散</li>
+<li>木材丰富但需可持续</li>
+<li>铁矿存在但品位中等</li>
+</ul>
+<p><strong>劣势补充</strong></p>
+<ul>
+<li>铜矿贫乏→强化回收</li>
+<li>煤质差→混合使用</li>
+<li>无铝→木材钢材替代</li>
+</ul>
+<h3 id="_10">技术路线</h3>
+<p><strong>稳健推进</strong></p>
+<ol>
+<li>不追求高精尖</li>
+<li>注重实用可靠</li>
+<li>材料就地取材</li>
+<li>工艺循序渐进</li>
+</ol>
+<p><strong>风险控制</strong></p>
+<ul>
+<li>冗余设计</li>
+<li>多套方案</li>
+<li>分散储备</li>
+<li>技能传承</li>
+</ul>
+<h3 id="_11">时间管理</h3>
+<p><strong>季节利用</strong></p>
+<ul>
+<li>春：播种、建设</li>
+<li>夏：生产、储备</li>
+<li>秋：收获、准备</li>
+<li>冬：加工、学习</li>
+</ul>
+<p><strong>关键节点</strong></p>
+<ul>
+<li>Day 45：基础工业建立</li>
+<li>Day 90：钢铁生产</li>
+<li>Day 180：技术成熟</li>
+<li>Day 270：成功出海</li>
+</ul>
+<hr />
+<h2 id="_12">中等难度特色</h2>
+<h3 id="_13">挑战适中</h3>
+<p><strong>资源挑战</strong></p>
+<ul>
+<li>有资源但需加工</li>
+<li>够用但需节约</li>
+<li>分散但可整合</li>
+</ul>
+<p><strong>技术挑战</strong></p>
+<ul>
+<li>可实现但需努力</li>
+<li>有捷径但需发现</li>
+<li>能突破但需时间</li>
+</ul>
+<p><strong>环境挑战</strong></p>
+<ul>
+<li>四季变化需适应</li>
+<li>极端天气偶发</li>
+<li>总体环境可控</li>
+</ul>
+<h3 id="_14">发展节奏</h3>
+<div class="codehilite"><pre><span></span><code>发展曲线：
+     生产力
+        │
+    100%├───────────────●(270天)
+        │            ╱╱
+     75%├         ╱╱
+        │      ╱╱
+     50%├   ╱╱
+        │ ╱╱
+     25%├╱
+        │
+      0%└──────────────────→ 时间
+        0   90   180  270天
+</code></pre></div>
+
+<h3 id="_15">成功要素</h3>
+<p><strong>规划合理</strong></p>
+<ul>
+<li>不冒进不保守</li>
+<li>按季节安排生产</li>
+<li>储备应对意外</li>
+</ul>
+<p><strong>技术务实</strong></p>
+<ul>
+<li>不追求完美</li>
+<li>够用即可</li>
+<li>重视可维护性</li>
+</ul>
+<p><strong>团队协作</strong></p>
+<ul>
+<li>合理分工</li>
+<li>技能互补</li>
+<li>知识传承</li>
+</ul>
+<h3 id="_16">经验总结</h3>
+<p><strong>对比简单模式</strong></p>
+<ul>
+<li>资源获取需要更多加工</li>
+<li>技术实现需要更多步骤</li>
+<li>时间压力适中有挑战</li>
+</ul>
+<p><strong>对比困难模式</strong></p>
+<ul>
+<li>基本资源有保障</li>
+<li>不会面临生存危机</li>
+<li>技术路线较清晰</li>
+</ul>
+<p><strong>玩家成长</strong></p>
+<ul>
+<li>学会资源评估</li>
+<li>掌握技术取舍</li>
+<li>理解系统思维</li>
+<li>培养危机意识</li>
+</ul>
+<hr />
+<h2 id="_17">留守发展规划</h2>
+<h3 id="270-365">近期目标（270-365天）</h3>
+<p><strong>农业扩展</strong></p>
+<ul>
+<li>开垦5公顷农田</li>
+<li>引入轮作制度</li>
+<li>发展畜牧业</li>
+</ul>
+<p><strong>工业深化</strong></p>
+<ul>
+<li>提高钢产量到1吨/天</li>
+<li>开发水泥生产线</li>
+<li>建设小型机械厂</li>
+</ul>
+<h3 id="_18">远期愿景</h3>
+<p><strong>建立小镇</strong></p>
+<ul>
+<li>完善基础设施</li>
+<li>发展多元经济</li>
+<li>等待船队返回</li>
+<li>迎接新移民</li>
+</ul>
+<p><strong>技术储备</strong></p>
+<ul>
+<li>积累制造经验</li>
+<li>培训技术人才</li>
+<li>编写技术手册</li>
+<li>为扩张做准备</li>
+</ul>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter10.html" class="nav-link prev">← 第十章：困难模式流程 - 资源匮乏岛</a><a href="CLAUDE.html" class="nav-link next">Untitled →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第七章：核心游戏系统</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">荒岛工业：从零到远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第一章：初始求生与资源勘探</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第二章：基础采矿与冶金</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第三章：农业与食品工业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第四章：能源工业发展</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第五章：高级制造业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第六章：造船与远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第七章：核心游戏系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第八章：危机与事件系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第九章：简单模式流程 - 资源丰富岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十章：困难模式流程 - 资源匮乏岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十一章：标准模式流程 - 温带海岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="_1">第七章：核心游戏系统</h1>
+<p>本章详细阐述游戏的五大核心系统，这些系统相互作用，构成了游戏的基础框架。每个系统都经过精心设计，既保证了游戏的真实性和深度，又确保了可玩性和趣味性。</p>
+<h2 id="71">7.1 资源系统</h2>
+<h3 id="711">7.1.1 资源分类</h3>
+<p>游戏中的资源分为五大类：</p>
+<h4 id="_2">基础自然资源</h4>
+<ul>
+<li><strong>矿产资源</strong>：铁矿石、铜矿石、铝土矿、石英砂、煤炭、石灰石、稀土矿</li>
+<li><strong>生物资源</strong>：木材、竹子、橡胶树、棕榈、药用植物</li>
+<li><strong>水资源</strong>：淡水、海水、地下水</li>
+<li><strong>土地资源</strong>：可耕地、建设用地、矿区</li>
+</ul>
+<h4 id="_3">初级加工资源</h4>
+<ul>
+<li><strong>金属锭</strong>：生铁、钢锭、铜锭、铝锭</li>
+<li><strong>建材</strong>：水泥、玻璃、砖块、木板</li>
+<li><strong>能源</strong>：电力、煤炭、生物质燃料</li>
+<li><strong>农产品</strong>：粮食、蔬菜、水果、肉类</li>
+</ul>
+<h4 id="_4">中级工业品</h4>
+<ul>
+<li><strong>机械零件</strong>：齿轮、轴承、弹簧、阀门</li>
+<li><strong>电子元件</strong>：电路板、芯片、传感器、电池</li>
+<li><strong>化工产品</strong>：塑料、橡胶、润滑油、化肥</li>
+<li><strong>建筑材料</strong>：钢筋、预制板、管道、电缆</li>
+</ul>
+<h4 id="_5">高级制成品</h4>
+<ul>
+<li><strong>生产设备</strong>：机床、熔炉、发电机、机器人</li>
+<li><strong>运输工具</strong>：手推车、卡车、起重机、船舶</li>
+<li><strong>精密仪器</strong>：测量设备、通讯设备、导航系统</li>
+<li><strong>生活用品</strong>：工具、家具、医疗用品、娱乐设施</li>
+</ul>
+<h4 id="_6">消耗性资源</h4>
+<ul>
+<li><strong>食物</strong>：主食、副食、饮用水、营养补充剂</li>
+<li><strong>医疗</strong>：基础药品、医疗器械、急救包</li>
+<li><strong>维护</strong>：润滑油、零配件、工具损耗</li>
+<li><strong>燃料</strong>：柴油、煤炭、生物燃料</li>
+</ul>
+<h3 id="712">7.1.2 资源获取机制</h3>
+<div class="codehilite"><pre><span></span><code>资源获取流程：
+探索 → 勘探 → 评估 → 开采 → 运输 → 储存
+  ↓       ↓       ↓       ↓       ↓       ↓
+地图    储量    品位    效率    损耗    仓库
+</code></pre></div>
+
+<h4 id="_7">探索与勘探</h4>
+<ul>
+<li><strong>地表探索</strong>：派遣探索队发现资源点</li>
+<li><strong>地质勘探</strong>：使用专业设备确定储量和品位</li>
+<li><strong>采样分析</strong>：通过AI助手分析样本成分</li>
+<li><strong>资源评级</strong>：S级（优质丰富）到D级（贫瘠稀少）</li>
+</ul>
+<h4 id="_8">开采效率计算</h4>
+<div class="codehilite"><pre><span></span><code>实际产出 = 基础产量 × 设备效率 × 工人熟练度 × 资源品位 × (1 - 损耗率)
+
+其中：
+
+- 基础产量：由矿脉规模决定
+- 设备效率：0.5（手工）到 3.0（自动化）
+- 工人熟练度：0.5（新手）到 2.0（专家）
+- 资源品位：0.3（贫矿）到 1.5（富矿）
+- 损耗率：0.05（精细作业）到 0.3（粗放开采）
+</code></pre></div>
+
+<h3 id="713">7.1.3 资源存储与管理</h3>
+<h4 id="_9">存储设施等级</h4>
+<ol>
+<li><strong>临时堆放</strong>：露天，损耗率高（20%/月）</li>
+<li><strong>简易仓库</strong>：遮雨棚，中等损耗（10%/月）</li>
+<li><strong>标准仓库</strong>：密闭建筑，低损耗（5%/月）</li>
+<li><strong>恒温仓库</strong>：温控环境，极低损耗（1%/月）</li>
+<li><strong>智能仓库</strong>：自动管理，无损耗，自动分拣</li>
+</ol>
+<h4 id="_10">库存管理策略</h4>
+<ul>
+<li><strong>最小库存</strong>：保证生产不中断的最低储量</li>
+<li><strong>安全库存</strong>：应对突发情况的缓冲储量</li>
+<li><strong>经济批量</strong>：平衡存储成本和生产效率</li>
+<li><strong>先进先出</strong>：防止资源过期变质</li>
+</ul>
+<h3 id="714">7.1.4 资源交易与流通</h3>
+<p>虽然是荒岛环境，但游戏后期可通过以下方式进行有限的资源交换：</p>
+<ul>
+<li><strong>部落贸易</strong>：与岛上原住民交换特产</li>
+<li><strong>海上贸易</strong>：通过小船与附近岛屿贸易</li>
+<li><strong>资源回收</strong>：建立回收系统，提高利用率</li>
+<li><strong>替代资源</strong>：开发本地替代品减少依赖</li>
+</ul>
+<h2 id="72">7.2 生产链系统</h2>
+<h3 id="721">7.2.1 生产链架构</h3>
+<p>游戏采用多层级的生产链设计，每个产品都有明确的上下游关系：</p>
+<div class="codehilite"><pre><span></span><code>第一级：原材料采集
+     ↓
+第二级：初级加工
+     ↓
+第三级：零部件制造
+     ↓
+第四级：组装生产
+     ↓
+第五级：最终产品
+</code></pre></div>
+
+<h3 id="722">7.2.2 典型生产链示例</h3>
+<h4 id="_11">钢铁生产链</h4>
+<div class="codehilite"><pre><span></span><code>铁矿石 ──┐
+         ├──&gt; 高炉 ──&gt; 生铁 ──┐
+煤炭 ────┘                   ├──&gt; 转炉 ──&gt; 钢锭 ──&gt; 轧钢 ──&gt; 钢材
+石灰石 ──────────────────────┘
+
+生产比例：
+
+- 1.6吨铁矿石 + 0.5吨煤炭 + 0.2吨石灰石 = 1吨生铁
+- 1吨生铁 + 0.1吨石灰石 = 0.95吨钢锭
+- 1吨钢锭 = 0.9吨钢材（板材/型材/管材）
+</code></pre></div>
+
+<h4 id="_12">电子产品生产链</h4>
+<div class="codehilite"><pre><span></span><code>石英砂 ──&gt; 多晶硅 ──&gt; 单晶硅 ──&gt; 晶圆 ──&gt; 芯片
+                                          ↓
+铜矿 ──&gt; 铜锭 ──&gt; 铜线 ──&gt; 电路板 ←──────┘
+                            ↓
+塑料 ──&gt; 外壳 ──────────&gt; 电子设备
+</code></pre></div>
+
+<h4 id="_13">食品生产链</h4>
+<div class="codehilite"><pre><span></span><code>种子 ──&gt; 农田 ──&gt; 农作物 ──┐
+                          ├──&gt; 食品加工厂 ──&gt; 成品食物
+饲料 ──&gt; 养殖场 ──&gt; 肉类 ──┘
+</code></pre></div>
+
+<h3 id="723">7.2.3 生产效率机制</h3>
+<h4 id="_14">效率影响因素</h4>
+<ol>
+<li>
+<p><strong>设备等级</strong>
+   - 手工作坊：基础效率100%
+   - 机械工厂：效率200-300%
+   - 自动化产线：效率400-500%
+   - 智能工厂：效率600-800%</p>
+</li>
+<li>
+<p><strong>工人技能</strong>
+   - 学徒：效率修正0.7
+   - 熟练工：效率修正1.0
+   - 技师：效率修正1.3
+   - 专家：效率修正1.5</p>
+</li>
+<li>
+<p><strong>能源供应</strong>
+   - 电力充足：100%效率
+   - 电力紧张：70%效率
+   - 断电：0%效率（手工除外）</p>
+</li>
+<li>
+<p><strong>维护状态</strong>
+   - 完好：100%效率
+   - 轻微磨损：90%效率
+   - 需要维修：60%效率
+   - 严重损坏：20%效率</p>
+</li>
+</ol>
+<h3 id="724">7.2.4 生产瓶颈识别</h3>
+<p>游戏提供可视化工具帮助玩家识别生产瓶颈：</p>
+<div class="codehilite"><pre><span></span><code>生产链状态显示：
+[铁矿] ●●●●●●●●○○ 80% → [高炉] ●●●●○○○○○○ 40% → [钢厂] ●●○○○○○○○○ 20%
+                        ↑瓶颈：高炉产能不足
+</code></pre></div>
+
+<h4 id="_15">瓶颈解决方案</h4>
+<ul>
+<li><strong>扩大产能</strong>：建设更多生产设施</li>
+<li><strong>提高效率</strong>：升级设备或培训工人</li>
+<li><strong>优化配置</strong>：调整上下游产能匹配</li>
+<li><strong>替代方案</strong>：寻找替代生产路径</li>
+</ul>
+<h3 id="725">7.2.5 生产计划与调度</h3>
+<h4 id="_16">生产计划类型</h4>
+<ol>
+<li><strong>按需生产</strong>：根据当前需求安排生产</li>
+<li><strong>计划生产</strong>：按照预定计划稳定生产</li>
+<li><strong>库存生产</strong>：生产至目标库存水平</li>
+<li><strong>订单生产</strong>：为特定项目定制生产</li>
+</ol>
+<h4 id="_17">智能调度系统</h4>
+<p>后期解锁的AI调度系统可以：</p>
+<ul>
+<li>自动平衡各生产线负载</li>
+<li>预测需求变化提前调整</li>
+<li>优化能源和人力分配</li>
+<li>最小化库存占用成本</li>
+</ul>
+<h2 id="73">7.3 科技树系统</h2>
+<h3 id="731">7.3.1 科技树结构</h3>
+<p>科技树采用多分支并行发展的设计，分为六大技术领域：</p>
+<div class="codehilite"><pre><span></span><code>         基础科学
+            ↓
+    ┌───────┼───────┐
+    ↓       ↓       ↓
+  材料    能源    制造
+    ↓       ↓       ↓
+    └───────┼───────┘
+            ↓
+        高级技术
+</code></pre></div>
+
+<h3 id="732">7.3.2 技术领域详解</h3>
+<h4 id="_18">材料科技</h4>
+<ul>
+<li><strong>基础冶金</strong>：铁、铜、铝的提炼</li>
+<li><strong>合金技术</strong>：钢铁、黄铜、硬铝</li>
+<li><strong>新材料</strong>：复合材料、陶瓷、碳纤维</li>
+<li><strong>纳米技术</strong>：纳米涂层、超导材料</li>
+</ul>
+<h4 id="_19">能源科技</h4>
+<ul>
+<li><strong>火力发电</strong>：蒸汽机、内燃机、燃气轮机</li>
+<li><strong>可再生能源</strong>：太阳能扩展、风能、潮汐能</li>
+<li><strong>储能技术</strong>：铅酸电池、锂电池、飞轮储能</li>
+<li><strong>能源管理</strong>：智能电网、需求响应、微电网</li>
+</ul>
+<h4 id="_20">制造科技</h4>
+<ul>
+<li><strong>机械加工</strong>：车床、铣床、钻床、磨床</li>
+<li><strong>精密制造</strong>：数控机床、激光加工、3D打印</li>
+<li><strong>自动化</strong>：传送带、机械臂、AGV小车</li>
+<li><strong>智能制造</strong>：工业物联网、数字孪生、柔性生产</li>
+</ul>
+<h4 id="_21">电子科技</h4>
+<ul>
+<li><strong>基础电子</strong>：电阻、电容、晶体管</li>
+<li><strong>集成电路</strong>：逻辑门、微处理器、存储器</li>
+<li><strong>通信技术</strong>：无线电、卫星通信、网络</li>
+<li><strong>智能系统</strong>：传感器网络、边缘计算、AI芯片</li>
+</ul>
+<h4 id="_22">化工科技</h4>
+<ul>
+<li><strong>基础化工</strong>：酸碱盐、基础有机物</li>
+<li><strong>石油化工</strong>：塑料、橡胶、合成纤维</li>
+<li><strong>精细化工</strong>：医药、农药、特种涂料</li>
+<li><strong>生物化工</strong>：发酵、酶工程、生物燃料</li>
+</ul>
+<h4 id="_23">农业科技</h4>
+<ul>
+<li><strong>传统农业</strong>：轮作、灌溉、施肥</li>
+<li><strong>机械化</strong>：拖拉机、收割机、播种机</li>
+<li><strong>现代农业</strong>：温室、滴灌、无土栽培</li>
+<li><strong>智慧农业</strong>：精准农业、垂直农场、基因编辑</li>
+</ul>
+<h3 id="733">7.3.3 科技解锁机制</h3>
+<h4 id="_24">解锁条件类型</h4>
+<ol>
+<li><strong>前置科技</strong>：必须先解锁特定技术</li>
+<li><strong>资源投入</strong>：消耗研究点数和材料</li>
+<li><strong>实践经验</strong>：相关生产达到一定规模</li>
+<li><strong>AI指导</strong>：向AI咨询获得关键提示</li>
+<li><strong>人才要求</strong>：需要特定技能的专家</li>
+</ol>
+<h4 id="_25">研究点获取</h4>
+<ul>
+<li><strong>生产实践</strong>：每生产100单位获得1研究点</li>
+<li><strong>专职研究</strong>：分配科研人员每天产生研究点</li>
+<li><strong>AI辅助</strong>：向AI提问可获得额外研究点</li>
+<li><strong>实验突破</strong>：完成特定实验获得大量研究点</li>
+</ul>
+<h3 id="734">7.3.4 技术升级路径</h3>
+<p>每项技术都有多个升级等级：</p>
+<div class="codehilite"><pre><span></span><code>技术等级示例：钢铁冶炼
+Lv1: 土法炼钢（效率50%，质量低）
+Lv2: 小高炉（效率70%，质量中）
+Lv3: 现代高炉（效率90%，质量高）
+Lv4: 电弧炉（效率95%，质量优）
+Lv5: 等离子炼钢（效率99%，质量极优）
+</code></pre></div>
+
+<h3 id="735">7.3.5 科技协同效应</h3>
+<p>不同科技之间存在协同效应，同时发展可获得额外加成：</p>
+<h4 id="_26">协同组合示例</h4>
+<ul>
+<li><strong>钢铁+机械</strong>：解锁高强度零件，机械耐用度+30%</li>
+<li><strong>电子+自动化</strong>：解锁智能控制，生产效率+25%</li>
+<li><strong>化工+农业</strong>：解锁高效化肥，农作物产量+40%</li>
+<li><strong>能源+制造</strong>：解锁节能生产，能耗降低20%</li>
+</ul>
+<h2 id="74">7.4 人口与技能系统</h2>
+<h3 id="741">7.4.1 人口基础属性</h3>
+<p>初始10人团队的基础设定：</p>
+<h4 id="_27">人物属性</h4>
+<ul>
+<li><strong>体力值</strong>：影响劳动效率和工作时长</li>
+<li><strong>智力值</strong>：影响学习速度和创新能力</li>
+<li><strong>熟练度</strong>：特定工作的经验积累</li>
+<li><strong>士气值</strong>：影响整体工作效率</li>
+<li><strong>健康值</strong>：疾病和受伤影响工作能力</li>
+</ul>
+<h4 id="_28">需求层次</h4>
+<div class="codehilite"><pre><span></span><code>基础需求（必须满足）
+├── 食物：每人每天2000卡路里
+├── 饮水：每人每天3升淡水
+├── 住所：遮风挡雨的居住空间
+└── 安全：基本的人身安全保障
+
+高级需求（提升士气）
+├── 医疗：疾病治疗和预防保健
+├── 教育：技能培训和知识学习
+├── 娱乐：休闲活动和社交互动
+└── 成就：个人发展和价值实现
+</code></pre></div>
+
+<h3 id="742">7.4.2 职业分工系统</h3>
+<h4 id="_29">基础职业（前期）</h4>
+<ol>
+<li><strong>采集者</strong>：收集野果、淡水、木材</li>
+<li><strong>矿工</strong>：开采矿石和煤炭</li>
+<li><strong>农民</strong>：种植作物、饲养牲畜</li>
+<li><strong>工匠</strong>：制作工具和简单设备</li>
+<li><strong>建筑工</strong>：建造房屋和基础设施</li>
+</ol>
+<h4 id="_30">进阶职业（中期）</h4>
+<ol>
+<li><strong>技工</strong>：操作机器、维修设备</li>
+<li><strong>冶金工</strong>：炼钢、铸造、热处理</li>
+<li><strong>电工</strong>：铺设电网、维护电力系统</li>
+<li><strong>化工员</strong>：生产化学品、配制材料</li>
+<li><strong>研究员</strong>：开发新技术、优化工艺</li>
+</ol>
+<h4 id="_31">高级职业（后期）</h4>
+<ol>
+<li><strong>工程师</strong>：设计复杂系统、解决技术难题</li>
+<li><strong>程序员</strong>：编写控制程序、优化算法</li>
+<li><strong>管理者</strong>：协调生产、分配资源</li>
+<li><strong>医生</strong>：治疗疾病、保障健康</li>
+<li><strong>教师</strong>：培训新技能、传承知识</li>
+</ol>
+<h3 id="743">7.4.3 技能成长机制</h3>
+<h4 id="_32">技能等级划分</h4>
+<div class="codehilite"><pre><span></span><code>新手（0-100小时）→ 学徒（100-500小时）→ 熟练工（500-2000小时）
+→ 技师（2000-5000小时）→ 专家（5000小时以上）
+
+效率加成：
+新手：70% | 学徒：85% | 熟练工：100% | 技师：120% | 专家：150%
+</code></pre></div>
+
+<h4 id="_33">技能学习途径</h4>
+<ol>
+<li><strong>实践学习</strong>：通过实际工作积累经验</li>
+<li><strong>师徒传承</strong>：跟随高级工人学习</li>
+<li><strong>AI指导</strong>：通过AI助手获得理论知识</li>
+<li><strong>交叉培训</strong>：学习相关技能获得加成</li>
+<li><strong>创新实验</strong>：尝试新方法可能获得突破</li>
+</ol>
+<h4 id="_34">技能树示例：机械制造</h4>
+<div class="codehilite"><pre><span></span><code>基础机械加工
+├── 车削技术
+│   ├── 普通车床操作
+│   ├── 数控车床编程
+│   └── 精密车削工艺
+├── 铣削技术
+│   ├── 立式铣床操作
+│   ├── 卧式铣床操作
+│   └── 五轴加工中心
+└── 装配技术
+    ├── 机械装配
+    ├── 精密装配
+    └── 自动化装配线
+</code></pre></div>
+
+<h3 id="744">7.4.4 劳动力管理</h3>
+<h4 id="_35">工作制度</h4>
+<ul>
+<li><strong>标准工作</strong>：8小时/天，效率100%</li>
+<li><strong>加班工作</strong>：12小时/天，效率降至80%，士气-10/天</li>
+<li><strong>轮班制度</strong>：三班倒，设备利用率最大化</li>
+<li><strong>弹性工作</strong>：根据生产需求灵活安排</li>
+</ul>
+<h4 id="_36">激励机制</h4>
+<ol>
+<li>
+<p><strong>物质激励</strong>
+   - 改善伙食：士气+5，工作效率+10%
+   - 升级住房：士气+10，疾病率-20%
+   - 分配奖励：完成目标后的额外物资</p>
+</li>
+<li>
+<p><strong>精神激励</strong>
+   - 表彰先进：树立榜样，全员士气+5
+   - 技能认证：获得称号，个人效率+15%
+   - 参与决策：提高归属感，忠诚度+20</p>
+</li>
+</ol>
+<h3 id="745">7.4.5 人口增长与补充</h3>
+<h4 id="_37">自然增长</h4>
+<ul>
+<li><strong>生育系统</strong>：稳定环境下可能有新生儿</li>
+<li><strong>成长周期</strong>：18年成长为劳动力</li>
+<li><strong>教育投入</strong>：影响下一代的初始技能</li>
+</ul>
+<h4 id="_38">外部补充</h4>
+<ul>
+<li><strong>救援幸存者</strong>：偶尔发现其他失事幸存者</li>
+<li><strong>吸引原住民</strong>：通过贸易和文化交流</li>
+<li><strong>机器人劳力</strong>：后期可制造劳动机器人</li>
+</ul>
+<h2 id="75-ai">7.5 AI助手系统</h2>
+<h3 id="751-ai">7.5.1 AI助手功能定位</h3>
+<p>AI助手作为游戏的核心特色，提供全方位的智能辅助：</p>
+<div class="codehilite"><pre><span></span><code>AI助手核心功能：
+知识咨询 ← AI助手 → 决策建议
+    ↑          ↓
+数据分析    优化方案
+</code></pre></div>
+
+<h3 id="752">7.5.2 知识库系统</h3>
+<h4 id="_39">知识领域覆盖</h4>
+<ol>
+<li>
+<p><strong>工程技术</strong>
+   - 机械设计原理与制造工艺
+   - 电气工程与自动化控制
+   - 材料科学与冶金技术
+   - 土木工程与建筑结构</p>
+</li>
+<li>
+<p><strong>自然科学</strong>
+   - 物理定律与化学反应
+   - 地质学与矿物识别
+   - 生物学与生态系统
+   - 气象学与环境科学</p>
+</li>
+<li>
+<p><strong>管理科学</strong>
+   - 生产计划与调度优化
+   - 供应链与物流管理
+   - 人力资源与组织行为
+   - 项目管理与风险控制</p>
+</li>
+<li>
+<p><strong>生存技能</strong>
+   - 野外求生与应急处理
+   - 医疗急救与疾病防治
+   - 食品加工与营养搭配
+   - 工具制作与设备维修</p>
+</li>
+</ol>
+<h3 id="753">7.5.3 咨询交互机制</h3>
+<h4 id="_40">提问方式</h4>
+<ol>
+<li><strong>自然语言查询</strong>：直接输入问题获得回答</li>
+<li><strong>图像识别</strong>：拍照上传矿石、植物等识别</li>
+<li><strong>数据分析</strong>：上传生产数据获得优化建议</li>
+<li><strong>方案评估</strong>：提交计划获得可行性分析</li>
+</ol>
+<h4 id="_41">回答质量等级</h4>
+<div class="codehilite"><pre><span></span><code>回答准确度受以下因素影响：
+
+- 问题清晰度：模糊问题获得概括性回答
+- 数据完整性：提供的信息越多，建议越精确
+- 实践验证：经过实践验证的方案可信度更高
+- 知识更新：通过实践不断完善知识库
+</code></pre></div>
+
+<h3 id="754">7.5.4 决策辅助功能</h3>
+<h4 id="_42">生产优化建议</h4>
+<p>AI可以分析当前生产状况，提供优化建议：</p>
+<div class="codehilite"><pre><span></span><code>示例分析报告：
+当前瓶颈：钢铁产能不足（缺口30吨/天）
+原因分析：
+
+1. 铁矿石供应充足（库存500吨）
+2. 高炉产能已满（2座×50吨/天）
+3. 煤炭供应紧张（日产80吨，需求100吨）
+
+优化建议：
+短期：从木炭生产转移部分产能到煤炭开采
+中期：建设第3座高炉，同时扩大煤矿产能
+长期：研发更高效的炼钢技术，降低煤炭消耗
+</code></pre></div>
+
+<h4 id="_43">危机预警系统</h4>
+<p>AI会主动监测并预警潜在危机：</p>
+<ol>
+<li>
+<p><strong>资源枯竭预警</strong>
+   - 监测消耗速度与库存水平
+   - 预测枯竭时间并提前警告
+   - 推荐替代方案或补充途径</p>
+</li>
+<li>
+<p><strong>设备故障预测</strong>
+   - 分析设备运行数据
+   - 预测维护需求
+   - 安排预防性维护计划</p>
+</li>
+<li>
+<p><strong>社会风险评估</strong>
+   - 监测士气和满意度
+   - 识别潜在冲突因素
+   - 建议预防措施</p>
+</li>
+</ol>
+<h3 id="755">7.5.5 学习与进化</h3>
+<h4 id="ai">AI知识更新机制</h4>
+<ol>
+<li><strong>实践反馈</strong>：根据玩家实践结果修正建议</li>
+<li><strong>数据积累</strong>：收集生产数据优化预测模型</li>
+<li><strong>创新发现</strong>：记录玩家创新方案扩展知识库</li>
+<li><strong>错误学习</strong>：从失败案例中总结经验教训</li>
+</ol>
+<h4 id="_44">个性化适应</h4>
+<p>AI会根据玩家的游戏风格进行适应：</p>
+<ul>
+<li><strong>保守型玩家</strong>：提供稳健的发展方案</li>
+<li><strong>激进型玩家</strong>：推荐高风险高回报策略</li>
+<li><strong>平衡型玩家</strong>：强调可持续发展</li>
+<li><strong>创新型玩家</strong>：鼓励尝试非常规方案</li>
+</ul>
+<h3 id="756-ai">7.5.6 高级AI功能（后期解锁）</h3>
+<h4 id="_45">自动化管理</h4>
+<ul>
+<li><strong>生产调度AI</strong>：自动优化生产计划</li>
+<li><strong>物流管理AI</strong>：智能分配运输资源</li>
+<li><strong>库存管理AI</strong>：动态调整库存水平</li>
+<li><strong>能源管理AI</strong>：实时平衡能源供需</li>
+</ul>
+<h4 id="_46">预测模拟</h4>
+<ul>
+<li><strong>发展路径模拟</strong>：预测不同决策的长期影响</li>
+<li><strong>风险情景分析</strong>：模拟各种危机情况</li>
+<li><strong>资源需求预测</strong>：预测未来资源需求</li>
+<li><strong>技术路线评估</strong>：比较不同技术路线优劣</li>
+</ul>
+<h2 id="_47">系统集成与平衡</h2>
+<h3 id="_48">整体系统架构</h3>
+<p>五大系统通过以下方式实现深度集成：</p>
+<div class="codehilite"><pre><span></span><code>资源系统 ←→ 生产链系统
+    ↑           ↑
+    ↓           ↓
+人口系统 ←→ 科技树系统
+    ↖         ↗
+      AI系统
+</code></pre></div>
+
+<h3 id="_49">系统间相互作用</h3>
+<ol>
+<li><strong>资源驱动生产</strong>：资源可用性决定生产规模</li>
+<li><strong>科技提升效率</strong>：技术进步提高资源利用率</li>
+<li><strong>人口执行操作</strong>：劳动力是一切活动的基础</li>
+<li><strong>AI优化决策</strong>：智能辅助提升整体效率</li>
+<li><strong>生产支撑发展</strong>：产出支持人口和科技发展</li>
+</ol>
+<h3 id="_50">动态平衡机制</h3>
+<p>游戏通过以下机制保持系统平衡：</p>
+<ul>
+<li><strong>资源稀缺性</strong>：关键资源始终保持适度紧张</li>
+<li><strong>技术门槛</strong>：高级技术需要大量前期积累</li>
+<li><strong>人口限制</strong>：劳动力始终是发展瓶颈之一</li>
+<li><strong>能源约束</strong>：能源供应限制生产规模</li>
+<li><strong>时间压力</strong>：季节变化和资源消耗创造紧迫感</li>
+</ul>
+<p>通过这五大系统的精心设计和相互作用，游戏创造了一个复杂而有趣的工业发展模拟环境，让玩家体验从原始到现代的完整工业化进程。</p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter6.html" class="nav-link prev">← 第六章：造船与远航</a><a href="chapter8.html" class="nav-link next">第八章：危机与事件系统 →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

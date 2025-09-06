@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第三章：农业与食品工业</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">荒岛工业：从零到远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第一章：初始求生与资源勘探</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第二章：基础采矿与冶金</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第三章：农业与食品工业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第四章：能源工业发展</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第五章：高级制造业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第六章：造船与远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第七章：核心游戏系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第八章：危机与事件系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第九章：简单模式流程 - 资源丰富岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十章：困难模式流程 - 资源匮乏岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十一章：标准模式流程 - 温带海岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="_1">第三章：农业与食品工业</h1>
+<h2 id="_2">章节概述</h2>
+<p>在建立了基础的采矿与冶金工业后，团队面临着一个紧迫的问题：长期稳定的食物供应。虽然初期可以依靠岛上的野生资源和有限的储备，但要支撑工业发展所需的体力劳动，必须建立可持续的农业体系。本章将详细介绍如何从零开始建立农业生产系统，发展畜牧业，并建立食品加工与储存体系。</p>
+<h2 id="_3">发展阶段</h2>
+<div class="codehilite"><pre><span></span><code>第15-20天: 土地勘察与开垦
+第21-30天: 建立基础种植系统
+第31-45天: 扩大种植规模，引入畜牧业
+第46-60天: 建立食品加工厂与储存系统
+</code></pre></div>
+
+<hr />
+<h2 id="31">3.1 土地开垦</h2>
+<h3 id="311">3.1.1 土地评估与选址</h3>
+<h4 id="_4">土壤分析</h4>
+<p>玩家需要派遣勘探队对岛屿不同区域进行土壤采样分析。AI助手可以指导如何进行简单的土壤测试：</p>
+<p><strong>土壤质量评估标准：</strong></p>
+<ul>
+<li><strong>pH值</strong>：6.0-7.0为理想范围</li>
+<li><strong>有机质含量</strong>：&gt;3%为优质土壤</li>
+<li><strong>排水性</strong>：良好排水避免积水</li>
+<li><strong>土层深度</strong>：至少30cm的耕作层</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>土地评估图示：
+┌─────────────────────────────┐
+│  山地（不适合）             │
+│    ╱╲                      │
+│   ╱  ╲  丘陵（梯田潜力）   │
+│  ╱    ╲___                 │
+│ ╱          ╲___            │
+│╱               ╲___平原    │
+│                    ╲___    │
+│河谷（肥沃）            ╲___│
+└─────────────────────────────┘
+</code></pre></div>
+
+<h4 id="_5">选址要素</h4>
+<ol>
+<li><strong>水源距离</strong>：距离淡水源500米以内</li>
+<li><strong>地势平坦度</strong>：坡度&lt;15°的区域优先</li>
+<li><strong>日照条件</strong>：避开山体阴影区</li>
+<li><strong>运输便利性</strong>：靠近营地和道路</li>
+</ol>
+<h3 id="312">3.1.2 开垦工具制作</h3>
+<p>利用第二章建立的金属加工能力，制作专业农具：</p>
+<p><strong>基础农具生产链：</strong></p>
+<div class="codehilite"><pre><span></span><code>钢材 ──&gt; 锻造车间 ──&gt; 犁头、锄头、镰刀
+木材 ──&gt; 木工坊 ──&gt; 农具手柄
+     └──&gt; 组装 ──&gt; 成品农具
+</code></pre></div>
+
+<p><strong>高级农具（需要机械加工）：</strong></p>
+<ul>
+<li>简易拖拉机（需要内燃机）</li>
+<li>播种机</li>
+<li>收割机</li>
+</ul>
+<h3 id="313">3.1.3 土地改良</h3>
+<h4 id="_6">清理工作</h4>
+<ol>
+<li><strong>除草清障</strong>：清除杂草、石块</li>
+<li><strong>树根处理</strong>：挖除树根，可作为燃料</li>
+<li><strong>地形平整</strong>：填平坑洼，建立排水沟</li>
+</ol>
+<h4 id="_7">土壤改良</h4>
+<div class="codehilite"><pre><span></span><code>改良材料获取：
+海藻 ──&gt; 晒干 ──&gt; 有机肥料
+贝壳 ──&gt; 粉碎 ──&gt; 钙质补充
+火山灰 ──&gt; 收集 ──&gt; 矿物质补充
+</code></pre></div>
+
+<h3 id="314">3.1.4 灌溉系统建设</h3>
+<h4 id="_8">水源开发</h4>
+<ul>
+<li><strong>地表水</strong>：河流、湖泊引水</li>
+<li><strong>地下水</strong>：打井取水（需要钻井设备）</li>
+<li><strong>雨水收集</strong>：建立蓄水池</li>
+</ul>
+<h4 id="_9">灌溉网络</h4>
+<div class="codehilite"><pre><span></span><code>灌溉系统布局：
+水源 ══╦══&gt; 主渠道 ══╦══&gt; 支渠 ──&gt; 田块
+       ║            ║
+       ╚══&gt; 蓄水池  ╚══&gt; 支渠 ──&gt; 田块
+</code></pre></div>
+
+<p><strong>材料需求：</strong></p>
+<ul>
+<li>PVC管道（后期）或竹管（前期）</li>
+<li>水泵（太阳能或柴油动力）</li>
+<li>控制阀门</li>
+</ul>
+<hr />
+<h2 id="32">3.2 作物种植系统</h2>
+<h3 id="321">3.2.1 种子获取与选择</h3>
+<h4 id="_10">本地植物驯化</h4>
+<p>AI助手协助识别岛上可食用植物，进行驯化改良：</p>
+<p><strong>可驯化植物类型：</strong></p>
+<ol>
+<li><strong>根茎类</strong>：类似木薯、山药的本地品种</li>
+<li><strong>谷物类</strong>：野生稻、类小麦植物</li>
+<li><strong>豆类</strong>：野生豆科植物</li>
+<li><strong>叶菜类</strong>：各类可食用野菜</li>
+</ol>
+<h4 id="_11">种子处理与储存</h4>
+<div class="codehilite"><pre><span></span><code>种子处理流程：
+采集 ──&gt; 清洗 ──&gt; 消毒 ──&gt; 干燥 ──&gt; 分级 ──&gt; 储存
+         │         │         │
+         └─────────┴─────────┴──&gt; 品质检测
+</code></pre></div>
+
+<h3 id="322">3.2.2 种植规划</h3>
+<h4 id="_12">作物轮作系统</h4>
+<p>为保持土壤肥力，实施科学轮作：</p>
+<p><strong>三年轮作方案：</strong></p>
+<div class="codehilite"><pre><span></span><code>第一年：豆类（固氮）
+第二年：谷物（消耗氮）
+第三年：根茎类（深耕）
+休耕或种植绿肥
+</code></pre></div>
+
+<h4 id="_13">间作套种</h4>
+<p>提高土地利用率：</p>
+<ul>
+<li>高矮搭配：玉米+豆类</li>
+<li>深浅根系搭配：果树+蔬菜</li>
+<li>生长期错开：早熟+晚熟品种</li>
+</ul>
+<h3 id="323">3.2.3 田间管理</h3>
+<h4 id="_14">施肥体系</h4>
+<p><strong>有机肥生产：</strong></p>
+<div class="codehilite"><pre><span></span><code>堆肥场布局：
+┌────────────────────┐
+│ 原料区  │ 发酵区   │
+│ (秸秆)  │ (45天)   │
+├────────┼──────────┤
+│ 添加剂  │ 腐熟区   │
+│ (石灰)  │ (15天)   │
+└────────┴──────────┘
+</code></pre></div>
+
+<h4 id="_15">病虫害防治</h4>
+<ol>
+<li><strong>物理防治</strong>：防虫网、诱虫灯</li>
+<li><strong>生物防治</strong>：天敌培育、生物农药</li>
+<li><strong>化学防治</strong>：最小化使用，AI指导配方</li>
+</ol>
+<h3 id="324">3.2.4 温室农业</h3>
+<p>建立受控环境农业设施：</p>
+<p><strong>简易温室结构：</strong></p>
+<div class="codehilite"><pre><span></span><code>     ╱────────────╲
+    ╱  塑料薄膜    ╲
+   ╱                ╲
+  │  钢架/竹架支撑  │
+  │                  │
+  │  种植床  通风口  │
+  └──────────────────┘
+</code></pre></div>
+
+<p><strong>环境控制：</strong></p>
+<ul>
+<li>温度：18-28°C</li>
+<li>湿度：60-80%</li>
+<li>光照：补光灯（LED）</li>
+<li>通风：自动/手动</li>
+</ul>
+<hr />
+<h2 id="33">3.3 畜牧业发展</h2>
+<h3 id="331">3.3.1 动物驯化与引入</h3>
+<h4 id="_16">本地动物驯化</h4>
+<p>识别岛上可驯化动物：</p>
+<ul>
+<li><strong>禽类</strong>：野鸡、野鸭</li>
+<li><strong>小型哺乳类</strong>：野兔、野猪</li>
+<li><strong>水产</strong>：淡水鱼、螃蟹</li>
+</ul>
+<h4 id="_17">驯化流程</h4>
+<div class="codehilite"><pre><span></span><code>捕获 ──&gt; 圈养 ──&gt; 驯服 ──&gt; 选育 ──&gt; 扩群
+  │        │        │        │
+  └────────┴────────┴────────┴──&gt; 疫病监控
+</code></pre></div>
+
+<h3 id="332">3.3.2 养殖设施建设</h3>
+<h4 id="_18">圈舍设计</h4>
+<p><strong>标准化养殖场布局：</strong></p>
+<div class="codehilite"><pre><span></span><code>┌─────────────────────────┐
+│ 饲料库  │ 管理房       │
+├─────────┼───────────────┤
+│         │               │
+│ 圈舍A   │    圈舍B      │
+│         │               │
+├─────────┴───────────────┤
+│     运动场/放牧区       │
+└─────────────────────────┘
+</code></pre></div>
+
+<p><strong>建筑材料：</strong></p>
+<ul>
+<li>框架：钢材/木材</li>
+<li>围栏：铁丝网/竹篱</li>
+<li>屋顶：瓦片/茅草</li>
+<li>地面：水泥/夯土</li>
+</ul>
+<h3 id="333">3.3.3 饲料生产</h3>
+<h4 id="_19">饲料配方</h4>
+<p>AI助手提供科学配方：</p>
+<p><strong>基础配方（猪）：</strong></p>
+<ul>
+<li>能量饲料：60%（谷物）</li>
+<li>蛋白饲料：20%（豆粕）</li>
+<li>矿物质：5%（贝壳粉）</li>
+<li>维生素：2%（青饲料）</li>
+<li>其他添加剂：3%</li>
+</ul>
+<h4 id="_20">饲料加工</h4>
+<div class="codehilite"><pre><span></span><code>饲料生产线：
+原料 ──&gt; 粉碎 ──&gt; 配料 ──&gt; 混合 ──&gt; 制粒 ──&gt; 包装
+         │         │         │
+         └─────────┴─────────┴──&gt; 质量检测
+</code></pre></div>
+
+<h3 id="334">3.3.4 畜产品加工</h3>
+<h4 id="_21">屠宰加工</h4>
+<p>建立小型屠宰场：</p>
+<ol>
+<li><strong>屠宰区</strong>：符合卫生标准</li>
+<li><strong>分割区</strong>：肉类分割包装</li>
+<li><strong>冷藏区</strong>：保鲜储存</li>
+<li><strong>副产品处理</strong>：皮毛、内脏利用</li>
+</ol>
+<h4 id="_22">奶制品加工</h4>
+<div class="codehilite"><pre><span></span><code>牛奶加工流程：
+鲜奶 ──&gt; 巴氏消毒 ──┬──&gt; 鲜奶
+                   ├──&gt; 酸奶
+                   ├──&gt; 奶酪
+                   └──&gt; 奶粉（需要喷雾干燥）
+</code></pre></div>
+
+<hr />
+<h2 id="34">3.4 食品加工与储存</h2>
+<h3 id="341">3.4.1 初级加工设施</h3>
+<h4 id="_23">谷物加工</h4>
+<p><strong>碾米厂设备：</strong></p>
+<div class="codehilite"><pre><span></span><code>稻谷 ──&gt; 清理筛 ──&gt; 去壳机 ──&gt; 碾米机 ──&gt; 抛光机 ──&gt; 大米
+          │          │          │          │
+          └──────────┴──────────┴──────────┴──&gt; 副产品（糠、壳）
+</code></pre></div>
+
+<h4 id="_24">面粉加工</h4>
+<p>建立小型面粉厂：</p>
+<ol>
+<li><strong>清理系统</strong>：除杂、除石</li>
+<li><strong>研磨系统</strong>：钢磨或石磨</li>
+<li><strong>筛分系统</strong>：分级筛选</li>
+<li><strong>包装系统</strong>：定量包装</li>
+</ol>
+<h3 id="342">3.4.2 食品保存技术</h3>
+<h4 id="_25">传统保存方法</h4>
+<ol>
+<li><strong>晒干/风干</strong>：谷物、肉类、鱼类</li>
+<li><strong>腌制</strong>：盐腌、糖渍</li>
+<li><strong>发酵</strong>：泡菜、腐乳</li>
+<li><strong>熏制</strong>：熏肉、熏鱼</li>
+</ol>
+<h4 id="_26">现代保存技术</h4>
+<div class="codehilite"><pre><span></span><code>冷链系统：
+收获 ──&gt; 预冷 ──&gt; 冷藏运输 ──&gt; 冷库储存 ──&gt; 配送
+         │         │              │
+         └─────────┴──────────────┴──&gt; 温度监控（-18°C～4°C）
+</code></pre></div>
+
+<h3 id="343">3.4.3 食品深加工</h3>
+<h4 id="_27">罐头生产线</h4>
+<p>建立小型罐头厂，延长食品保质期：</p>
+<p><strong>罐头生产流程：</strong></p>
+<div class="codehilite"><pre><span></span><code>原料 ──&gt; 清洗 ──&gt; 切割 ──&gt; 预煮 ──&gt; 装罐 ──&gt; 排气 ──&gt; 封罐 ──&gt; 杀菌 ──&gt; 冷却 ──&gt; 成品
+         │         │         │         │         │         │
+         └─────────┴─────────┴─────────┴─────────┴─────────┴──&gt; 质检
+</code></pre></div>
+
+<p><strong>关键设备：</strong></p>
+<ul>
+<li>清洗机：去除泥土杂质</li>
+<li>切割机：标准化处理</li>
+<li>封罐机：真空封装</li>
+<li>高压灭菌锅：121°C，15分钟</li>
+</ul>
+<h4 id="_28">调味品生产</h4>
+<p><strong>基础调味品：</strong></p>
+<ol>
+<li><strong>盐</strong>：海水蒸发/岩盐开采</li>
+<li><strong>糖</strong>：甘蔗/甜菜提取</li>
+<li><strong>醋</strong>：谷物发酵</li>
+<li><strong>酱油</strong>：大豆发酵</li>
+</ol>
+<p><strong>发酵车间布局：</strong></p>
+<div class="codehilite"><pre><span></span><code>┌──────────────────────────┐
+│ 原料  │ 蒸煮  │ 冷却   │
+│ 处理  │ 区域  │ 接种   │
+├───────┼───────┼─────────┤
+│       发酵池区域        │
+│   （控温控湿25-30°C）   │
+├─────────────────────────┤
+│ 压榨  │ 过滤  │ 灌装   │
+└───────┴───────┴─────────┘
+</code></pre></div>
+
+<h3 id="344">3.4.4 营养配餐系统</h3>
+<h4 id="_29">营养计算</h4>
+<p>AI助手协助制定均衡食谱：</p>
+<p><strong>每日营养需求（成人）：</strong></p>
+<ul>
+<li>热量：2000-2500千卡</li>
+<li>蛋白质：60-80克</li>
+<li>脂肪：50-70克</li>
+<li>碳水化合物：250-350克</li>
+<li>维生素矿物质：按RDA标准</li>
+</ul>
+<h4 id="_30">集体食堂管理</h4>
+<div class="codehilite"><pre><span></span><code>食堂运作流程：
+采购计划 ──&gt; 原料入库 ──&gt; 初加工 ──&gt; 烹饪 ──&gt; 配餐 ──&gt; 供应
+    ↑                                              │
+    └──────────── 剩余物处理 ←────────────────────┘
+</code></pre></div>
+
+<hr />
+<h2 id="35">3.5 农业机械化</h2>
+<h3 id="351">3.5.1 动力机械</h3>
+<h4 id="_31">拖拉机制造</h4>
+<p>利用金属加工能力制造简易拖拉机：</p>
+<p><strong>核心部件：</strong></p>
+<div class="codehilite"><pre><span></span><code>发动机 ──┐
+         ├──&gt; 传动系统 ──&gt; 驱动轮
+变速箱 ──┘        │
+                  └──&gt; 动力输出轴（PTO）
+</code></pre></div>
+
+<p><strong>制造难点：</strong></p>
+<ol>
+<li><strong>发动机</strong>：需要精密加工能力</li>
+<li><strong>液压系统</strong>：需要密封技术</li>
+<li><strong>轮胎</strong>：需要橡胶加工（或用钢轮替代）</li>
+</ol>
+<h3 id="352">3.5.2 作业机械</h3>
+<h4 id="_32">耕作机械</h4>
+<ul>
+<li><strong>犁</strong>：深翻土壤</li>
+<li><strong>旋耕机</strong>：碎土整地</li>
+<li><strong>开沟机</strong>：灌溉沟渠</li>
+</ul>
+<h4 id="_33">种植机械</h4>
+<div class="codehilite"><pre><span></span><code>播种机结构：
+种子箱 ──&gt; 排种器 ──&gt; 开沟器 ──&gt; 覆土器 ──&gt; 镇压轮
+         │         │         │         │
+         └─────────┴─────────┴─────────┴──&gt; 行距调节
+</code></pre></div>
+
+<h3 id="353">3.5.3 收获机械</h3>
+<h4 id="_34">联合收割机</h4>
+<p>简化版收割机设计：</p>
+<p><strong>工作流程：</strong></p>
+<div class="codehilite"><pre><span></span><code>割台 ──&gt; 输送 ──&gt; 脱粒 ──&gt; 分离 ──&gt; 清选 ──&gt; 集粮
+  │        │        │        │        │
+  └────────┴────────┴────────┴────────┴──&gt; 秸秆处理
+</code></pre></div>
+
+<hr />
+<h2 id="36">3.6 水产养殖</h2>
+<h3 id="361">3.6.1 淡水养殖</h3>
+<h4 id="_35">池塘建设</h4>
+<p><strong>标准养殖池规格：</strong></p>
+<ul>
+<li>面积：1000-3000平方米</li>
+<li>深度：1.5-2.5米</li>
+<li>底质：粘土或防渗膜</li>
+<li>进排水：独立系统</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>养殖池布局：
+┌────────────────────┐
+│    进水口          │
+│  ╱────────────╲   │
+│ │              │   │
+│ │   养殖区     │   │
+│ │              │   │
+│  ╲────────────╱   │
+│    排水口          │
+└────────────────────┘
+</code></pre></div>
+
+<h4 id="_36">鱼苗培育</h4>
+<ol>
+<li><strong>亲鱼选育</strong>：选择优良种鱼</li>
+<li><strong>人工繁殖</strong>：激素诱导产卵</li>
+<li><strong>苗种培育</strong>：分级养殖</li>
+<li><strong>鱼病防治</strong>：定期检疫</li>
+</ol>
+<h3 id="362">3.6.2 海水养殖</h3>
+<h4 id="_37">近海网箱</h4>
+<div class="codehilite"><pre><span></span><code>网箱结构：
+     浮筒
+  ╱─────────╲
+ │           │
+ │  网衣     │ 
+ │           │
+  ╲─────────╱
+     锚固
+</code></pre></div>
+
+<p><strong>养殖品种：</strong></p>
+<ul>
+<li>鱼类：石斑鱼、鲷鱼</li>
+<li>贝类：牡蛎、扇贝</li>
+<li>藻类：海带、紫菜</li>
+</ul>
+<hr />
+<h2 id="37">3.7 农业自动化与智能化</h2>
+<h3 id="371">3.7.1 传感器网络</h3>
+<h4 id="_38">环境监测</h4>
+<p>部署物联网传感器：</p>
+<p><strong>监测参数：</strong></p>
+<div class="codehilite"><pre><span></span><code>土壤传感器 ──┐
+             ├──&gt; 数据采集器 ──&gt; AI分析 ──&gt; 决策建议
+气象站 ──────┤                    │
+             │                    └──&gt; 自动控制
+水质传感器 ──┘
+</code></pre></div>
+
+<p><strong>监测内容：</strong></p>
+<ul>
+<li>土壤：湿度、温度、pH、电导率</li>
+<li>空气：温湿度、光照、CO2</li>
+<li>水质：溶氧、氨氮、pH</li>
+</ul>
+<h3 id="372">3.7.2 自动控制系统</h3>
+<h4 id="_39">智能灌溉</h4>
+<div class="codehilite"><pre><span></span><code>控制逻辑：
+<span class="k">if</span><span class="w"> </span>土壤湿度<span class="w"> </span><span class="o">&lt;</span><span class="w"> </span>设定值<span class="w"> </span><span class="nv">and</span><span class="w"> </span>天气预报无雨：
+<span class="w">    </span>开启灌溉
+<span class="w">    </span><span class="k">if</span><span class="w"> </span>土壤湿度<span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span>目标值：
+<span class="w">        </span>关闭灌溉
+</code></pre></div>
+
+<h4 id="_40">温室自动化</h4>
+<ul>
+<li><strong>温度控制</strong>：加热/通风自动调节</li>
+<li><strong>湿度控制</strong>：喷雾/除湿</li>
+<li><strong>光照控制</strong>：补光灯定时开关</li>
+<li><strong>施肥控制</strong>：营养液自动配比</li>
+</ul>
+<h3 id="373">3.7.3 农业机器人</h3>
+<h4 id="_41">采摘机器人</h4>
+<p><strong>技术要求：</strong></p>
+<ol>
+<li><strong>视觉识别</strong>：判断果实成熟度</li>
+<li><strong>机械臂</strong>：精准定位采摘</li>
+<li><strong>力控制</strong>：避免损伤</li>
+<li><strong>路径规划</strong>：高效作业</li>
+</ol>
+<div class="codehilite"><pre><span></span><code>机器人工作流程：
+图像采集 ──&gt; AI识别 ──&gt; 成熟度判断 ──&gt; 路径规划 ──&gt; 采摘动作 ──&gt; 分类存储
+           │         │              │           │           │
+           └─────────┴──────────────┴───────────┴───────────┴──&gt; 数据记录
+</code></pre></div>
+
+<hr />
+<h2 id="38">3.8 资源循环与可持续发展</h2>
+<h3 id="381">3.8.1 废弃物利用</h3>
+<h4 id="_42">农业废弃物</h4>
+<div class="codehilite"><pre><span></span><code>秸秆利用途径：
+秸秆 ──┬──&gt; 还田（改良土壤）
+      ├──&gt; 饲料（畜牧业）
+      ├──&gt; 燃料（生物质能）
+      ├──&gt; 基料（食用菌）
+      └──&gt; 建材（压缩板）
+</code></pre></div>
+
+<h4 id="_43">畜禽粪便</h4>
+<p><strong>沼气工程：</strong></p>
+<div class="codehilite"><pre><span></span><code>     ┌──────────────┐
+     │   进料口     │
+     │      ↓       │
+     │  ╱────╲     │
+     │ │发酵池│     │ ──&gt; 沼气（燃料）
+     │  ╲────╱     │
+     │      ↓       │ ──&gt; 沼液（液肥）
+     │   出料口     │ ──&gt; 沼渣（有机肥）
+     └──────────────┘
+</code></pre></div>
+
+<h3 id="382">3.8.2 生态农业模式</h3>
+<h4 id="_44">稻鱼共生</h4>
+<div class="codehilite"><pre><span></span><code>稻田养鱼系统：
+水稻 ←──互利共生──→ 鱼类
+  ↑                    ↓
+  └── 营养循环 ←──────┘
+</code></pre></div>
+
+<p><strong>效益：</strong></p>
+<ul>
+<li>鱼类：控制害虫、疏松土壤</li>
+<li>水稻：提供遮阴、产生饲料</li>
+<li>系统：减少化肥农药使用</li>
+</ul>
+<h4 id="_45">林下经济</h4>
+<p>利用林地空间发展：</p>
+<ul>
+<li>林下种植：食用菌、中草药</li>
+<li>林下养殖：土鸡、蜜蜂</li>
+<li>林产品加工：果实、树脂</li>
+</ul>
+<hr />
+<h2 id="39">3.9 危机应对</h2>
+<h3 id="391">3.9.1 自然灾害</h3>
+<h4 id="_46">台风应对</h4>
+<p><strong>预防措施：</strong></p>
+<ol>
+<li>建立防风林带</li>
+<li>加固温室大棚</li>
+<li>及时收获成熟作物</li>
+<li>建立排涝系统</li>
+</ol>
+<h4 id="_47">干旱应对</h4>
+<div class="codehilite"><pre><span></span><code>抗旱体系：
+水源储备 ──┬──&gt; 节水灌溉
+          ├──&gt; 抗旱品种
+          ├──&gt; 覆膜保墒
+          └──&gt; 应急调水
+</code></pre></div>
+
+<h3 id="392">3.9.2 病虫害爆发</h3>
+<h4 id="_48">监测预警</h4>
+<ul>
+<li>定期田间调查</li>
+<li>诱虫灯监测</li>
+<li>AI图像识别诊断</li>
+</ul>
+<h4 id="_49">综合防治</h4>
+<div class="codehilite"><pre><span></span><code>IPM策略（综合虫害管理）：
+预防 &gt; 物理防治 &gt; 生物防治 &gt; 化学防治
+  │       │          │          │
+  └───────┴──────────┴──────────┴──&gt; 效果评估
+</code></pre></div>
+
+<h3 id="393">3.9.3 市场风险</h3>
+<h4 id="_50">产量过剩</h4>
+<ul>
+<li>深加工增值</li>
+<li>储存保鲜</li>
+<li>饲料转化</li>
+</ul>
+<h4 id="_51">资源短缺</h4>
+<ul>
+<li>替代品开发</li>
+<li>进口（游戏后期）</li>
+<li>配给制度</li>
+</ul>
+<hr />
+<h2 id="_52">章节总结</h2>
+<h3 id="_53">关键成就</h3>
+<ol>
+<li><strong>粮食自给</strong>：实现主粮100%自给</li>
+<li><strong>营养均衡</strong>：蛋白质、维生素供应充足</li>
+<li><strong>储备充足</strong>：建立3个月以上储备</li>
+<li><strong>产业链完整</strong>：从生产到加工全覆盖</li>
+</ol>
+<h3 id="_54">技术积累</h3>
+<ul>
+<li>掌握现代农业技术</li>
+<li>建立种质资源库</li>
+<li>培养农业技术人才</li>
+<li>积累数据模型</li>
+</ul>
+<h3 id="_55">为下一阶段准备</h3>
+<p>农业的稳定发展为工业化提供了：</p>
+<ol>
+<li><strong>劳动力解放</strong>：机械化释放人力</li>
+<li><strong>原料供应</strong>：为轻工业提供原料</li>
+<li><strong>能源来源</strong>：生物质能源补充</li>
+<li><strong>经验积累</strong>：系统化生产管理经验</li>
+</ol>
+<h3 id="_56">挑战与决策点</h3>
+<p><strong>玩家需要在以下方面做出权衡：</strong></p>
+<ul>
+<li><strong>土地分配</strong>：农业vs工业用地</li>
+<li><strong>劳动力分配</strong>：农业vs其他产业</li>
+<li><strong>技术路线</strong>：传统vs现代化</li>
+<li><strong>发展速度</strong>：稳健vs激进</li>
+</ul>
+<p>通过本章的农业发展，团队不仅解决了基本生存问题，还为即将到来的能源工业和高级制造业奠定了坚实基础。稳定的食物供应让团队可以将更多精力投入到技术研发和工业建设中，向着建造远洋船只的终极目标迈进。</p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter2.html" class="nav-link prev">← 第二章：基础采矿与冶金</a><a href="chapter4.html" class="nav-link next">第四章：能源工业发展 →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

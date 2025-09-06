@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第十章：困难模式流程 - 资源匮乏岛</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">荒岛工业：从零到远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第一章：初始求生与资源勘探</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第二章：基础采矿与冶金</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第三章：农业与食品工业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第四章：能源工业发展</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第五章：高级制造业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第六章：造船与远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第七章：核心游戏系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第八章：危机与事件系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第九章：简单模式流程 - 资源丰富岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十章：困难模式流程 - 资源匮乏岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十一章：标准模式流程 - 温带海岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="-">第十章：困难模式流程 - 资源匮乏岛</h1>
+<h2 id="_1">荒岛设定：火山荒岛</h2>
+<h3 id="_2">地理特征</h3>
+<div class="codehilite"><pre><span></span><code>        北：活火山（间歇喷发）
+           ╱╲     海拔：780米
+          ╱  ╲    火山口直径：200米
+    ┌────┴────┴───┐
+    │  火山灰地   │ 面积：约15平方公里
+西：│    ┌───┐   │东：
+峭壁│    │温泉│   │玄武岩
+80m │    └───┘   │海岸
+    │  硫磺矿床   │
+    │   坡地      │
+    └─────────────┘
+        南：黑沙滩（长2km）
+</code></pre></div>
+
+<h3 id="_3">地质构造详情</h3>
+<p><strong>火山活动特征</strong></p>
+<ul>
+<li>类型：层状火山，玄武岩质</li>
+<li>喷发周期：小规模（15-30天），大规模（180-240天）</li>
+<li>岩浆温度：1000-1200°C</li>
+<li>火山灰成分：二氧化硅45%、氧化铝15%、氧化铁12%、氧化钙10%</li>
+<li>地震活动：频繁微震（日均3-5次，2-3级）</li>
+</ul>
+<p><strong>地形分区</strong></p>
+<ol>
+<li>
+<p><strong>火山锥体</strong>（0-780m）
+   - 坡度：30-45度
+   - 覆盖物：火山渣、浮石、火山弹
+   - 特征：不稳定，易滑坡</p>
+</li>
+<li>
+<p><strong>中部台地</strong>（100-200m）
+   - 面积：8平方公里
+   - 地表：固结火山灰层（厚3-5米）
+   - 承载力：适合建设，需加固</p>
+</li>
+<li>
+<p><strong>海岸低地</strong>（0-100m）
+   - 东岸：玄武岩柱状节理，可作天然防波堤
+   - 南岸：黑沙滩，富含磁铁矿砂
+   - 西岸：垂直峭壁，海鸟栖息地</p>
+</li>
+</ol>
+<h3 id="_4">资源劣势详解（严重匮乏）</h3>
+<p><strong>水资源危机</strong></p>
+<ul>
+<li><strong>地表水</strong>：完全缺失，无河流、湖泊</li>
+<li><strong>地下水</strong>：深度&gt;200米，且含硫量高</li>
+<li><strong>降雨量</strong>：年均200mm，集中在3个月</li>
+<li><strong>温泉水质</strong>：</li>
+<li>温度：65-85°C</li>
+<li>pH值：2.8-3.5（强酸性）</li>
+<li>矿物含量：硫酸盐2000ppm、氯化物1500ppm</li>
+<li>重金属：砷15ppb、汞8ppb（需深度净化）</li>
+</ul>
+<p><strong>土壤条件恶劣</strong></p>
+<ul>
+<li><strong>火山灰土特性</strong>：</li>
+<li>pH值：4.5-5.0（强酸性）</li>
+<li>有机质：&lt;0.5%</li>
+<li>氮含量：0.02%</li>
+<li>磷含量：0.01%</li>
+<li>保水性：极差（渗透系数高）</li>
+<li><strong>改良难度</strong>：需要大量有机物和石灰</li>
+</ul>
+<p><strong>生物资源贫乏</strong></p>
+<ul>
+<li><strong>陆生植物</strong>（仅12种）：</li>
+<li>耐旱灌木：3种（可食用果实产量：2kg/年/株）</li>
+<li>地衣苔藓：5种</li>
+<li>先锋草本：4种</li>
+<li><strong>陆生动物</strong>：</li>
+<li>节肢动物：甲虫、蜘蛛（蛋白质来源）</li>
+<li>爬行类：2种蜥蜴（不可持续捕捉）</li>
+<li><strong>海洋生物</strong>：</li>
+<li>近岸鱼类：因火山活动，种群不稳定</li>
+<li>贝类：岩石区有少量（日采集量&lt;5kg）</li>
+<li>海藻：4种可食用（季节性）</li>
+</ul>
+<p><strong>矿产资源单一</strong></p>
+<ul>
+<li><strong>地表可见</strong>：</li>
+<li>玄武岩：建材级，无金属矿化</li>
+<li>火山渣：多孔，轻质</li>
+<li>硫磺：纯度70-85%，储量约5000吨</li>
+<li>黑曜石：少量，分布散乱</li>
+<li><strong>缺失的关键矿产</strong>：</li>
+<li>铁矿：完全缺失</li>
+<li>铜矿：完全缺失</li>
+<li>铝土矿：完全缺失</li>
+<li>煤炭：完全缺失</li>
+<li>石灰石：完全缺失</li>
+</ul>
+<p><strong>极端气候挑战</strong></p>
+<ul>
+<li><strong>温度</strong>：</li>
+<li>日间：35-42°C（夏季）</li>
+<li>夜间：20-25°C</li>
+<li>地表温度：可达65°C（黑色岩石）</li>
+<li><strong>湿度</strong>：30-40%（极度干燥）</li>
+<li><strong>风况</strong>：</li>
+<li>常年西风：15-25km/h</li>
+<li>台风季节：7-9月（风速&gt;100km/h）</li>
+<li><strong>火山灰污染</strong>：</li>
+<li>日均沉降：0.5-2mm</li>
+<li>颗粒直径：10-500μm</li>
+<li>健康危害：呼吸系统、皮肤、眼睛</li>
+</ul>
+<h3 id="_5">隐藏资源详解（需要发掘）</h3>
+<p><strong>地热能源系统</strong></p>
+<ul>
+<li><strong>浅层地热</strong>（50-200m）：</li>
+<li>温度梯度：15°C/100m</li>
+<li>热流密度：200-300mW/m²</li>
+<li>可开发容量：500kW（理论值）</li>
+<li><strong>深层地热</strong>（200-500m）：</li>
+<li>温度：150-200°C</li>
+<li>压力：20-50bar</li>
+<li>开发风险：触发地震、蒸汽爆发</li>
+<li><strong>温泉热能</strong>：</li>
+<li>流量：50-80L/min</li>
+<li>可利用温差：60°C</li>
+<li>直接利用：供暖、蒸馏、干燥</li>
+</ul>
+<p><strong>海底矿产资源</strong></p>
+<ul>
+<li><strong>锰结核分布</strong>：</li>
+<li>深度：水深20-50米</li>
+<li>距岸：500-2000米</li>
+<li>密度：5-15kg/m²</li>
+<li>成分：锰25%、铁15%、镍1.3%、铜1.1%、钴0.25%</li>
+<li><strong>开采难度</strong>：</li>
+<li>水流：2-3节（需克服）</li>
+<li>能见度：5-10米</li>
+<li>海底地形：复杂，多礁石</li>
+</ul>
+<p><strong>火山玻璃资源</strong></p>
+<ul>
+<li><strong>黑曜石品质</strong>：</li>
+<li>硬度：5-5.5（莫氏）</li>
+<li>断口：贝壳状，极锋利</li>
+<li>分布：火山口周围2km内</li>
+<li>可采量：约500吨</li>
+<li><strong>加工潜力</strong>：</li>
+<li>手术刀级别刀刃</li>
+<li>光学器件原料</li>
+<li>高硅玻璃前体</li>
+</ul>
+<p><strong>温泉矿物沉积</strong></p>
+<ul>
+<li><strong>硫化物矿床</strong>：</li>
+<li>黄铁矿：铁源（需还原）</li>
+<li>辰砂：汞源（剧毒，谨慎开采）</li>
+<li>雄黄/雌黄：砷源（制药、农药）</li>
+<li><strong>微量元素存在</strong>（难以提取）：</li>
+<li>锂：15-30ppm</li>
+<li>硼：200-400ppm</li>
+<li>锗：2-5ppm</li>
+<li>稀土元素：总量50-100ppm</li>
+</ul>
+<p><strong>生物质资源</strong></p>
+<ul>
+<li><strong>鸟粪层</strong>：</li>
+<li>位置：西部峭壁顶部平台</li>
+<li>厚度：0.5-2米</li>
+<li>面积：约2000m²</li>
+<li>成分：氮8%、磷15%、钾3%</li>
+<li>年新增量：约2吨</li>
+<li><strong>海鸟种群</strong>：</li>
+<li>数量：3000-5000只（季节性）</li>
+<li>种类：信天翁、海燕、鲣鸟</li>
+<li>利用价值：羽毛（保温）、鸟蛋（限量采集）</li>
+</ul>
+<p><strong>微生物资源</strong></p>
+<ul>
+<li><strong>嗜热菌</strong>（温泉）：</li>
+<li>耐热酶生产</li>
+<li>生物冶金潜力</li>
+<li>极端条件发酵</li>
+<li><strong>化能自养菌</strong>（硫磺区）：</li>
+<li>硫循环</li>
+<li>生物脱硫</li>
+<li>蛋白质生产</li>
+</ul>
+<h3 id="_6">环境风险评估</h3>
+<p><strong>火山灾害风险</strong></p>
+<div class="codehilite"><pre><span></span><code>风险等级评估：
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+灾害类型    | 概率  | 影响范围 | 致命性
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+火山灰降落  | 100%  | 全岛    | 低
+熔岩流      | 20%   | 北部3km | 高
+火山泥流    | 30%   | 山谷    | 高
+有毒气体    | 60%   | 风向下  | 中
+地震(&gt;5级)  | 40%   | 全岛    | 中
+海啸        | 10%   | 海岸    | 高
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+</code></pre></div>
+
+<p><strong>生存适宜区分析</strong></p>
+<ol>
+<li>
+<p><strong>最优区域</strong>：东南部台地
+   - 距火山口：5-7km
+   - 海拔：120-150m
+   - 避开主要熔岩流路径
+   - 靠近黑沙滩（船坞预定地）</p>
+</li>
+<li>
+<p><strong>次优区域</strong>：东部玄武岩台地
+   - 地基稳固
+   - 天然风屏障
+   - 靠近海洋资源</p>
+</li>
+<li>
+<p><strong>禁止区域</strong>：
+   - 火山口3km内
+   - 西部峭壁下方（落石）
+   - 低洼谷地（泥流通道）</p>
+</li>
+</ol>
+<hr />
+<h2 id="0-365">发展时间线（0-365天）</h2>
+<h3 id="day-0-60">第一阶段：艰难求生（Day 0-60）</h3>
+<h4 id="day-0">Day 0：坠机当日</h4>
+<p><strong>紧急状况评估（0-6小时）</strong></p>
+<ul>
+<li>10:30 - 飞机坠毁于东南部台地，机体严重受损</li>
+<li>人员状况：8人轻伤，2人重伤（骨折、烧伤）</li>
+<li>物资清点：</li>
+<li>太阳能板系统（完好，100kW）</li>
+<li>AI终端（完好，需要电力）</li>
+<li>急救包×3（部分已使用）</li>
+<li>应急口粮（7天份）</li>
+<li>工具包（基础手工具）</li>
+<li>净水片（100片）</li>
+</ul>
+<p><strong>初步环境勘察（6-12小时）</strong></p>
+<ul>
+<li>气温：38°C，体感温度45°C</li>
+<li>能见度：火山灰雾霾，&lt;500米</li>
+<li>空气质量：PM2.5&gt;300，需要口罩</li>
+<li>最近水源：温泉（1.2km，强酸性）</li>
+<li>植被：稀疏，无明显可食用植物</li>
+</ul>
+<p><strong>紧急决策会议（AI辅助）</strong></p>
+<div class="codehilite"><pre><span></span><code>AI分析结果：
+优先级1：水源（24小时内解决）
+优先级2：避难所（48小时内）
+优先级3：食物（72小时内）
+生存概率：不干预60%，优化后85%
+</code></pre></div>
+
+<h4 id="day-1-7">Day 1-7：生存危机应对</h4>
+<p><strong>Day 1：紧急避难所建立</strong></p>
+<ul>
+<li>06:00 - 发现东南台地玄武岩洞穴（15m深，8m宽）</li>
+<li>洞穴改造：</li>
+<li>入口防护：编织灌木枝挡风</li>
+<li>地面平整：清理碎石，铺设植物纤维</li>
+<li>通风改善：打通次要出口</li>
+<li>14:00 - 太阳能板紧急部署</li>
+<li>选址：洞穴上方平台</li>
+<li>防护：临时搭建防灰棚</li>
+<li>效率：仅达60%（火山灰遮挡）</li>
+<li>18:00 - AI系统启动，开始环境数据收集</li>
+</ul>
+<p><strong>Day 2-3：水源危机处理</strong></p>
+<ul>
+<li>温泉水初步处理：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>原水参数：
+温度：75°C → 冷却 → 35°C
+pH：3.2 → 中和 → 6.5
+TDS：3500ppm → 过滤 → 1500ppm
+处理流程：
+
+1. 自然冷却（节能）
+2. 火山灰初滤（物理）
+3. 碳化处理（用烧焦木材）
+4. 煮沸消毒
+产水量：20升/天（勉强够用）
+</code></pre></div>
+
+<ul>
+<li>建立应急储水系统：</li>
+<li>容器：飞机残骸油箱改造</li>
+<li>容量：500升</li>
+<li>防污染：密封+遮光</li>
+</ul>
+<p><strong>Day 4-5：医疗危机</strong></p>
+<ul>
+<li>伤员状况恶化：</li>
+<li>感染风险（高温高湿）</li>
+<li>脱水严重</li>
+<li>火山灰引起呼吸道问题</li>
+<li>应对措施：</li>
+<li>建立隔离医疗区</li>
+<li>自制草药（AI指导识别当地植物）</li>
+<li>口罩制作（多层纤维过滤）</li>
+</ul>
+<p><strong>Day 6-7：工具制造</strong></p>
+<ul>
+<li>黑曜石工具制作：</li>
+<li>刀具×10（切割、解剖用）</li>
+<li>矛头×5（狩猎、防卫）</li>
+<li>刮削器×8（加工皮革、纤维）</li>
+<li>制作技术（AI指导）：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>压力剥片法：
+
+1. 选择优质黑曜石（无裂纹）
+2. 用硬石锤击打边缘
+3. 控制角度（70-80°）
+4. 连续剥片形成刃口
+成功率：初期30% → 练习后70%
+</code></pre></div>
+
+<h4 id="day-8-20">Day 8-20：水源系统建立</h4>
+<p><strong>Day 8-10：净水设施升级</strong></p>
+<ul>
+<li>多级净化系统构建：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>温泉水净化站：
+     温泉（75°C，pH 3.2）
+            ↓
+    ┌──────────────┐
+    │  冷却池(1)  │ 自然降温
+    └──────┬───────┘
+            ↓
+    ┌──────────────┐
+    │  中和池(2)  │ 加入碱性火山灰
+    └──────┬───────┘
+            ↓
+    ┌──────────────┐
+    │ 沉淀池(3)   │ 重金属沉淀
+    └──────┬───────┘
+            ↓
+    ┌──────────────┐
+    │ 生物滤池(4) │ 细菌降解
+    └──────┬───────┘
+            ↓
+    ┌──────────────┐
+    │ 活性炭(5)   │ 吸附残留
+    └──────┬───────┘
+            ↓
+    清洁水（pH 6.8，TDS 500ppm）
+
+日产量：100升
+能耗：5kW（泵和监测）
+</code></pre></div>
+
+<p><strong>Day 11-15：海水淡化系统</strong></p>
+<ul>
+<li>太阳能蒸馏器建设：</li>
+<li>材料：飞机残骸铝板、玻璃</li>
+<li>原理：温室效应+冷凝</li>
+<li>产量：30升/天（晴天）</li>
+<li>效率：3升/m²/天</li>
+</ul>
+<p><strong>Day 15：火山喷发事件</strong></p>
+<div class="codehilite"><pre><span></span><code>事件时间线：
+14:32 - 地震预警（4.2级）
+14:45 - 火山喷发开始
+14:50 - 火山灰云高度达3000米
+15:00 - 灰雨开始降落
+15:30 - 能见度&lt;50米
+16:00 - 太阳能板完全覆盖
+
+应急响应：
+
+1. 人员撤入避难所
+2. 密封所有水源
+3. 启动应急发电（手摇）
+4. 分发防护装备
+
+损失评估：
+
+- 太阳能效率降至0%
+- 3天清理工作量
+- 呼吸道疾病风险↑50%
+</code></pre></div>
+
+<p><strong>Day 16-20：灾后恢复</strong></p>
+<ul>
+<li>清理作业：</li>
+<li>人员轮班（防止过度暴露）</li>
+<li>优先清理：太阳能板→水源→道路</li>
+<li>火山灰收集：1.5吨（后续利用）</li>
+<li>防护设施升级：</li>
+<li>太阳能板防护棚（可拆卸）</li>
+<li>快速清理工具制作</li>
+<li>预警系统建立（地震监测）</li>
+</ul>
+<h4 id="day-21-40">Day 21-40：食物生产系统</h4>
+<p><strong>Day 21-25：土壤改良实验</strong></p>
+<ul>
+<li>火山灰土壤分析（AI辅助）：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>改良配方：
+火山灰 60% + 海藻 20% + 鸟粪 15% + 碳化物 5%
+
+改良后参数：
+pH：5.8（从4.5提升）
+有机质：2.5%（从0.5%提升）
+保水性：提升200%
+
+适合作物：
+
+- 马铃薯（耐贫瘠）
+- 豆类（固氮）
+- 芋头（耐旱）
+</code></pre></div>
+
+<p><strong>Day 26-30：温室建设</strong></p>
+<ul>
+<li>防护温室设计：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>   2.5m
+  ┌─────┐
+  │┼┼┼┼┼│ 双层膜（防灰）
+2m│     │ 
+  │█████│ 种植床（分层）
+  │─────│ 通风系统
+  └─────┘
+   4m×8m
+
+功能：
+
+- 防火山灰
+- 温度控制（地热辅助）
+- 湿度保持（70-80%）
+- CO₂富集（火山气体利用）
+</code></pre></div>
+
+<p><strong>Day 31-35：海洋资源开发</strong></p>
+<ul>
+<li>潮间带采集：</li>
+<li>海藻：4种可食用，日产5kg</li>
+<li>贝类：2种，日产3kg</li>
+<li>海胆：季节性，日产1kg</li>
+<li>简易渔具制作：</li>
+<li>鱼叉（黑曜石尖）</li>
+<li>渔网（植物纤维编织）</li>
+<li>鱼笼（玄武岩石块堆砌）</li>
+<li>日均渔获：2-5kg（不稳定）</li>
+</ul>
+<p><strong>Day 36-40：昆虫养殖启动</strong></p>
+<ul>
+<li>蟋蟀养殖场：</li>
+<li>种源：本地捕获50只</li>
+<li>饲料：植物残渣</li>
+<li>周期：35天</li>
+<li>预期产量：1kg蛋白/周</li>
+<li>黑水虻养殖：</li>
+<li>处理有机废物</li>
+<li>生产动物饲料</li>
+<li>幼虫蛋白含量42%</li>
+</ul>
+<h4 id="day-41-60">Day 41-60：基础工业建立</h4>
+<p><strong>Day 41-45：电解工业</strong></p>
+<ul>
+<li>海水电解装置：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>电解槽设计：
+阳极：铁板（易腐蚀，需频繁更换）
+阴极：碳棒（木材碳化）
+隔膜：陶瓷（火山灰烧制）
+
+产品：
+H₂：5m³/天（储能、还原剂）
+Cl₂：2.5m³/天（消毒、化工）
+NaOH：3kg/天（中和剂）
+
+能耗：20kW
+效率：65%
+</code></pre></div>
+
+<p><strong>Day 46-50：基础冶金</strong></p>
+<ul>
+<li>从温泉沉积物提取铁：</li>
+<li>黄铁矿收集：50kg</li>
+<li>还原方法：木炭还原</li>
+<li>温度：600°C（地热辅助）</li>
+<li>日产粗铁：2kg</li>
+<li>首批铁器：</li>
+<li>锤子×2</li>
+<li>凿子×3</li>
+<li>简易钳子×2</li>
+</ul>
+<p><strong>Day 51-55：化学工业基础</strong></p>
+<ul>
+<li>硫酸生产（接触法）：</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>S + O₂ → SO₂
+2SO₂ + O₂ → 2SO₃（催化剂：铁矿石）
+SO₃ + H₂O → H₂SO₄
+
+日产量：10升（98%）
+用途：金属处理、化肥（无法制造现代电池）
+</code></pre></div>
+
+<p><strong>Day 56-60：阶段总结</strong></p>
+<div class="codehilite"><pre><span></span><code>生存指标达成：
+├─ 水源：150升/天（安全）
+├─ 食物：8kg/天（勉强足够）
+├─ 能源：60kW可用（太阳能+应急）
+├─ 健康：无重大疾病
+├─ 士气：稳定（看到希望）
+└─ 物资储备：可支撑30天
+
+技术突破：
+├─ 净水技术成熟
+├─ 基础冶金启动
+├─ 化工生产初步
+└─ 农业系统建立
+
+下阶段目标：
+├─ 地热能开发
+├─ 海底采矿
+├─ 机械制造
+└─ 人口健康保障
+</code></pre></div>
+
+<h3 id="day-61-120">第二阶段：资源突破（Day 61-120）</h3>
+<p><strong>Day 61-80：海底采矿</strong></p>
+<ul>
+<li>制作简易潜水装备</li>
+<li>发现近海锰结核</li>
+<li>建设原始打捞系统</li>
+<li>获得首批金属原料（锰、铁、铜的混合物）</li>
+</ul>
+<p><strong>事件：潜水事故</strong></p>
+<ul>
+<li>Day 70：一名队员潜水时遇险</li>
+<li>决策：暂停采矿 vs 改进装备 vs 寻找替代</li>
+<li>选择：改进安全措施，训练专业潜水员</li>
+</ul>
+<p><strong>Day 81-100：地热开发</strong></p>
+<ul>
+<li>钻探地热井（深度100米）</li>
+<li>建设地热发电站（30kW）</li>
+<li>利用地热进行海水淡化</li>
+<li>温室供暖，扩大种植规模</li>
+</ul>
+<p><strong>Day 101-120：金属冶炼</strong></p>
+<ul>
+<li>建设简易高炉（利用木炭）</li>
+<li>分离锰结核中的金属</li>
+<li>生产第一批粗铁</li>
+<li>制造金属工具和容器</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>能源系统：
+太阳能（100kW，效率仅60%因火山灰）
+地热能（30kW，稳定）
+总计：90kW可用（需求：80kW）
+</code></pre></div>
+
+<h3 id="day-121-200">第三阶段：工业建立（Day 121-200）</h3>
+<p><strong>Day 121-160：基础机械</strong></p>
+<ul>
+<li>用铁材制作简易工具</li>
+<li>打造铁钉、铁链、铁钩</li>
+<li>建造手动绞车和滑轮系统</li>
+<li>海底采矿效率提升30%</li>
+</ul>
+<p><strong>事件：地震</strong></p>
+<ul>
+<li>Day 130：6级地震，部分建筑受损</li>
+<li>决策：原地重建 vs 搬迁 vs 加固改造</li>
+<li>选择：抗震加固，所有建筑采用柔性连接</li>
+</ul>
+<p><strong>Day 161-180：农业改进</strong></p>
+<ul>
+<li>建立水培农场（5层立体）</li>
+<li>利用鸟粪+火山灰制作营养液</li>
+<li>选育本地抗旱品种（传统育种）</li>
+<li>实现基本粮食自给</li>
+</ul>
+<p><strong>Day 181-200：基础化工</strong></p>
+<ul>
+<li>从硫磺生产硫酸</li>
+<li>海水提取溴、碘</li>
+<li>尝试树脂聚合改性</li>
+<li>生产工业级化学品</li>
+</ul>
+<p><strong>Day 201-220：光学器件</strong></p>
+<ul>
+<li>从火山玻璃制作光学器件</li>
+<li>建立简单玻璃加工作坊</li>
+<li>制作望远镜和放大镜</li>
+<li>改进工具和仪器设计</li>
+</ul>
+<h3 id="day-201-280">第四阶段：技术飞跃（Day 201-280）</h3>
+<p><strong>Day 221-240：深海采集</strong></p>
+<ul>
+<li>建造深海打捞装置（重锤+抓斗）</li>
+<li>扩大锰结核开采规模</li>
+<li>发现深海热泉（富含矿物）</li>
+<li>日产金属原料达到1吨</li>
+</ul>
+<p><strong>事件：火山大喷发预警</strong></p>
+<ul>
+<li>Day 210：地震频繁，岩浆活动加剧</li>
+<li>决策：紧急撤离 vs 加速生产 vs 分散风险</li>
+<li>选择：建立地下避难所，分散存储关键物资</li>
+</ul>
+<p><strong>Day 241-260：能源扩充</strong></p>
+<ul>
+<li>建设第二座地热站（50kW）</li>
+<li>尝试简单水车发电（5kW）</li>
+<li>建立石块蓄热系统</li>
+<li>实现能源自给自足</li>
+</ul>
+<p><strong>Day 261-280：材料制备</strong></p>
+<ul>
+<li>开发火山岩纤维（隔热材料）</li>
+<li>使用玄武岩纤维加固泥土</li>
+<li>收集温泉矿物沉淀</li>
+<li>使用陶瓷和玻璃作防腐材料</li>
+</ul>
+<p><strong>Day 281-300：造船准备</strong></p>
+<ul>
+<li>在南部黑沙滩建设简易船坞</li>
+<li>积累造船材料（钢材+复合材料）</li>
+<li>设计300吨级货轮（考虑材料限制）</li>
+<li>培训造船团队</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>生产突破：
+铁材产量：500kg/天
+粮食：自给自足
+机械装置：15套在用
+能源：150kW总容量
+</code></pre></div>
+
+<h3 id="day-301-350">第五阶段：造船工程（Day 301-350）</h3>
+<p><strong>Day 301-310：船体框架</strong></p>
+<ul>
+<li>使用木材+玄武岩纤维加固</li>
+<li>钢材用于关键结构</li>
+<li>模块化建造方案</li>
+<li>完成船体框架</li>
+</ul>
+<p><strong>事件：金属短缺</strong></p>
+<ul>
+<li>Day 285：钢材储备不足</li>
+<li>决策：缩小船只 vs 寻找替代 vs 等待生产</li>
+<li>选择：部分使用强化复合材料替代</li>
+</ul>
+<p><strong>Day 311-320：动力系统</strong></p>
+<ul>
+<li>安装往复式蒸汽机（烧木炭）</li>
+<li>利用地热加热蒸汽</li>
+<li>配置高效螺旋桨</li>
+<li>完成动力测试</li>
+</ul>
+<p><strong>Day 321-330：生存系统</strong></p>
+<ul>
+<li>安装海水淡化设备（船载）</li>
+<li>配置应急地热发电装置</li>
+<li>安装水培农场（船载温室）</li>
+<li>确保远航自给自足</li>
+</ul>
+<p><strong>Day 331-340：导航通讯</strong></p>
+<ul>
+<li>安装简单罗盘和六分仪</li>
+<li>配置短波无线电（现成设备）</li>
+<li>安装应急信标</li>
+<li>完成系统集成</li>
+</ul>
+<p><strong>Day 341-350：最终装配</strong></p>
+<ul>
+<li>完成内部装修（简约设计）</li>
+<li>安装安全设备</li>
+<li>进行密封测试</li>
+<li>完成试航</li>
+</ul>
+<h3 id="day-351-365">第六阶段：远航启程（Day 351-365）</h3>
+<p><strong>Day 351-355：物资筹备</strong></p>
+<ul>
+<li>燃料：木炭5吨+植物油2000升</li>
+<li>淡水：30吨+淡化装置</li>
+<li>食物：压缩干粮+水培系统</li>
+<li>贸易物资：稀有矿物、电子产品、火山岩纤维</li>
+</ul>
+<p><strong>Day 356-360：应急准备</strong></p>
+<ul>
+<li>火山喷发应急预案</li>
+<li>海上求生训练</li>
+<li>设备冗余检查</li>
+<li>医疗物资储备</li>
+</ul>
+<p><strong>事件：火山最后的礼物</strong></p>
+<ul>
+<li>Day 345：温泉喷涌，带出大量稀有矿物</li>
+<li>决策：冒险采集 vs 按期出发 vs 派人留守</li>
+<li>选择：快速采集高价值矿物，增加贸易筹码</li>
+</ul>
+<p><strong>Day 361-364：告别准备</strong></p>
+<ul>
+<li>留守人员安排（3人）</li>
+<li>技术资料备份</li>
+<li>可持续发展计划</li>
+<li>告别仪式</li>
+</ul>
+<p><strong>Day 361-365：成功远航</strong></p>
+<ul>
+<li>最终系统检查</li>
+<li>等待最佳天气窗口</li>
+<li><strong>Day 365：历经磨难，成功启航</strong></li>
+</ul>
+<hr />
+<h2 id="_7">关键挑战与创新解决</h2>
+<h3 id="1">1. 资源匮乏应对</h3>
+<p><strong>金属获取创新</strong></p>
+<ul>
+<li>海底锰结核：解决金属来源</li>
+<li>电解海水：获取镁、钠</li>
+<li>回收利用率：95%以上</li>
+</ul>
+<p><strong>水源多元化</strong></p>
+<div class="codehilite"><pre><span></span><code>水源构成：
+温泉净化：30%
+海水淡化：50%
+雨水收集：5%
+循环利用：15%
+</code></pre></div>
+
+<p><strong>食物生产革命</strong></p>
+<ul>
+<li>立体水培：空间效率提升500%</li>
+<li>海洋养殖：蛋白质来源</li>
+<li>昆虫养殖：高效蛋白</li>
+</ul>
+<h3 id="2">2. 能源创新</h3>
+<p><strong>地热主导策略</strong></p>
+<ul>
+<li>地热发电：稳定基荷</li>
+<li>太阳能：补充（需频繁维护）</li>
+<li>潮汐能：辅助</li>
+<li>储能系统：石块蓄热</li>
+</ul>
+<h3 id="3">3. 材料替代</h3>
+<p><strong>创新材料应用</strong></p>
+<ul>
+<li>火山玻璃→切割工具</li>
+<li>玄武岩纤维→复合材料</li>
+<li>火山灰→建筑材料</li>
+<li>硫磺→化工原料</li>
+</ul>
+<h3 id="4">4. 危机管理</h3>
+<p><strong>自然灾害应对</strong></p>
+<ul>
+<li>地震：柔性结构+分散储存</li>
+<li>火山喷发：地下避难所+防护设备</li>
+<li>干旱：多源供水+循环利用</li>
+<li>火山灰：防护棚+快速清理</li>
+</ul>
+<hr />
+<h2 id="_8">困难模式特色</h2>
+<h3 id="_9">生存压力</h3>
+<ol>
+<li><strong>每日挑战</strong>：水、食物、能源都需精打细算</li>
+<li><strong>健康威胁</strong>：火山灰污染、营养不良风险</li>
+<li><strong>心理压力</strong>：恶劣环境造成士气问题</li>
+</ol>
+<h3 id="_10">技术创新</h3>
+<ol>
+<li><strong>被迫创新</strong>：资源匮乏倒逼技术突破</li>
+<li><strong>极限利用</strong>：每种资源都物尽其用</li>
+<li><strong>系统思维</strong>：构建闭环生态系统</li>
+</ol>
+<h3 id="_11">时间成本</h3>
+<ul>
+<li>困难模式需要365天</li>
+<li>比简单模式多一倍时间</li>
+<li>但积累了更多生存技术</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>发展曲线对比：
+     生产力
+        │
+    100%├───────────────────────●困难模式(365天)
+        │                    ╱╱●简单模式(180天)
+     75%├                ╱╱╱╱
+        │            ╱╱╱╱
+     50%├        ╱╱╱╱
+        │    ╱╱╱╱
+     25%├╱╱╱╱────
+        │
+      0%└───────────────────────────→ 时间
+        0   90   180   270   365天
+</code></pre></div>
+
+<h3 id="_12">成就系统</h3>
+<p><strong>特殊成就</strong></p>
+<ul>
+<li>"火山征服者"：在火山岛生存365天</li>
+<li>"海底拾荒者"：从海底获取1000吨矿物</li>
+<li>"地热先驱"：建立完整地热能源系统</li>
+<li>"极限生存"：在资源极度匮乏下实现自给自足</li>
+</ul>
+<h3 id="_13">经验总结</h3>
+<p><strong>核心教训</strong></p>
+<ol>
+<li><strong>适应而非对抗</strong>：利用环境特点而非改造</li>
+<li><strong>创新思维</strong>：常规方法失效时的创造力</li>
+<li><strong>系统韧性</strong>：建立多重备份和替代方案</li>
+<li><strong>长期视角</strong>：短期困难换取长期发展</li>
+</ol>
+<p><strong>玩家成长</strong></p>
+<ul>
+<li>从依赖现成资源→创造资源</li>
+<li>从单一方案→多元化策略</li>
+<li>从畏惧困难→拥抱挑战</li>
+<li>从生存→可持续发展</li>
+</ul>
+<h3 id="_14">结语</h3>
+<p>火山荒岛的365天，是对人类智慧和毅力的终极考验。每一个被克服的困难都成为宝贵的经验，每一次创新都推动文明的进步。当货轮终于驶离这片贫瘠的土地时，留下的不仅是一个可持续的定居点，更是人类在极端环境下生存和发展的完整方案。</p>
+<p>这不仅是一次游戏，更是一次思维的历练。</p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter9.html" class="nav-link prev">← 第九章：简单模式流程 - 资源丰富岛</a><a href="chapter11.html" class="nav-link next">第十一章：标准模式流程 - 温带海岛 →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

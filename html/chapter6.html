@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第六章：造船与远航</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">荒岛工业：从零到远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第一章：初始求生与资源勘探</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第二章：基础采矿与冶金</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第三章：农业与食品工业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第四章：能源工业发展</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第五章：高级制造业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第六章：造船与远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第七章：核心游戏系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第八章：危机与事件系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第九章：简单模式流程 - 资源丰富岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十章：困难模式流程 - 资源匮乏岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十一章：标准模式流程 - 温带海岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="_1">第六章：造船与远航</h1>
+<h2 id="_2">章节概述</h2>
+<p>经过数月的工业建设，岛上已经建立起完整的基础工业体系。从采矿冶金到机械制造，从农业生产到能源供应，每一个环节都在有条不紊地运转。现在，是时候迈向最终目标——建造一艘能够远航的货轮，重返文明世界。</p>
+<p>造船工程是对整个工业体系的终极考验。它需要调动所有产业链，协调各个部门，将数月来积累的技术、资源和经验汇聚成一个宏伟的工程项目。这不仅是一艘船，更是整个荒岛工业文明的结晶。</p>
+<h2 id="61">6.1 船坞建设</h2>
+<h3 id="611">6.1.1 选址与规划</h3>
+<p>船坞选址是造船工程的第一步，需要综合考虑多个因素：</p>
+<p><strong>地理条件评估</strong></p>
+<ul>
+<li>海岸线地形：需要找到一处天然深水港湾，水深至少15米，避免后期疏浚</li>
+<li>地质稳定性：避开断层带和软土层，确保船坞结构稳固</li>
+<li>潮汐影响：选择潮差较小的区域，便于施工和下水</li>
+<li>风浪遮蔽：最好有天然屏障保护，减少施工期间的海浪干扰</li>
+</ul>
+<p><strong>基础设施接入</strong></p>
+<ul>
+<li>电力供应：需要从主电网引入至少2MW的专线</li>
+<li>道路运输：建设宽度不少于8米的重载道路，连接各工业区</li>
+<li>供水系统：工业用水和生活用水双管道系统</li>
+<li>通讯网络：铺设光纤，连接AI助手终端和各控制中心</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>        ┌─────────────────────────────┐
+        │         深水港湾             │
+        │    ╱‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾╲       │
+        │   ╱                  ╲      │
+        │  │    船坞主体区      │     │
+        │  │  ┌──────────────┐  │     │
+        │  │  │              │  │     │
+        │  │  │   建造平台   │  │     │
+        │  │  │              │  │     │
+        │  │  └──────────────┘  │     │
+        │  ╲                    ╱     │
+        │   ╲__________________╱      │
+        │                              │
+        │  [材料堆场] [装配车间] [办公区]│
+        │                              │
+        └─────────────────────────────┘
+</code></pre></div>
+
+<h3 id="612">6.1.2 土建工程</h3>
+<p><strong>基坑开挖</strong>
+船坞基坑是整个工程的基础，需要精确计算和施工：</p>
+<ul>
+<li>开挖深度：18米（考虑3米安全余量）</li>
+<li>长度：220米（货轮长度180米+工作空间）</li>
+<li>宽度：45米（船宽30米+两侧施工通道）</li>
+<li>坡度设计：1:0.3的边坡，铺设混凝土护坡</li>
+</ul>
+<p><strong>防水系统</strong></p>
+<ul>
+<li>基底防渗：铺设2层HDPE防渗膜，中间夹设排水层</li>
+<li>侧墙防水：喷涂聚氨酯防水涂料，厚度不少于3mm</li>
+<li>排水系统：安装6台大功率潜水泵，总排水能力5000m³/h</li>
+<li>应急备用：配备柴油发电机组，确保排水系统不间断运行</li>
+</ul>
+<p><strong>混凝土浇筑</strong></p>
+<ul>
+<li>基础垫层：C15混凝土，厚度500mm</li>
+<li>底板结构：C40防水混凝土，厚度1500mm，配双层钢筋网</li>
+<li>侧墙结构：C35混凝土，厚度1200mm，每10米设置伸缩缝</li>
+<li>养护周期：标准养护28天，期间保持湿润</li>
+</ul>
+<h3 id="613">6.1.3 配套设施</h3>
+<p><strong>龙门吊系统</strong></p>
+<ul>
+<li>主吊车：200吨级龙门吊，跨度50米，提升高度35米</li>
+<li>副吊车：50吨级门式起重机2台，用于中小部件吊装</li>
+<li>轨道系统：重型钢轨，轨距标准化，全长250米</li>
+<li>控制系统：PLC自动控制，支持远程操作和精确定位</li>
+</ul>
+<p><strong>焊接平台</strong></p>
+<ul>
+<li>主焊接区：配备12个标准焊接工位</li>
+<li>自动焊接：引入2条自动焊接生产线</li>
+<li>焊材库房：恒温恒湿存储，容量50吨</li>
+<li>质检设备：超声波探伤仪、X射线检测装置</li>
+</ul>
+<p><strong>动力供应站</strong></p>
+<ul>
+<li>变电站：10kV/380V，容量3000kVA</li>
+<li>压缩空气：空压机站，供气压力0.8MPa</li>
+<li>工业气体：氧气、乙炔、二氧化碳集中供应</li>
+<li>冷却水系统：循环水处理能力500m³/h</li>
+</ul>
+<h3 id="614">6.1.4 安全系统</h3>
+<p><strong>消防设施</strong></p>
+<ul>
+<li>消防水池：容量2000m³，设置2个取水口</li>
+<li>喷淋系统：覆盖所有室内工作区域</li>
+<li>灭火器材：每50米配置干粉灭火器和二氧化碳灭火器</li>
+<li>消防通道：宽度不少于6米，转弯半径不小于12米</li>
+</ul>
+<p><strong>环保措施</strong></p>
+<ul>
+<li>废水处理：日处理能力200吨的污水处理站</li>
+<li>固废管理：分类收集，危废专门处理</li>
+<li>噪音控制：隔音墙、消音器，确保噪音不超过85分贝</li>
+<li>粉尘治理：焊接烟尘净化系统，除尘效率99%</li>
+</ul>
+<h2 id="62">6.2 造船工艺</h2>
+<h3 id="621">6.2.1 船体设计</h3>
+<p><strong>总体参数确定</strong>
+经过AI助手的详细计算和优化，确定货轮主要参数：</p>
+<ul>
+<li>船长：180米</li>
+<li>船宽：28米</li>
+<li>型深：15米</li>
+<li>设计吃水：9.5米</li>
+<li>载重吨：15000吨</li>
+<li>设计航速：16节</li>
+<li>续航力：5500海里</li>
+</ul>
+<p><strong>结构设计原则</strong></p>
+<ul>
+<li>采用单壳体、双底结构，提高安全性</li>
+<li>横向肋骨式结构，间距750mm</li>
+<li>纵向连续梁贯通全船，增强整体强度</li>
+<li>分舱设计：5个货舱、2个压载舱、燃油舱分置两侧</li>
+</ul>
+<div class="codehilite"><pre><span></span><code><span class="w">     </span>船体横剖面示意图
+<span class="w">    </span>┌─────────────────────┐
+<span class="w">    </span>│<span class="w">                     </span>│<span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span>甲板
+<span class="w">    </span>│<span class="w">  </span>┌─────────────┐<span class="w">   </span>│
+<span class="w">    </span>│<span class="w">  </span>│<span class="w">             </span>│<span class="w">   </span>│<span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span>货舱
+<span class="w">    </span>│<span class="w">  </span>│<span class="w">             </span>│<span class="w">   </span>│
+<span class="w">    </span>│<span class="w">  </span>└─────────────┘<span class="w">   </span>│
+<span class="w">    </span>│<span class="w"> </span>┌───┐<span class="w">       </span>┌───┐<span class="w"> </span>│<span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span>压载舱
+<span class="w">    </span>└─┴───┴───────┴───┴─┘<span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span>双层底
+</code></pre></div>
+
+<h3 id="622">6.2.2 分段建造</h3>
+<p><strong>分段划分策略</strong>
+将整船划分为12个大分段，每个分段进一步细分为若干小组件：</p>
+<ul>
+<li>艏部分段（1-2段）：包含锚机舱、防撞舱壁</li>
+<li>货舱分段（3-9段）：标准化设计，便于批量制造</li>
+<li>机舱分段（10-11段）：预留主机、辅机安装空间</li>
+<li>艉部分段（12段）：包含舵机舱、轴系通道</li>
+</ul>
+<p><strong>预制作流程</strong></p>
+<ol>
+<li>钢板预处理：喷砂除锈Sa2.5级，涂装车间底漆</li>
+<li>数控切割：等离子切割，精度±2mm</li>
+<li>钢板成型：液压机冷弯成型，曲率精确控制</li>
+<li>组件焊接：小组立→中组立→大组立，逐级组装</li>
+<li>精度控制：每道工序激光测量，确保尺寸偏差&lt;5mm</li>
+</ol>
+<h3 id="623">6.2.3 总装工序</h3>
+<p><strong>船台合拢</strong></p>
+<ul>
+<li>基准分段定位：第7分段（船中）作为基准</li>
+<li>逐段吊装：从中间向两端对称安装</li>
+<li>精确对接：使用液压千斤顶微调，对接误差&lt;3mm</li>
+<li>焊接顺序：先焊接结构缝，后焊密封缝</li>
+</ul>
+<p><strong>舾装工程</strong></p>
+<ul>
+<li>管路安装：主管路→支管路→阀门附件</li>
+<li>电缆敷设：动力电缆→控制电缆→通讯电缆</li>
+<li>设备就位：主机→辅机→甲板机械→航行设备</li>
+<li>内装工程：居住舱室→工作舱室→公共区域</li>
+</ul>
+<h3 id="624">6.2.4 动力系统</h3>
+<p><strong>主机选型与安装</strong></p>
+<ul>
+<li>柴油机功率：8000kW（由多台2000kW柴油机并联）</li>
+<li>齿轮箱：重型船用齿轮箱，减速比3.5:1</li>
+<li>推进器：直径5.2米固定螺距螺旋桨</li>
+<li>轴系：锻钢传动轴，直径450mm</li>
+</ul>
+<p><strong>辅助动力</strong></p>
+<ul>
+<li>发电机组：3×500kW柴油发电机组</li>
+<li>应急发电：200kW应急柴油发电机</li>
+<li>蓄电池组：2组各240V/3000Ah</li>
+<li>不间断电源：关键设备配备UPS</li>
+</ul>
+<p><strong>燃油系统</strong></p>
+<ul>
+<li>主燃油舱：总容量1200m³，分4个独立舱</li>
+<li>日用油柜：容量50m³×2</li>
+<li>净油设备：离心分离机处理能力5m³/h</li>
+<li>输送系统：双路供油，互为备用</li>
+</ul>
+<h2 id="63">6.3 物资准备</h2>
+<h3 id="631">6.3.1 原材料储备</h3>
+<p><strong>钢材需求清单</strong></p>
+<ul>
+<li>船板：Q235B/Q345B钢板，总量3500吨</li>
+<li>8-12mm中板：2000吨（船壳、甲板）</li>
+<li>16-25mm厚板：1000吨（主要构件）</li>
+<li>4-6mm薄板：500吨（上层建筑）</li>
+<li>型材：角钢、槽钢、工字钢等，800吨</li>
+<li>管材：无缝钢管、焊接钢管，200吨</li>
+<li>特种钢：不锈钢、耐候钢，50吨</li>
+</ul>
+<p><strong>焊接材料</strong></p>
+<ul>
+<li>焊条：E4303/E5015等，总计15吨</li>
+<li>焊丝：实心焊丝、药芯焊丝，8吨</li>
+<li>保护气体：二氧化碳2000瓶、氩气500瓶</li>
+<li>焊剂：埋弧焊焊剂，3吨</li>
+</ul>
+<p><strong>涂装材料</strong></p>
+<ul>
+<li>底漆：环氧富锌底漆，15吨</li>
+<li>中间漆：环氧云铁中间漆，12吨</li>
+<li>面漆：聚氨酯面漆，10吨</li>
+<li>防污漆：自抛光防污漆，8吨</li>
+<li>稀释剂及辅料：5吨</li>
+</ul>
+<h3 id="632">6.3.2 设备采购计划</h3>
+<p><strong>动力设备</strong></p>
+<ul>
+<li>主机系统：需要制造4台2000kW柴油机</li>
+<li>辅机设备：空压机、水泵、油泵等共计30台套</li>
+<li>发电设备：柴油发电机组4套</li>
+<li>推进系统：螺旋桨、轴系、舵系</li>
+</ul>
+<p><strong>甲板机械</strong></p>
+<ul>
+<li>锚机：电动液压锚机，拉力150kN</li>
+<li>绞车：5吨、10吨绞车各2台</li>
+<li>起重设备：25吨克令吊2台</li>
+<li>救生设备：救生艇2艘、救生筏8个</li>
+</ul>
+<p><strong>航行设备</strong></p>
+<ul>
+<li>导航雷达：X波段、S波段雷达各1套</li>
+<li>GPS系统：双套冗余配置</li>
+<li>罗经：电罗经、磁罗经各1套</li>
+<li>通讯设备：卫星通讯、短波电台、VHF电台</li>
+</ul>
+<h3 id="633">6.3.3 生产物资</h3>
+<p><strong>工具设备维护</strong></p>
+<ul>
+<li>切割设备：等离子切割机维护配件10套</li>
+<li>焊接设备：焊机维修包20套</li>
+<li>起重设备：钢丝绳、吊具若干</li>
+<li>测量仪器：校准和备件</li>
+</ul>
+<p><strong>生产辅料</strong></p>
+<ul>
+<li>氧气、乙炔：各储备1000瓶</li>
+<li>砂轮片：各规格共5000片</li>
+<li>钻头、丝锥：各规格共2000支</li>
+<li>劳保用品：安全帽、焊接面罩、防护服等</li>
+</ul>
+<p><strong>质量检测</strong></p>
+<ul>
+<li>无损检测：探伤剂、胶片等耗材</li>
+<li>理化检验：试剂、标准样品</li>
+<li>尺寸测量：量具定期校验</li>
+<li>试验设备：拉伸试验机、冲击试验机保养</li>
+</ul>
+<h3 id="634">6.3.4 航行物资</h3>
+<p><strong>燃料储备</strong>
+根据设计航程5500海里，航速16节，预计航行时间约15天：</p>
+<ul>
+<li>主机燃油：日耗40吨×15天=600吨</li>
+<li>辅机燃油：日耗5吨×15天=75吨</li>
+<li>应急储备：100吨</li>
+<li>总计储备：800吨重油+50吨轻柴油</li>
+</ul>
+<p><strong>淡水供应</strong></p>
+<ul>
+<li>饮用水：人均日耗150升×30人×20天=90吨</li>
+<li>生活用水：洗浴、清洁等，100吨</li>
+<li>技术用水：冷却、锅炉等，150吨</li>
+<li>应急储备：60吨</li>
+<li>总计：400吨（配备海水淡化装置作为补充）</li>
+</ul>
+<p><strong>食品补给</strong>
+按30人编制、20天航程计算：</p>
+<ul>
+<li>主食：大米、面粉各2吨</li>
+<li>肉类：冷冻肉类1.5吨</li>
+<li>蔬菜：耐储存蔬菜2吨、脱水蔬菜0.5吨</li>
+<li>罐头食品：各类罐头1000罐</li>
+<li>调味品：油、盐、糖等0.5吨</li>
+<li>应急口粮：压缩饼干、能量棒等0.3吨</li>
+</ul>
+<p><strong>医疗物资</strong></p>
+<ul>
+<li>常用药品：感冒药、止痛药、抗生素等</li>
+<li>急救用品：绷带、消毒剂、注射器等</li>
+<li>手术器械：基础外科手术包2套</li>
+<li>检测设备：血压计、血糖仪、心电图机</li>
+<li>隔离物资：防护服、口罩、消毒液</li>
+</ul>
+<h3 id="635">6.3.5 贸易货物</h3>
+<p><strong>稀有金属</strong>
+岛上开采并精炼的高价值金属：</p>
+<ul>
+<li>钛锭：纯度99.7%，50吨</li>
+<li>镍锭：电解镍，纯度99.9%，30吨</li>
+<li>钴粉：电池级钴粉，10吨</li>
+<li>稀土氧化物：混合稀土5吨</li>
+</ul>
+<p><strong>工业制品</strong>
+展示工业能力的标志性产品：</p>
+<ul>
+<li>精密轴承：各规格高精度轴承5000套</li>
+<li>电子元件：自制集成电路、传感器等</li>
+<li>特种合金：高温合金、耐腐蚀合金样品</li>
+<li>机器人：展示用工业机器人2台</li>
+</ul>
+<p><strong>文明记录</strong></p>
+<ul>
+<li>技术文档：详细的工业建设记录（数字存储）</li>
+<li>影像资料：建设过程的照片、视频</li>
+<li>物资清单：岛上资源详细勘探报告</li>
+<li>合作意向：未来技术合作和贸易建议书</li>
+</ul>
+<h2 id="64">6.4 出海准备</h2>
+<h3 id="641">6.4.1 船舶测试</h3>
+<p><strong>静态测试</strong>
+在船舶下水前进行的各项检查：</p>
+<ul>
+<li>密性试验：所有舱室充气0.2MPa，24小时压降&lt;5%</li>
+<li>强度试验：主要结构件应力测试，安全系数&gt;2.5</li>
+<li>倾斜试验：确定船舶重心位置，误差&lt;2%</li>
+<li>设备调试：所有机械、电气设备单机调试</li>
+</ul>
+<p><strong>系泊试验</strong>
+船舶下水后在码头进行：</p>
+<ul>
+<li>主机试车：怠速、半速、全速分阶段测试</li>
+<li>辅机联调：发电机组并网试验</li>
+<li>操舵试验：舵角±35°，响应时间&lt;28秒</li>
+<li>锚机试验：起锚速度、刹车能力测试</li>
+</ul>
+<p><strong>航行试验</strong></p>
+<ul>
+<li>航速测试：测试最大航速、经济航速</li>
+<li>回转试验：测定回转直径和横倾角</li>
+<li>停船试验：紧急停车距离测试</li>
+<li>续航试验：72小时连续航行测试</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>        试航路线示意图
+    ┌────────────────────────┐
+    │   起点                  │
+    │    ●───────────┐       │
+    │              │       │
+    │              │  10海里│
+    │              │       │
+    │              ▼       │
+    │         回转试验区     │
+    │          ◯←──→       │
+    │              │       │
+    │              │       │
+    │              ▼       │
+    │         高速试验区     │
+    │     ═══════════════   │
+    │              │       │
+    │              ▼       │
+    │           返回●       │
+    └────────────────────────┘
+</code></pre></div>
+
+<h3 id="642">6.4.2 人员配备</h3>
+<p><strong>船员编制</strong>
+总计30人的船员配置：</p>
+<ul>
+<li>驾驶部：船长1人、大副1人、二副1人、三副1人、水手6人</li>
+<li>轮机部：轮机长1人、大管轮1人、二管轮1人、三管轮1人、机工6人</li>
+<li>后勤部：厨师2人、医生1人、电工2人</li>
+<li>特别小组：AI技术员2人、贸易代表2人、安全员1人</li>
+</ul>
+<p><strong>技能培训</strong>
+出海前的强化培训计划：</p>
+<ul>
+<li>基础航海：海图作业、航线设计、气象分析</li>
+<li>应急演练：消防、弃船、人员落水、医疗急救</li>
+<li>设备操作：雷达、GPS、通讯设备使用</li>
+<li>团队协作：跨部门协调、应急指挥流程</li>
+</ul>
+<p><strong>心理准备</strong></p>
+<ul>
+<li>心理辅导：克服离岛焦虑，建立航海信心</li>
+<li>团队建设：增强凝聚力和相互信任</li>
+<li>使命教育：强调此次航行的历史意义</li>
+<li>应急预案：各种突发情况的心理准备</li>
+</ul>
+<h3 id="643">6.4.3 航线规划</h3>
+<p><strong>目标港口选择</strong>
+综合考虑距离、补给、贸易价值等因素：</p>
+<ul>
+<li>首选目标：新加坡（约2800海里）</li>
+<li>优势：国际航运中心，贸易机会多</li>
+<li>补给便利，现代化港口设施</li>
+<li>备选目标1：香港（约2200海里）</li>
+<li>优势：距离较近，中文环境</li>
+<li>金融中心，便于资金往来</li>
+<li>备选目标2：东京（约3000海里）</li>
+<li>优势：技术合作机会多</li>
+<li>工业发达，可采购先进设备</li>
+</ul>
+<p><strong>航线设计原则</strong></p>
+<ul>
+<li>安全第一：避开已知险区、海盗活动区</li>
+<li>经济航线：顺应季风和洋流，减少燃料消耗</li>
+<li>灵活机动：设置多个航路点，便于调整</li>
+<li>通讯保障：确保全程在卫星通讯覆盖范围内</li>
+</ul>
+<p><strong>航行计划</strong></p>
+<div class="codehilite"><pre><span></span><code>日期        位置            计划活动
+第1天      离港            全速前进，设备磨合
+第2-3天    公海            正常航行，24小时值班
+第4天      航路点A         位置校验，设备检查
+第5-8天    深海航行        经济航速，节约燃料
+第9天      航路点B         中期检查，物资盘点
+第10-13天  接近陆地        加强瞭望，准备进港
+第14天     目标港外锚地    联系港口，办理手续
+第15天     进港靠泊        完成历史性航行
+</code></pre></div>
+
+<h3 id="644">6.4.4 应急预案</h3>
+<p><strong>技术故障应对</strong></p>
+<ul>
+<li>主机故障：启用应急推进，降速航行</li>
+<li>电力中断：应急发电机自动启动，保障基本需求</li>
+<li>舵机失灵：应急舵启用，人工操舵</li>
+<li>通讯中断：使用备用电台，发送位置报告</li>
+</ul>
+<p><strong>恶劣天气</strong></p>
+<ul>
+<li>台风避让：根据气象预报提前改变航线</li>
+<li>大风浪：降速、调整航向，必要时滞航</li>
+<li>雾航：开启雾号、雷达导航、降速航行</li>
+<li>雷暴：关闭非必要电子设备，人员室内避险</li>
+</ul>
+<p><strong>医疗急救</strong></p>
+<ul>
+<li>一般伤病：船医处理，必要时直升机救援</li>
+<li>传染病：隔离措施，就近港口求助</li>
+<li>重大外伤：紧急处理，改变航线就近就医</li>
+<li>心理危机：心理干预，团队支持</li>
+</ul>
+<p><strong>海盗威胁</strong></p>
+<ul>
+<li>预警系统：24小时雷达监视，可疑目标报警</li>
+<li>防御措施：高压水枪、防护网、安全舱</li>
+<li>规避行动：全速脱离、Z字航行</li>
+<li>求援程序：立即发出求救信号，通报位置</li>
+</ul>
+<h3 id="645">6.4.5 通讯计划</h3>
+<p><strong>对外联络</strong></p>
+<ul>
+<li>定期报告：每6小时向基地报告位置和状态</li>
+<li>商业联络：提前与目标港口贸易伙伴建立联系</li>
+<li>媒体公关：准备新闻稿，记录历史性时刻</li>
+<li>政府沟通：通过正规渠道申请入港许可</li>
+</ul>
+<p><strong>内部通讯</strong></p>
+<ul>
+<li>船内广播：每日例行通报和紧急广播</li>
+<li>部门对讲：各部门配备对讲机，独立频道</li>
+<li>数据传输：重要数据实时备份至云端</li>
+<li>AI助手：保持与岛上AI系统的数据同步</li>
+</ul>
+<p><strong>应急通讯</strong></p>
+<ul>
+<li>国际遇险频道：2182kHz、156.8MHz全天守听</li>
+<li>卫星电话：铱星电话2部，全球覆盖</li>
+<li>EPIRB：紧急无线电示位标，自动激活</li>
+<li>求救信号：信号弹、烟雾弹若干</li>
+</ul>
+<h2 id="65">6.5 下水仪式</h2>
+<h3 id="651">6.5.1 前期准备</h3>
+<p><strong>船台清理</strong></p>
+<ul>
+<li>移除所有脚手架、支撑结构</li>
+<li>清理船底杂物，确保滑道畅通</li>
+<li>检查止滑装置，确保同步释放</li>
+<li>润滑滑道，减少摩擦阻力</li>
+</ul>
+<p><strong>安全检查</strong></p>
+<ul>
+<li>结构完整性：最后一次全船结构检查</li>
+<li>水密性确认：所有开口关闭并密封</li>
+<li>稳性计算：确认下水时的稳性满足要求</li>
+<li>应急准备：拖轮、潜水员、救援设备就位</li>
+</ul>
+<h3 id="652">6.5.2 仪式流程</h3>
+<p><strong>命名仪式</strong>
+选择一个富有意义的名字："希望号"</p>
+<ul>
+<li>寓意：承载着重返文明的希望</li>
+<li>铭牌安装：黄铜铭牌镶嵌在驾驶室</li>
+<li>船籍登记：预留国际海事组织登记号</li>
+</ul>
+<p><strong>下水过程</strong></p>
+<ol>
+<li>09:00 - 全员集合，安全确认</li>
+<li>09:30 - 命名仪式，揭牌致辞</li>
+<li>10:00 - 香槟破瓶，传统祝福</li>
+<li>10:15 - 释放止滑器，船舶开始滑动</li>
+<li>10:20 - 入水瞬间，汽笛长鸣</li>
+<li>10:30 - 拖轮就位，引导至泊位</li>
+</ol>
+<p><strong>庆祝活动</strong></p>
+<ul>
+<li>全员合影：在"希望号"前留下历史性照片</li>
+<li>庆功宴：使用岛上最好的食材</li>
+<li>表彰大会：表彰造船过程中的先进个人</li>
+<li>展望未来：船长发表首航动员讲话</li>
+</ul>
+<h2 id="66">6.6 最终启航</h2>
+<h3 id="661">6.6.1 启航倒计时</h3>
+<p><strong>T-7天：最终物资装载</strong></p>
+<ul>
+<li>易腐食品装船，冷库启动</li>
+<li>淡水舱注满，水质检测合格</li>
+<li>燃油加注完成，油品化验合格</li>
+<li>贸易货物装载，系固检查</li>
+</ul>
+<p><strong>T-3天：设备最终调试</strong></p>
+<ul>
+<li>主机72小时试运行</li>
+<li>导航设备校准完成</li>
+<li>通讯系统测试，信号良好</li>
+<li>救生设备检查，全部就位</li>
+</ul>
+<p><strong>T-1天：人员登船</strong></p>
+<ul>
+<li>船员报到，分配舱室</li>
+<li>安全培训，应急演练</li>
+<li>职责明确，值班安排</li>
+<li>心理动员，鼓舞士气</li>
+</ul>
+<p><strong>T-0：历史性时刻</strong></p>
+<ul>
+<li>06:00 - 起床，早餐</li>
+<li>07:00 - 最后检查，部门报告</li>
+<li>08:00 - 告别仪式，岛民送行</li>
+<li>08:30 - 解缆，离港</li>
+<li>09:00 - 驶出港口，踏上征程</li>
+</ul>
+<h3 id="662">6.6.2 航行日志（第一天）</h3>
+<div class="codehilite"><pre><span></span><code>船名：希望号
+日期：启航日
+位置：北纬XX°XX′ 东经XXX°XX′
+
+00:00-04:00 当值：三副
+
+<span class="k">-</span> 保持航向090°，航速12节
+<span class="k">-</span> 海况良好，能见度10海里
+<span class="k">-</span> 所有设备运行正常
+
+04:00-08:00 当值：二副  
+
+<span class="k">-</span> 日出时分，天气晴朗
+<span class="k">-</span> 发现商船2艘，正常避让
+<span class="k">-</span> 完成第一次位置报告
+
+08:00-12:00 当值：大副
+
+<span class="k">-</span> 航速提升至14节
+<span class="k">-</span> 机舱巡检，一切正常
+<span class="k">-</span> 船员情绪稳定，士气高昂
+
+12:00-16:00 当值：船长
+
+<span class="k">-</span> 已航行120海里
+<span class="k">-</span> 燃油消耗符合预期
+<span class="k">-</span> 收到基地祝福电报
+
+16:00-20:00 当值：三副
+
+<span class="k">-</span> 黄昏时分，晚霞满天
+<span class="k">-</span> 开始夜航准备
+<span class="k">-</span> 全船灯光测试正常
+
+20:00-24:00 当值：二副
+
+<span class="k">-</span> 进入深水区
+<span class="k">-</span> 星空璀璨，定位准确
+<span class="k">-</span> 第一天航行圆满完成
+
+船长签名：________
+</code></pre></div>
+
+<h3 id="663">6.6.3 文明的召唤</h3>
+<p>当"希望号"的身影渐渐消失在地平线上，岛上的人们依然挥手告别。这艘船不仅载着货物和船员，更载着几个月来的奋斗成果、载着重返文明的希望、载着人类不屈不挠的精神。</p>
+<p>从第一块矿石的开采，到第一炉钢水的沸腾；从简陋的木棚，到现代化的厂房；从10个迷茫的幸存者，到能够建造远洋轮船的工业团队——这是一个奇迹，一个关于智慧、勇气和坚持的奇迹。</p>
+<p>AI助手的屏幕上显示着最后的数据：</p>
+<div class="codehilite"><pre><span></span><code>项目：荒岛工业化
+状态：主要目标完成
+用时：8个月15天
+成就：
+
+- 建立完整工业体系 ✓
+- 实现能源自给 ✓
+- 达到造船能力 ✓
+- 成功出海 ✓
+
+评价：人类潜能的完美展现
+</code></pre></div>
+
+<p>"希望号"将带着荒岛的故事驶向世界，而留守的人们已经开始规划下一阶段的建设。因为他们知道，这不是结束，而是一个新的开始。当"希望号"返航时，它将带回更多的资源、设备和人才，荒岛将真正成为一个现代化的工业基地。</p>
+<p>海风依旧，但已不再是绝望的呼啸，而是充满希望的歌唱。太阳能板在阳光下闪闪发光，工厂的烟囱冒着白烟，码头上新的龙骨已经铺设——第二艘船的建造已经开始。</p>
+<p>这就是人类的力量：即使在最绝望的境地，只要有知识、有工具、有信念，就能创造出文明的奇迹。</p>
+<h2 id="_3">本章总结</h2>
+<p>第六章详细描述了荒岛工业化的最终成果——建造远洋货轮并成功出海。从船坞建设的土木工程，到造船工艺的技术细节，从物资准备的周密计划，到出海航行的万全准备，每一个环节都体现了系统工程的思维。</p>
+<p>造船工程不仅是对工业体系的全面检验，更是对团队协作能力的终极考验。通过这个项目，玩家将体会到：</p>
+<ul>
+<li>大型工程项目的复杂性和系统性</li>
+<li>供应链管理的重要性</li>
+<li>风险管理和应急准备的必要性</li>
+<li>团队协作和知识整合的力量</li>
+</ul>
+<p>当"希望号"成功启航的那一刻，不仅标志着游戏主线任务的完成，更是玩家工业帝国梦想的实现。这份成就感，将是对所有努力的最好回报。</p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter5.html" class="nav-link prev">← 第五章：高级制造业</a><a href="chapter7.html" class="nav-link next">第七章：核心游戏系统 →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

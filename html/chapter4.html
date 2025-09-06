@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第四章：能源工业发展</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">荒岛工业：从零到远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第一章：初始求生与资源勘探</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第二章：基础采矿与冶金</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第三章：农业与食品工业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第四章：能源工业发展</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第五章：高级制造业</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第六章：造船与远航</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第七章：核心游戏系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第八章：危机与事件系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第九章：简单模式流程 - 资源丰富岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十章：困难模式流程 - 资源匮乏岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十一章：标准模式流程 - 温带海岛</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="_1">第四章：能源工业发展</h1>
+<h2 id="_2">章节概述</h2>
+<p>当基础采矿和农业体系建立后，荒岛面临着能源瓶颈。初始的100kW太阳能系统已无法满足日益增长的工业需求。本章将详细介绍如何建立完整的能源工业体系，从简单的电网到复杂的能源管理系统，为后续的高级制造业奠定基础。</p>
+<h3 id="_3">发展阶段</h3>
+<ol>
+<li><strong>初级阶段</strong>（第60-90天）：建立基础电网，优化太阳能利用</li>
+<li><strong>中级阶段</strong>（第90-150天）：建设火力发电厂，实现能源自给</li>
+<li><strong>高级阶段</strong>（第150-200天）：建立储能系统，实现智能电网</li>
+</ol>
+<h3 id="_4">关键里程碑</h3>
+<ul>
+<li>第一条高压输电线路建成</li>
+<li>首座火力发电厂点火</li>
+<li>储能系统投入运行</li>
+<li>智能电网管理系统上线</li>
+</ul>
+<hr />
+<h2 id="41">4.1 电网建设</h2>
+<h3 id="411">4.1.1 初始电力评估</h3>
+<h4 id="_5">现有资源盘点</h4>
+<ul>
+<li><strong>太阳能系统</strong>：100kW峰值功率，日均发电600kWh（考虑日照时间）</li>
+<li><strong>便携式发电机</strong>：2台柴油发电机，各5kW（应急备用）</li>
+<li><strong>现有用电需求</strong>：</li>
+<li>生活用电：15kW（照明、通讯、医疗设备）</li>
+<li>采矿设备：25kW（破碎机、输送带）</li>
+<li>冶金设备：30kW（电弧炉、轧钢机）</li>
+<li>农业灌溉：10kW（水泵、温室）</li>
+<li>AI系统：5kW（服务器、冷却）</li>
+</ul>
+<h4 id="_6">电力缺口分析</h4>
+<div class="codehilite"><pre><span></span><code>当前需求：85kW（峰值）
+可用供应：100kW（太阳能，仅白天）
+夜间缺口：85kW
+扩产需求：预计3个月内增至200kW
+</code></pre></div>
+
+<h3 id="412">4.1.2 基础电网规划</h3>
+<h4 id="_7">电网拓扑设计</h4>
+<p>采用放射状配电网络，以太阳能电站为中心节点：</p>
+<div class="codehilite"><pre><span></span><code>            [太阳能电站]
+                 │
+           [主配电站]
+                 │
+    ┌────────┬───┴───┬────────┐
+    │        │       │        │
+[生活区]  [工业区]  [农业区]  [矿区]
+  15kW     55kW     10kW     25kW
+</code></pre></div>
+
+<h4 id="_8">输电线路建设</h4>
+<p><strong>材料需求</strong>：</p>
+<ul>
+<li>铜线：500kg（主干线使用铜导线）</li>
+<li>钢材：200kg（电线杆、横担）</li>
+<li>绝缘子：300个（陶瓷或玻璃）</li>
+<li>变压器：4台（降压变压器）</li>
+</ul>
+<p><strong>施工步骤</strong>：</p>
+<ol>
+<li>
+<p><strong>线路勘测</strong>（第60-65天）
+   - 使用无人机进行地形测绘
+   - AI助手优化线路走向，最小化材料使用
+   - 标记电杆位置，避开地质不稳定区域</p>
+</li>
+<li>
+<p><strong>电杆安装</strong>（第65-75天）
+   - 挖掘2米深基坑
+   - 混凝土浇筑固定
+   - 安装横担和绝缘子</p>
+</li>
+<li>
+<p><strong>导线架设</strong>（第75-85天）
+   - 采用张力放线法
+   - 保持导线弧垂在安全范围
+   - 安装避雷线保护</p>
+</li>
+<li>
+<p><strong>变电站建设</strong>（第85-95天）
+   - 建设4个区域变电站
+   - 安装降压变压器（10kV降至380V）
+   - 配置断路器和保护装置</p>
+</li>
+</ol>
+<h3 id="413">4.1.3 电网监控系统</h3>
+<h4 id="scada">SCADA系统搭建</h4>
+<p>利用AI助手的计算能力，建立简化版SCADA（数据采集与监控）系统：</p>
+<p><strong>硬件配置</strong>：</p>
+<ul>
+<li>传感器：电流互感器、电压互感器各20套</li>
+<li>通信设备：无线传输模块（使用LoRa技术）</li>
+<li>控制器：基于Arduino的简易RTU</li>
+<li>显示终端：回收的笔记本电脑改装</li>
+</ul>
+<p><strong>软件功能</strong>：</p>
+<ul>
+<li>实时电力监测</li>
+<li>负荷预测（AI算法）</li>
+<li>故障定位</li>
+<li>自动负荷分配</li>
+</ul>
+<h4 id="_9">智能电表部署</h4>
+<p>为各用电区域安装智能电表，实现精确计量和需求侧管理：</p>
+<ul>
+<li>实时功率监测</li>
+<li>历史用电记录</li>
+<li>异常用电报警</li>
+<li>远程控制开关</li>
+</ul>
+<hr />
+<h2 id="42">4.2 火力发电</h2>
+<h3 id="421">4.2.1 燃料资源评估</h3>
+<h4 id="_10">煤炭储量勘探</h4>
+<p>通过地质勘探，在岛屿北部山区发现煤层：</p>
+<ul>
+<li><strong>储量</strong>：约50万吨（褐煤为主）</li>
+<li><strong>热值</strong>：4500kcal/kg（中等品质）</li>
+<li><strong>开采难度</strong>：露天开采可行</li>
+<li><strong>年产能力</strong>：初期5000吨/年</li>
+</ul>
+<h4 id="_11">生物质燃料</h4>
+<p>利用农业废弃物和林业资源：</p>
+<ul>
+<li>农作物秸秆：500吨/年</li>
+<li>木材废料：300吨/年</li>
+<li>棕榈壳/椰壳：200吨/年</li>
+</ul>
+<h3 id="422">4.2.2 火电厂设计</h3>
+<h4 id="_12">厂址选择</h4>
+<p>考虑因素：</p>
+<ul>
+<li>靠近煤矿（减少运输成本）</li>
+<li>临近水源（冷却用水）</li>
+<li>远离生活区（避免污染）</li>
+<li>地质稳定（承载重型设备）</li>
+</ul>
+<p>最终选址：岛屿北部河谷地带，距煤矿3km，临近河流。</p>
+<h4 id="_13">发电机组配置</h4>
+<p><strong>第一期工程</strong>（500kW机组）：</p>
+<div class="codehilite"><pre><span></span><code><span class="k">[煤仓] → [给煤机] → [锅炉] → [汽轮机] → [发电机]</span>
+<span class="w">   </span><span class="na">↓                    ↓          ↓          ↓</span>
+<span class="k">[输煤系统]          [水处理]   [冷凝器]   [变压器]</span>
+<span class="w">                        </span><span class="na">↓          ↓          ↓</span>
+<span class="w">                    </span><span class="k">[给水泵]   [冷却塔]   [输电线]</span>
+</code></pre></div>
+
+<p><strong>关键设备制造</strong>：</p>
+<ol>
+<li>
+<p><strong>锅炉</strong>（第100-120天）
+   - 类型：链条炉排锅炉
+   - 容量：2t/h蒸汽
+   - 压力：1.25MPa
+   - 材料：耐热钢板焊接
+   - 制造难点：水冷壁管束加工</p>
+</li>
+<li>
+<p><strong>汽轮机</strong>（第110-130天）
+   - 类型：单级冲动式
+   - 功率：500kW
+   - 转速：3000rpm
+   - 材料：不锈钢叶片
+   - 制造难点：动平衡调试</p>
+</li>
+<li>
+<p><strong>发电机</strong>（第120-140天）
+   - 类型：同步发电机
+   - 容量：625kVA
+   - 电压：10kV
+   - 材料：硅钢片、铜线圈
+   - 制造难点：绕组绝缘处理</p>
+</li>
+</ol>
+<h3 id="423">4.2.3 辅助系统建设</h3>
+<h4 id="_14">水处理系统</h4>
+<p>火电厂需要大量高质量的水：</p>
+<p><strong>原水处理</strong>：</p>
+<ul>
+<li>沉淀池：去除悬浮物</li>
+<li>过滤池：石英砂过滤</li>
+<li>软化装置：离子交换树脂</li>
+</ul>
+<p><strong>锅炉给水处理</strong>：</p>
+<ul>
+<li>除氧器：热力除氧</li>
+<li>加药装置：pH调节</li>
+<li>连续排污：控制水质</li>
+</ul>
+<h4 id="_15">冷却系统</h4>
+<p>采用开式循环冷却：</p>
+<ul>
+<li>冷却塔：自然通风冷却塔</li>
+<li>循环水泵：2台，一用一备</li>
+<li>水池容量：500立方米</li>
+</ul>
+<h4 id="_16">烟气处理</h4>
+<p>环保考虑，建设简易除尘系统：</p>
+<ul>
+<li>旋风除尘器：一级除尘</li>
+<li>水膜除尘器：二级除尘</li>
+<li>烟囱：高度35米，砖砌结构</li>
+</ul>
+<h3 id="424">4.2.4 运行管理</h3>
+<h4 id="_17">人员配置</h4>
+<ul>
+<li>值长：1人/班（共3班）</li>
+<li>锅炉运行：2人/班</li>
+<li>汽机运行：2人/班</li>
+<li>电气运行：1人/班</li>
+<li>检修人员：4人（日常班）</li>
+</ul>
+<h4 id="_18">运行参数监控</h4>
+<p>利用AI助手建立专家系统：</p>
+<ul>
+<li>锅炉效率优化</li>
+<li>负荷优化分配</li>
+<li>故障预警诊断</li>
+<li>检修计划制定</li>
+</ul>
+<h4 id="_19">燃料管理</h4>
+<ul>
+<li>煤场容量：1000吨（20天用量）</li>
+<li>输煤系统：皮带输送机</li>
+<li>煤质化验：定期取样分析</li>
+<li>配煤方案：优化燃烧效率</li>
+</ul>
+<hr />
+<h2 id="43">4.3 能源存储</h2>
+<h3 id="431">4.3.1 储能需求分析</h3>
+<h4 id="_20">负荷特性研究</h4>
+<p>通过一个月的数据收集，绘制典型日负荷曲线：</p>
+<div class="codehilite"><pre><span></span><code>功率(kW)
+200│                    ┌─────┐
+180│                ┌───┘     └───┐
+160│            ┌───┘             └───┐
+140│        ┌───┘                     └───┐
+120│    ┌───┘                             └───┐
+100│────┘                                     └────
+ 80│
+ 60│
+ 40│
+ 20│
+  0└────┬────┬────┬────┬────┬────┬────┬────┬────
+     0   3   6   9   12  15  18  21  24  时间(h)
+</code></pre></div>
+
+<p><strong>峰谷差分析</strong>：</p>
+<ul>
+<li>峰值负荷：180kW（18:00-20:00）</li>
+<li>谷值负荷：100kW（02:00-05:00）</li>
+<li>峰谷差：80kW</li>
+<li>需要储能容量：约400kWh</li>
+</ul>
+<h3 id="432">4.3.2 储能技术选择</h3>
+<h4 id="_21">可用技术对比</h4>
+<p>| 技术类型 | 能量密度 | 效率 | 寿命 | 建设难度 | 成本 |</p>
+<table>
+<thead>
+<tr>
+<th>技术类型</th>
+<th>能量密度</th>
+<th>效率</th>
+<th>寿命</th>
+<th>建设难度</th>
+<th>成本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>铅酸电池</td>
+<td>30Wh/kg</td>
+<td>75%</td>
+<td>3-5年</td>
+<td>低</td>
+<td>低</td>
+</tr>
+<tr>
+<td>抽水蓄能</td>
+<td>-</td>
+<td>70%</td>
+<td>30年</td>
+<td>高</td>
+<td>中</td>
+</tr>
+<tr>
+<td>压缩空气</td>
+<td>2-6Wh/L</td>
+<td>40%</td>
+<td>20年</td>
+<td>中</td>
+<td>低</td>
+</tr>
+<tr>
+<td>飞轮储能</td>
+<td>5-100Wh/kg</td>
+<td>85%</td>
+<td>15年</td>
+<td>高</td>
+<td>高</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最终方案</strong>：</p>
+<ul>
+<li>主储能：抽水蓄能（利用地形优势）</li>
+<li>辅助储能：铅酸电池组（快速响应）</li>
+</ul>
+<h3 id="433">4.3.3 抽水蓄能电站</h3>
+<h4 id="_22">站址勘选</h4>
+<p>岛屿中部山区有理想地形：</p>
+<ul>
+<li>上水库：山顶天然湖泊，容量10万立方米</li>
+<li>下水库：山脚人工水库，容量12万立方米</li>
+<li>落差：150米</li>
+<li>装机容量：1MW</li>
+</ul>
+<h4 id="_23">工程建设</h4>
+<p><strong>土建工程</strong>（第150-180天）：</p>
+<ol>
+<li>
+<p><strong>上水库改造</strong>
+   - 大坝加高：提升2米
+   - 防渗处理：粘土铺底
+   - 溢洪道：确保安全</p>
+</li>
+<li>
+<p><strong>下水库建设</strong>
+   - 土石坝：高15米，长200米
+   - 库容：12万立方米
+   - 取水口：钢筋混凝土结构</p>
+</li>
+<li>
+<p><strong>引水系统</strong>
+   - 压力钢管：直径1.2米，长800米
+   - 隧洞：长300米，断面3×3米
+   - 调压井：高20米，直径5米</p>
+</li>
+</ol>
+<p><strong>机电设备</strong>（第170-200天）：</p>
+<ol>
+<li>
+<p><strong>水泵水轮机</strong>
+   - 类型：可逆式Francis水轮机
+   - 发电功率：1MW
+   - 抽水功率：1.2MW
+   - 转速：750rpm</p>
+</li>
+<li>
+<p><strong>发电电动机</strong>
+   - 容量：1.25MVA
+   - 电压：10kV
+   - 启动方式：变频启动</p>
+</li>
+</ol>
+<h4 id="_24">运行模式</h4>
+<ul>
+<li><strong>发电模式</strong>：用电高峰期放水发电（18:00-22:00）</li>
+<li><strong>抽水模式</strong>：用电低谷期抽水储能（02:00-06:00）</li>
+<li><strong>调相模式</strong>：提供无功功率支撑</li>
+<li><strong>备用模式</strong>：应急黑启动电源</li>
+</ul>
+<h3 id="434">4.3.4 电池储能系统</h3>
+<h4 id="_25">铅酸电池组制造</h4>
+<p><strong>原材料准备</strong>：</p>
+<ul>
+<li>铅板：从废旧设备回收，约2吨</li>
+<li>硫酸：通过硫铁矿制取</li>
+<li>隔板：玻璃纤维材料</li>
+<li>外壳：PP塑料注塑</li>
+</ul>
+<p><strong>制造工艺</strong>：</p>
+<ol>
+<li>
+<p><strong>极板制造</strong>
+   - 铅板轧制成网格
+   - 涂覆活性物质糊料
+   - 固化干燥处理
+   - 化成充放电</p>
+</li>
+<li>
+<p><strong>电池组装</strong>
+   - 极板组装配
+   - 加入电解液
+   - 初充电化成
+   - 容量测试分级</p>
+</li>
+</ol>
+<p><strong>系统配置</strong>：</p>
+<ul>
+<li>单体电池：2V/500Ah</li>
+<li>电池组：48V/500Ah（24个串联）</li>
+<li>总容量：10组并联，240kWh</li>
+<li>充放电效率：75%</li>
+</ul>
+<h4 id="bms">电池管理系统（BMS）</h4>
+<p>利用AI助手开发智能BMS：</p>
+<ul>
+<li><strong>监测功能</strong>：电压、电流、温度、SOC</li>
+<li><strong>保护功能</strong>：过充、过放、过温、短路</li>
+<li><strong>均衡功能</strong>：主动均衡，延长寿命</li>
+<li><strong>通信功能</strong>：与SCADA系统数据交互</li>
+</ul>
+<hr />
+<h2 id="44">4.4 能源分配系统</h2>
+<h3 id="441">4.4.1 智能微电网架构</h3>
+<h4 id="_26">系统架构设计</h4>
+<div class="codehilite"><pre><span></span><code>┌─────────────────────────────────────┐
+│         能源管理中心（EMS）           │
+│    ┌─────────┬──────────┬─────────┐ │
+│    │预测模块│调度模块  │优化模块 │ │
+│    └─────────┴──────────┴─────────┘ │
+└──────────────┬──────────────────────┘
+               │
+    ┌──────────┼──────────┬───────────┐
+    ▼          ▼          ▼           ▼
+[太阳能]   [火电厂]   [储能系统]   [负荷]
+ 100kW      500kW      1MW/4MWh     变动
+</code></pre></div>
+
+<h4 id="_27">核心功能模块</h4>
+<ol>
+<li>
+<p><strong>负荷预测模块</strong>
+- 短期预测（24小时）：基于历史数据和天气
+- 超短期预测（15分钟）：实时修正
+- 预测精度：±5%</p>
+</li>
+<li>
+<p><strong>发电调度模块</strong>
+- 优先级排序：太阳能&gt;水电&gt;火电
+- 经济调度：最小化运行成本
+- 安全约束：N-1准则</p>
+</li>
+<li>
+<p><strong>能量优化模块</strong>
+- 目标函数：min(成本+排放)
+- 约束条件：功率平衡、设备限制
+- 求解算法：遗传算法+AI优化</p>
+</li>
+</ol>
+<h3 id="442">4.4.2 需求侧管理</h3>
+<h4 id="_28">负荷分类管理</h4>
+<p><strong>一级负荷</strong>（不可中断）：</p>
+<ul>
+<li>AI系统：5kW</li>
+<li>医疗设备：3kW</li>
+<li>通信系统：2kW</li>
+<li>应急照明：5kW</li>
+<li>合计：15kW</li>
+</ul>
+<p><strong>二级负荷</strong>（短时可中断）：</p>
+<ul>
+<li>生活用电：10kW</li>
+<li>食品冷藏：8kW</li>
+<li>水处理：12kW</li>
+<li>合计：30kW</li>
+</ul>
+<p><strong>三级负荷</strong>（可调节）：</p>
+<ul>
+<li>工业生产：100kW</li>
+<li>农业灌溉：15kW</li>
+<li>充电设施：20kW</li>
+<li>合计：135kW</li>
+</ul>
+<h4 id="_29">需求响应机制</h4>
+<p><strong>峰荷管理</strong>：</p>
+<ul>
+<li>分时电价：峰谷价差3:1</li>
+<li>可中断负荷：签订协议，获得补偿</li>
+<li>负荷转移：高耗能生产安排在夜间</li>
+</ul>
+<p><strong>紧急响应</strong>：</p>
+<ul>
+<li>自动切负荷：按优先级顺序</li>
+<li>手动干预：调度员远程控制</li>
+<li>恢复策略：分级分批恢复</li>
+</ul>
+<h3 id="443">4.4.3 配电自动化</h3>
+<h4 id="fa">馈线自动化（FA）</h4>
+<p><strong>故障定位</strong>：</p>
+<ul>
+<li>故障指示器：安装在关键节点</li>
+<li>通信网络：无线传输故障信息</li>
+<li>AI分析：快速定位故障区段</li>
+</ul>
+<p><strong>故障隔离与恢复</strong>：</p>
+<div class="codehilite"><pre><span></span><code>正常运行：
+[电源]──●──●──●──●──[负荷]
+        1  2  3  4
+
+故障发生（区段2-3）：
+[电源]──●──●──✗──●──[负荷]
+        1  2  3  4
+
+故障隔离：
+[电源]──●──●  ✗  ●──[负荷]
+        1  2↓   ↑3  4
+           断开  断开
+
+供电恢复（从备用电源）：
+[电源]──●──●     ●──●──[备用电源]
+        1  2     3  4
+</code></pre></div>
+
+<h4 id="_30">电能质量监测</h4>
+<p><strong>监测指标</strong>：</p>
+<ul>
+<li>电压偏差：±7%以内</li>
+<li>频率偏差：±0.5Hz以内</li>
+<li>谐波畸变率：&lt;5%</li>
+<li>三相不平衡度：&lt;2%</li>
+</ul>
+<p><strong>改善措施</strong>：</p>
+<ul>
+<li>无功补偿：电容器组</li>
+<li>谐波治理：无源滤波器</li>
+<li>电压调节：有载调压变压器</li>
+</ul>
+<h3 id="444">4.4.4 能源互联网建设</h3>
+<h4 id="_31">多能互补系统</h4>
+<p><strong>能源耦合</strong>：</p>
+<div class="codehilite"><pre><span></span><code>太阳能 ────┐
+          ├──→ 电力系统 ──→ 用电负荷
+火电 ──────┤      ↑↓
+          │    储能系统
+生物质 ────┤      ↑↓
+          └──→ 热力系统 ──→ 供热负荷
+</code></pre></div>
+
+<p><strong>协同优化</strong>：</p>
+<ul>
+<li>电热联产：提高能源利用率</li>
+<li>储能调节：平抑波动</li>
+<li>负荷互补：削峰填谷</li>
+</ul>
+<h4 id="_32">能源区块链试点</h4>
+<p>利用AI助手的计算能力，建立简化的能源交易系统：</p>
+<p><strong>功能特点</strong>：</p>
+<ul>
+<li>分布式记账：各部门能源使用透明</li>
+<li>智能合约：自动执行交易规则</li>
+<li>激励机制：节能获得代币奖励</li>
+<li>数据安全：防篡改、可追溯</li>
+</ul>
+<p><strong>应用场景</strong>：</p>
+<ol>
+<li>部门间能源交易</li>
+<li>需求响应补偿</li>
+<li>碳排放核算</li>
+<li>设备共享调度</li>
+</ol>
+<hr />
+<h2 id="45">4.5 能源安全与应急</h2>
+<h3 id="451">4.5.1 供电可靠性保障</h3>
+<h4 id="_33">冗余设计</h4>
+<p><strong>N-1准则</strong>：</p>
+<ul>
+<li>发电侧：任一机组故障不影响供电</li>
+<li>输电侧：任一线路故障可转供</li>
+<li>变电侧：主变压器1用1备</li>
+</ul>
+<p><strong>备用容量</strong>：</p>
+<ul>
+<li>热备用：15%（在线待命）</li>
+<li>冷备用：10%（停机待命）</li>
+<li>事故备用：5%（应急启动）</li>
+</ul>
+<h4 id="_34">黑启动方案</h4>
+<p><strong>启动顺序</strong>：</p>
+<ol>
+<li>柴油发电机启动（5kW）</li>
+<li>启动储能系统逆变器</li>
+<li>恢复厂用电</li>
+<li>启动一台火电机组</li>
+<li>逐步恢复电网</li>
+</ol>
+<p><strong>演练制度</strong>：</p>
+<ul>
+<li>每季度一次黑启动演练</li>
+<li>记录启动时间和问题</li>
+<li>持续优化启动方案</li>
+</ul>
+<h3 id="452">4.5.2 事故应急处理</h3>
+<h4 id="_35">典型事故及处理</h4>
+<ol>
+<li>
+<p><strong>火电厂锅炉故障</strong>
+- 立即切换至储能供电
+- 启动备用柴油发电机
+- 执行负荷限制方案
+- 组织抢修队伍</p>
+</li>
+<li>
+<p><strong>输电线路故障</strong>
+- 故障区段自动隔离
+- 非故障区段转供电
+- 派遣巡线队伍
+- 24小时内恢复</p>
+</li>
+<li>
+<p><strong>大面积停电</strong>
+- 启动应急指挥中心
+- 保障一级负荷供电
+- 分区分批恢复
+- 信息及时发布</p>
+</li>
+</ol>
+<h4 id="_36">应急物资储备</h4>
+<p><strong>备品备件</strong>：</p>
+<ul>
+<li>变压器：1台（10kV/380V）</li>
+<li>断路器：各型号2-3个</li>
+<li>电缆：各规格200米</li>
+<li>绝缘子：100个</li>
+<li>避雷器：10套</li>
+</ul>
+<p><strong>工具设备</strong>：</p>
+<ul>
+<li>绝缘工具成套</li>
+<li>接地线成套</li>
+<li>安全标识牌</li>
+<li>应急照明灯</li>
+<li>对讲机10部</li>
+</ul>
+<h3 id="453">4.5.3 安全生产管理</h3>
+<h4 id="_37">安全制度建设</h4>
+<p><strong>两票管理</strong>：</p>
+<ul>
+<li>工作票：所有检修作业</li>
+<li>操作票：所有倒闸操作</li>
+<li>审批流程：申请→审核→批准→执行→终结</li>
+</ul>
+<p><strong>安全培训</strong>：</p>
+<ul>
+<li>新员工：三级安全教育</li>
+<li>在岗人员：每月安全活动</li>
+<li>特种作业：持证上岗</li>
+<li>应急演练：每季度一次</li>
+</ul>
+<h4 id="_38">事故预防措施</h4>
+<p><strong>技术措施</strong>：</p>
+<ul>
+<li>防误闭锁装置</li>
+<li>在线监测系统</li>
+<li>自动保护装置</li>
+<li>绝缘监测</li>
+</ul>
+<p><strong>管理措施</strong>：</p>
+<ul>
+<li>安全生产责任制</li>
+<li>隐患排查治理</li>
+<li>安全风险评估</li>
+<li>事故调查分析</li>
+</ul>
+<hr />
+<h2 id="46">4.6 未来发展规划</h2>
+<h3 id="461">4.6.1 可再生能源拓展</h3>
+<h4 id="_39">风力发电潜力</h4>
+<ul>
+<li>岛屿东岸年均风速6m/s</li>
+<li>规划装机：3×100kW</li>
+<li>预计年发电量：60万kWh</li>
+</ul>
+<h4 id="_40">潮汐能开发</h4>
+<ul>
+<li>东西海岸潮差3-4米</li>
+<li>可行性研究中</li>
+<li>潜在装机：200kW</li>
+</ul>
+<h3 id="462">4.6.2 能源系统升级</h3>
+<h4 id="_41">智慧能源平台</h4>
+<ul>
+<li>大数据分析</li>
+<li>人工智能调度</li>
+<li>物联网感知</li>
+<li>云边协同</li>
+</ul>
+<h4 id="_42">综合能源服务</h4>
+<ul>
+<li>能源托管</li>
+<li>节能改造</li>
+<li>能效评估</li>
+<li>碳资产管理</li>
+</ul>
+<hr />
+<h2 id="_43">本章小结</h2>
+<p>能源工业的建立是荒岛工业化的关键转折点。通过本章的发展，岛屿实现了：</p>
+<ol>
+<li><strong>能源自给自足</strong>：摆脱单一太阳能依赖，建立多元化能源供应体系</li>
+<li><strong>供电可靠性提升</strong>：从间歇性供电到24小时稳定供电</li>
+<li><strong>能源利用效率</strong>：通过智能调度和储能系统，能源利用率达到85%</li>
+<li><strong>技术能力跃升</strong>：掌握发电、输电、配电、储能全产业链技术</li>
+</ol>
+<p><strong>关键数据总结</strong>：</p>
+<ul>
+<li>总装机容量：1.6MW（太阳能100kW+火电500kW+水电1MW）</li>
+<li>储能容量：4.24MWh（抽水蓄能4MWh+电池240kWh）</li>
+<li>日均发电量：8000kWh</li>
+<li>供电可靠率：99.5%</li>
+<li>能源自给率：100%</li>
+</ul>
+<p>这为下一阶段的高级制造业发展奠定了坚实的能源基础。充足而稳定的电力供应，将支撑电子工业、化工产业和机器人生产线的建设，推动荒岛向更高层次的工业文明迈进。</p>
+<p><strong>经验教训</strong>：</p>
+<ol>
+<li>能源规划必须适度超前，为未来发展预留空间</li>
+<li>多能互补是提高供电可靠性的关键</li>
+<li>智能化管理可以大幅提升能源利用效率</li>
+<li>安全生产是能源系统稳定运行的基础</li>
+</ol>
+<p><strong>下一步展望</strong>：
+随着能源瓶颈的突破，第五章将展开高级制造业的宏伟蓝图，包括精密机械、电子工业、化工产业的建立，以及自动化机器人生产线的投产，为最终的造船工程准备必要的工业基础。</p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter3.html" class="nav-link prev">← 第三章：农业与食品工业</a><a href="chapter5.html" class="nav-link next">第五章：高级制造业 →</a></nav>
+        </main>
+    </div>
+</body>
+</html>
